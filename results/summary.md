@@ -1,24 +1,24 @@
 # Experiment run results
-- run_number: 3
-- run_id: 50543897611
-- run_url: https://github.com/ayaweety84-collab/Sufre-test/actions/runs/50543897611
-- commit: 2724c7edce2ad52d2df4cab123eab718e0c61daf
+- run_number: 4
+- run_id: 50544945632
+- run_url: https://github.com/ayaweety84-collab/Sufre-test/actions/runs/50544945632
+- commit: fb955538b5cb7938ac14a3f4ced05c4d3f4ab3f5
 - generate: success
 - tools: success
-- gate: failure
+- gate: success
 - build: success
 - unit: success
 
 ## Unit test summary lines
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.010) seconds
-	 Executed 8 tests, with 0 failures (0 unexpected) in 0.008 (0.024) seconds
-	 Executed 3 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
-	 Executed 3 tests, with 0 failures (0 unexpected) in 0.007 (0.008) seconds
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.027 (0.027) seconds
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.003) seconds
-	 Executed 7 tests, with 0 failures (0 unexpected) in 0.051 (0.084) seconds
-	 Executed 1097 tests, with 1 test skipped and 0 failures (0 unexpected) in 21.910 (56.405) seconds
-	 Executed 1097 tests, with 1 test skipped and 0 failures (0 unexpected) in 21.910 (56.426) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.064) seconds
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.011 (0.021) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.097 (0.098) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.051 (0.052) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.007 (0.009) seconds
+	 Executed 1097 tests, with 1 test skipped and 0 failures (0 unexpected) in 20.001 (49.687) seconds
+	 Executed 1097 tests, with 1 test skipped and 0 failures (0 unexpected) in 20.001 (49.694) seconds
 ** TEST SUCCEEDED **
 
 ## Failing tests
@@ -41,62 +41,25 @@
 --- no new findings
 
 ## Gate log tail
-   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
-57 |         var others = Set<String>()
-58 |         for row in doc.custodies {
-[89/112] Compiling Sufra RosterEngine.swift
-/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
-54 | 
-55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
-56 |         var officerNames = Set(doc.officers.map { $0.name })
-   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
-57 |         var others = Set<String>()
-58 |         for row in doc.custodies {
-[90/112] Compiling Sufra SaveRefusal.swift
-/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
-54 | 
-55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
-56 |         var officerNames = Set(doc.officers.map { $0.name })
-   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
-57 |         var others = Set<String>()
-58 |         for row in doc.custodies {
-[91/112] Compiling Sufra SentenceParser.swift
-[92/112] Compiling Sufra SessionVerdict.swift
-[93/112] Compiling Sufra SettingsEdit.swift
-[94/112] Compiling Sufra SettleRecord.swift
-[95/112] Compiling Sufra Severity.swift
-[96/112] Compiling Sufra SignInRules.swift
-[97/112] Compiling Sufra SignUpIntent.swift
-[98/112] Compiling Sufra SpendDates.swift
-[99/112] Compiling Sufra StatementsEngine.swift
-[100/112] Compiling Sufra StockCount.swift
-[101/112] Compiling Sufra StockEngine.swift
-[102/112] Compiling Sufra StocktakeEngine.swift
-[103/112] Compiling Sufra SupplierAccount.swift
-[104/112] Compiling Sufra SupplierEngine.swift
-[105/112] Compiling Sufra TapGate.swift
-[106/112] Compiling Sufra TemplateEngine.swift
-[107/112] Compiling Sufra Tour.swift
-[108/112] Compiling Sufra UndoStack.swift
-[109/112] Compiling Sufra UploadNote.swift
-[110/112] Compiling Sufra WriteGate.swift
-error: fatalError
-
-## Unit log tail
-Test Suite 'TrashReaderTests' passed at 2026-12-19 21:56:14.213.
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.027 (0.027) seconds
-Test Suite 'UnitsListTests' started at 2026-12-19 21:56:14.213.
+Test Case '-[SufraTests.TourTests testTheHeadingAndAStaleIndex]' passed (0.000 seconds).
+Test Case '-[SufraTests.TourTests testTheTourIsFiveStepsInOrder]' started.
+Test Case '-[SufraTests.TourTests testTheTourIsFiveStepsInOrder]' passed (0.000 seconds).
+Test Case '-[SufraTests.TourTests testTheTourIsOfferedOnce]' started.
+Test Case '-[SufraTests.TourTests testTheTourIsOfferedOnce]' passed (0.002 seconds).
+Test Suite 'TourTests' passed at 2026-12-19 22:00:19.064.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'UnitsListTests' started at 2026-12-19 22:00:19.064.
 Test Case '-[SufraTests.UnitsListTests testTheOneListHoldsTheNineUnits]' started.
 Test Case '-[SufraTests.UnitsListTests testTheOneListHoldsTheNineUnits]' passed (0.000 seconds).
 Test Case '-[SufraTests.UnitsListTests testTheParserReadsItsUnitsFromTheSameList]' started.
-Test Case '-[SufraTests.UnitsListTests testTheParserReadsItsUnitsFromTheSameList]' passed (0.001 seconds).
-Test Suite 'UnitsListTests' passed at 2026-12-19 21:56:14.216.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.003) seconds
-Test Suite 'WriteGateTests' started at 2026-12-19 21:56:14.217.
+Test Case '-[SufraTests.UnitsListTests testTheParserReadsItsUnitsFromTheSameList]' passed (0.000 seconds).
+Test Suite 'UnitsListTests' passed at 2026-12-19 22:00:19.064.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'WriteGateTests' started at 2026-12-19 22:00:19.064.
 Test Case '-[SufraTests.WriteGateTests testAccountLevelCallsPass]' started.
 Test Case '-[SufraTests.WriteGateTests testAccountLevelCallsPass]' passed (0.000 seconds).
 Test Case '-[SufraTests.WriteGateTests testBattalionWritesAreRefused]' started.
-Test Case '-[SufraTests.WriteGateTests testBattalionWritesAreRefused]' passed (0.048 seconds).
+Test Case '-[SufraTests.WriteGateTests testBattalionWritesAreRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.WriteGateTests testEverythingPassesWhenTheBuildMayWrite]' started.
 Test Case '-[SufraTests.WriteGateTests testEverythingPassesWhenTheBuildMayWrite]' passed (0.000 seconds).
 Test Case '-[SufraTests.WriteGateTests testReadsAlwaysPass]' started.
@@ -106,16 +69,53 @@ Test Case '-[SufraTests.WriteGateTests testRecoveringYourOwnAccountIsNotABattali
 Test Case '-[SufraTests.WriteGateTests testTheAuthPathsAlwaysPass]' started.
 Test Case '-[SufraTests.WriteGateTests testTheAuthPathsAlwaysPass]' passed (0.000 seconds).
 Test Case '-[SufraTests.WriteGateTests testTheExportCallsAreReadsNotWrites]' started.
-Test Case '-[SufraTests.WriteGateTests testTheExportCallsAreReadsNotWrites]' passed (0.001 seconds).
-Test Suite 'WriteGateTests' passed at 2026-12-19 21:56:14.301.
-	 Executed 7 tests, with 0 failures (0 unexpected) in 0.051 (0.084) seconds
-Test Suite 'SufraTests.xctest' passed at 2026-12-19 21:56:14.302.
-	 Executed 1097 tests, with 1 test skipped and 0 failures (0 unexpected) in 21.910 (56.405) seconds
-Test Suite 'All tests' passed at 2026-12-19 21:56:14.304.
-	 Executed 1097 tests, with 1 test skipped and 0 failures (0 unexpected) in 21.910 (56.426) seconds
-2026-12-19 21:56:17.438 xcodebuild[5228:19255] [MT] IDETestOperationsObserverDebug: 281.787 elapsed -- Testing started completed.
-2026-12-19 21:56:17.439 xcodebuild[5228:19255] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
-2026-12-19 21:56:17.439 xcodebuild[5228:19255] [MT] IDETestOperationsObserverDebug: 281.788 sec, +281.788 sec -- end
+Test Case '-[SufraTests.WriteGateTests testTheExportCallsAreReadsNotWrites]' passed (0.000 seconds).
+Test Suite 'WriteGateTests' passed at 2026-12-19 22:00:19.065.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'SufraGatePackageTests.xctest' passed at 2026-12-19 22:00:19.065.
+	 Executed 950 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.320 (0.352) seconds
+Test Suite 'All tests' passed at 2026-12-19 22:00:19.065.
+	 Executed 950 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.320 (0.352) seconds
+DEMO-BOOKS cash=7114.0 stock=3768.0 gas=240.0 equity=11022.0 deposits=100.0
+◇ Test run started.
+↳ Testing Library Version: 124.4
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests passed after 0.001 seconds.
+
+## Unit log tail
+Test Suite 'TrashReaderTests' passed at 2026-12-19 22:05:15.831.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.051 (0.052) seconds
+Test Suite 'UnitsListTests' started at 2026-12-19 22:05:15.831.
+Test Case '-[SufraTests.UnitsListTests testTheOneListHoldsTheNineUnits]' started.
+Test Case '-[SufraTests.UnitsListTests testTheOneListHoldsTheNineUnits]' passed (0.000 seconds).
+Test Case '-[SufraTests.UnitsListTests testTheParserReadsItsUnitsFromTheSameList]' started.
+Test Case '-[SufraTests.UnitsListTests testTheParserReadsItsUnitsFromTheSameList]' passed (0.001 seconds).
+Test Suite 'UnitsListTests' passed at 2026-12-19 22:05:15.832.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'WriteGateTests' started at 2026-12-19 22:05:15.833.
+Test Case '-[SufraTests.WriteGateTests testAccountLevelCallsPass]' started.
+Test Case '-[SufraTests.WriteGateTests testAccountLevelCallsPass]' passed (0.001 seconds).
+Test Case '-[SufraTests.WriteGateTests testBattalionWritesAreRefused]' started.
+Test Case '-[SufraTests.WriteGateTests testBattalionWritesAreRefused]' passed (0.002 seconds).
+Test Case '-[SufraTests.WriteGateTests testEverythingPassesWhenTheBuildMayWrite]' started.
+Test Case '-[SufraTests.WriteGateTests testEverythingPassesWhenTheBuildMayWrite]' passed (0.001 seconds).
+Test Case '-[SufraTests.WriteGateTests testReadsAlwaysPass]' started.
+Test Case '-[SufraTests.WriteGateTests testReadsAlwaysPass]' passed (0.001 seconds).
+Test Case '-[SufraTests.WriteGateTests testRecoveringYourOwnAccountIsNotABattalionWrite]' started.
+Test Case '-[SufraTests.WriteGateTests testRecoveringYourOwnAccountIsNotABattalionWrite]' passed (0.002 seconds).
+Test Case '-[SufraTests.WriteGateTests testTheAuthPathsAlwaysPass]' started.
+Test Case '-[SufraTests.WriteGateTests testTheAuthPathsAlwaysPass]' passed (0.001 seconds).
+Test Case '-[SufraTests.WriteGateTests testTheExportCallsAreReadsNotWrites]' started.
+Test Case '-[SufraTests.WriteGateTests testTheExportCallsAreReadsNotWrites]' passed (0.000 seconds).
+Test Suite 'WriteGateTests' passed at 2026-12-19 22:05:15.842.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.007 (0.009) seconds
+Test Suite 'SufraTests.xctest' passed at 2026-12-19 22:05:15.842.
+	 Executed 1097 tests, with 1 test skipped and 0 failures (0 unexpected) in 20.001 (49.687) seconds
+Test Suite 'All tests' passed at 2026-12-19 22:05:15.843.
+	 Executed 1097 tests, with 1 test skipped and 0 failures (0 unexpected) in 20.001 (49.694) seconds
+2026-12-19 22:05:19.217 xcodebuild[14540:42237] [MT] IDETestOperationsObserverDebug: 160.363 elapsed -- Testing started completed.
+2026-12-19 22:05:19.221 xcodebuild[14540:42237] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-19 22:05:19.221 xcodebuild[14540:42237] [MT] IDETestOperationsObserverDebug: 160.365 sec, +160.365 sec -- end
 
 Test session results, code coverage, and logs:
 	/Users/runner/work/Sufre-test/Sufre-test/Unit.xcresult
