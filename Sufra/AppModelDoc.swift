@@ -1,0 +1,143 @@
+import Foundation
+
+extension AppModel {
+
+    /// One way to change the battalion document: mutate the raw JSON, leave a line in the
+    /// log, push it with the version we hold. Every screen that writes goes through here so
+    /// no write can quietly skip the log or the version check.
+    /// §7 التسليم: the Mays changes hands — and when the owner hands it over, the responsibility
+    /// moves with it.
+    ///
+    /// The screen offers names from the battalion's roll, and a name is not an account. The
+    /// responsibility moves only when the recipient is an account that can hold it and the caller is
+    /// the owner; anything else is the cash handover it always was, and the app says so instead of
+    /// pretending. When it does move, it moves in **one call** (`hand_over`): the document and the
+    /// role together on the server, or neither.
+    func handOverDoc(to name: String, _ log: String,
+                     _ mutate: (inout [String: Any]) -> Void) async -> Bool {
+        guard session != nil, !battalionID.isEmpty else { return false }
+        error = nil
+        var docJSON = rawDoc
+        mutate(&docJSON)
+        if !log.isEmpty { appendLog(&docJSON, log) }
+
+        let ref = doc.officers.first(where: { $0.name == name })?.id ?? ""
+        let members = await battalionMembers() ?? []
+        let recipient = members.first(where: { !ref.isEmpty && $0.officerRef == ref })
+            ?? members.first(where: { $0.displayName == name })
+
+        switch HandoverTransfer.route(callerRole: member?.role, recipientUserID: recipient?.userID) {
+        case .documentOnly(let why):
+            await push(docJSON, expectedVersion: version)
+            if error == nil { notice = why }
+            return error == nil
+        case .transfer(let userID):
+            return await handOver(docJSON, to: userID)
+        }
+    }
+
+    /// The one call. On success the member row is read again, so the new role reaches the gate
+    /// without a relaunch: the owner who handed over lands on the officer's screens, and the man who
+    /// took it on the manager's.
+    func handOver(_ docJSON: [String: Any], to userID: String) async -> Bool {
+        guard let s = session else { return false }
+        if s.access == "demo" {
+            // demo: there is no server to answer with the new row, so the row changes here through
+            // the same path the answer would take.
+            applyDemo(docJSON)
+            if let me = member { member = me.withRole(Authority.deputy) }
+            memberState = .loaded
+            notice = HandoverTransfer.doneNotice
+            return error == nil
+        }
+        do {
+            let data = try await sendRaw(path: "/rest/v1/rpc/hand_over", method: "POST",
+                                         body: HandoverTransfer.payload(to: userID, base: version, data: docJSON),
+                                         token: s.access, extraHeaders: [:])
+            guard let newVersion = Self.versionFromRPC(data) else {
+                error = "السيرفر رد على التسليم بشكل مش متوقع، فمش متأكد إنه اتسجل. "
+                    + "اسحب لتحديث الشاشة وشوف، ولو الدور مش اتنقل كلّم مسؤول الميس."
+                return false
+            }
+            version = newVersion
+            notice = HandoverTransfer.doneNotice
+            await reloadMember()
+            return error == nil
+        } catch {
+            let api = error as? ApiError
+            let text = [api?.reason, api?.serverText, api?.message]
+                .compactMap { $0 }.joined(separator: " ")
+            self.error = HandoverTransfer.refusalMessage(text)
+                ?? (api?.message ?? error.localizedDescription)
+            return false
+        }
+    }
+
+    func writeDoc(_ log: String, _ mutate: (inout [String: Any]) -> Void) async -> Bool {
+        guard session != nil, !battalionID.isEmpty else { return false }
+        error = nil
+        var docJSON = rawDoc
+        mutate(&docJSON)
+        if !log.isEmpty { appendLog(&docJSON, log) }
+        // كل كتابة بتنضّف المستند من الصفوف اللي نافذتها خلصت: الشاشات بتحجبها عن العرض،
+        // لكن المستند كان بيفضل شايلها للأبد.
+        docJSON = DocPrune.applied(docJSON, now: Date().timeIntervalSince1970 * 1000)
+        await push(docJSON, expectedVersion: version)
+        return error == nil
+    }
+
+    /// Opens the last closed month again: the document goes back to what it was before the close,
+    /// period, meals, payments, counts and carried figures included. The closed state is
+    /// snapshotted first, so the reopen can itself be taken back with «تراجع عن آخر عملية».
+    /// Returns nil on success, or the reason it refused.
+    func reopenClosedMonth() async -> String? {
+        guard session != nil, !battalionID.isEmpty else { return "مش متصل بالكتيبة." }
+        if let problem = MonthCloseEngine.reopenProblem(rawDoc) { return problem }
+        guard let restored = MonthCloseEngine.reopened(rawDoc) else {
+            return "النسخة المحفوظة مش مقروءة، فمش هقدر أرجّع الشهر."
+        }
+        let label = MonthCloseEngine.closedMonth(rawDoc)?.label ?? "شهر مقفول"
+        guard let snapshotted = UndoStack.push(rawDoc, label: "فتح " + label,
+                                               at: Date().timeIntervalSince1970 * 1000) else {
+            return "قايمة التراجع فيها سطر مش مقروء، فمش هفتح الشهر."
+        }
+        var docJSON = restored
+        docJSON["undo"] = snapshotted["undo"]
+        appendLog(&docJSON, "فتح الشهر المقفول وترجيع الأرصدة")
+        await push(docJSON, expectedVersion: version)
+        return error
+    }
+
+    /// Reads and writes a named array inside the document, which is how most of the small
+    /// screens keep their rows.
+    ///
+    /// The array is read row by row before it is written back. One entry that was not a row used
+    /// to fail the whole cast, so this write put its one row in place of every row already there
+    /// (item 77ب).
+    func appendRow(_ key: String, row: [String: Any], log: String) async -> Bool {
+        guard var rows = DocRows.writable(rawDoc, key) else { return refuseRowsWrite() }
+        rows.append(row)
+        return await writeDoc(log) { doc in doc[key] = rows }
+    }
+
+    func removeRow(_ key: String, where match: (([String: Any]) -> Bool), log: String) async -> Bool {
+        guard var rows = DocRows.writable(rawDoc, key) else { return refuseRowsWrite() }
+        rows.removeAll(where: match)
+        return await writeDoc(log) { doc in doc[key] = rows }
+    }
+
+    /// The rows a screen may rewrite. nil when the array holds an entry that is not a row.
+    func writableRows(_ key: String) -> [[String: Any]]? { DocRows.writable(rawDoc, key) }
+
+    /// Says why a write did not happen, in a sentence, and answers false for the caller to return.
+    @discardableResult
+    func refuseRowsWrite() -> Bool {
+        error = "القايمة فيها سطر مش مقروء، فمش هكتب فوقها. شوف السطر الغريب الأول."
+        return false
+    }
+
+    /// The rows of a named array, newest last.
+    func rows(_ key: String) -> [[String: Any]] {
+        DocRows.read(rawDoc, key).rows
+    }
+}
