@@ -1,0 +1,128 @@
+import XCTest
+
+final class SufraUITests: XCTestCase {
+
+    override func setUpWithError() throws {
+        continueAfterFailure = false
+    }
+
+    private func attach(_ name: String, _ shot: XCUIScreenshot) {
+        let attachment = XCTAttachment(screenshot: shot)
+        attachment.name = name
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+
+    private func freshApp() -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchEnvironment["SUFRA_RESET_SESSION"] = "1"
+        app.launchEnvironment["SUFRA_RESET_LOCKOUT"] = "1"
+        return app
+    }
+
+    func testA_SignInAndScreens() throws {
+        let env = ProcessInfo.processInfo.environment
+        guard let email = env["SUFRA_TEST_EMAIL"], !email.isEmpty,
+              let password = env["SUFRA_TEST_PASSWORD"], !password.isEmpty
+        else {
+            // no account, so nothing can be proved: a skip says so, a green pass would not
+            throw XCTSkip("no credentials supplied, so the signed-in walk cannot be proved")
+        }
+
+        let app = freshApp()
+        app.launch()
+
+        let emailField = app.textFields["signin.email"]
+        XCTAssertTrue(emailField.waitForExistence(timeout: 90), "sign-in screen did not render")
+        attach("01-signin", app.screenshot())
+
+        emailField.tap()
+        emailField.typeText(email)
+        let passwordField = app.secureTextFields["signin.password"]
+        passwordField.tap()
+        passwordField.typeText(password)
+        app.buttons["signin.submit"].tap()
+
+        // the app opens on الرئيسية, the same screen the web app opens on
+        let cash = app.staticTexts["home.cash"]
+        let signedIn = cash.waitForExistence(timeout: 120)
+        attach("02-after-signin", app.screenshot())
+        if !signedIn {
+            print("SHOTS: sign-in did not reach الرئيسية")
+            print(app.debugDescription)
+        }
+        XCTAssertTrue(signedIn, "sign-in did not reach الرئيسية")
+        print("SHOTS: signed in and الرئيسية rendered")
+
+        // اليومية is no longer a tab by decision: the day close is pushed from الرئيسية
+        let dayClose = app.descendants(matching: .any).matching(identifier: "home.dayclose").firstMatch
+        if dayClose.waitForExistence(timeout: 20) {
+            dayClose.tap()
+            if app.staticTexts["day.net"].waitForExistence(timeout: 40) {
+                attach("03-day", app.screenshot())
+                print("SHOTS: day screen rendered")
+                for i in 1...3 {
+                    app.swipeUp()
+                    sleep(1)
+                    attach("03-day-scroll\(i)", app.screenshot())
+                }
+                print("SHOTS: day screen scrolled to the balance")
+            } else {
+                XCTFail("تقفيل اليوم did not render, so 03-day is missing from the build's pictures")
+            }
+            if app.navigationBars.buttons.element(boundBy: 0).exists {
+                app.navigationBars.buttons.element(boundBy: 0).tap()
+            }
+            sleep(2)
+        } else {
+            XCTFail("the تقفيل اليوم shortcut is not on الرئيسية, so 03-day is missing")
+        }
+
+        // sign out lives in حسابي, reached from المزيد
+        if app.tapTab("المزيد", timeout: 20) {
+            let account = app.staticTexts["حسابي"]
+            if account.waitForExistence(timeout: 20) {
+                account.tap()
+                let signOut = app.buttons["account.signOut"]
+                if signOut.waitForExistence(timeout: 20) {
+                    signOut.tap()
+                    let confirm = app.buttons["خروج"]
+                    if confirm.waitForExistence(timeout: 10) { confirm.tap() }
+                }
+            }
+        }
+        sleep(2)
+        XCTAssertTrue(app.textFields["signin.email"].waitForExistence(timeout: 30))
+    }
+
+    func testB_LockoutAfterFiveWrongPasswords() throws {
+        let app = freshApp()
+        app.launch()
+
+        let emailField = app.textFields["signin.email"]
+        XCTAssertTrue(emailField.waitForExistence(timeout: 90))
+        emailField.tap()
+        emailField.typeText("lockout-probe@example.invalid")
+
+        let passwordField = app.secureTextFields["signin.password"]
+        passwordField.tap()
+        passwordField.typeText("definitely-wrong")
+
+        for attempt in 1...5 {
+            app.buttons["signin.submit"].tap()
+            sleep(3)
+            print("LOCKOUT: attempt \(attempt) done")
+        }
+
+        let locked = app.staticTexts["signin.lockout"]
+        let appeared = locked.waitForExistence(timeout: 30)
+        attach("04-lockout", app.screenshot())
+        if appeared {
+            print("LOCKOUT: message = " + locked.label)
+        } else {
+            print("LOCKOUT: no lockout message")
+            print(app.debugDescription)
+        }
+        XCTAssertTrue(appeared, "the five-attempt lockout did not engage")
+    }
+}
