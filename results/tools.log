@@ -1,0 +1,12 @@
+--- row_check: 5 finding(s), 0 new
+--- model_check: 0 finding(s), 0 new
+--- member_check: 0 finding(s), 0 new
+--- view_check: 0 finding(s), 0 new
+--- binding_check: 0 finding(s), 0 new
+--- call_check: 0 finding(s), 0 new
+--- init_check: 0 finding(s), 0 new
+--- foreach_check: 0 finding(s), 0 new
+--- scope_check: 0 finding(s), 0 new
+--- shadow_check: 0 finding(s), 0 new
+--- error_check: ok
+--- no new findings
