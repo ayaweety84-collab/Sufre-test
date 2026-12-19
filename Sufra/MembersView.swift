@@ -1,0 +1,511 @@
+import SwiftUI
+import UIKit
+
+/// الدعوات والأعضاء: who is in the battalion, which officer still needs an invite, the deputy
+/// invites, and — for the platform admin — the codes that open a new battalion.
+struct MembersView: View {
+    @EnvironmentObject var model: AppModel
+
+    @State private var members: [BattalionMember] = []
+    @State private var invites: [Invite] = []
+    @State private var loading = false
+    @State private var busy = false
+    @State private var deputyName = ""
+    /// the manager row a discharge is about. It is the row that was on screen, not a fresh
+    /// lookup in `members`: a list that reloaded between the drawing and the tap used to turn
+    /// the tap into nothing (١٨٦), and the alert used to clear this before the work read it (٢٦٠).
+    @State private var removing = PendingDecision<AdminMemberRow>()
+    /// الكود اللي مستني تأكيد إلغاء، والدعوة كمان: الإلغاء ما بيرجعش
+    @State private var revokingInvite: String?
+    @State private var revokingAdminCode: String?
+    /// كود استرجاع بيتصدر للمسؤول: العضو المختار، والكود اللي بيتعرض مرة واحدة، والسطر اللي يتقال
+    @State private var recoveryFor = ""
+    @State private var recoveryCode: String?
+    @State private var recoveryNote = ""
+    @State private var note = ""
+    /// `note` بتحمل رفض أو خطأ دايمًا؛ الحالة دي بتخلي لونه أحمر بدل لون المعلومة
+    @State private var noteTone: NoteTone = .error
+    @State private var admin = false
+    @State private var codes: [AdminCode] = []
+    @State private var battalions: [AdminBattalion] = []
+    @State private var newCodeNote = ""
+    /// «اتنسخ» اللي بيظهر بعد النسخ، وبيفضل `Clipboard.feedbackSeconds` وبعدها بيختفي
+    @State private var copiedNote = ""
+
+    private var isOwner: Bool { model.member?.role == "owner" }
+    /// Invitations are a server feature: the demo shows the screen and the rows it would carry, and
+    /// says plainly that nothing here is sent until he signs in with his own battalion.
+    private var isDemo: Bool { model.session?.access == "demo" }
+    private var isManager: Bool { Authority.isManager(model.member?.role) }
+
+    private var officers: [Officer] { model.doc.officers }
+    private var admins: [BattalionMember] { members.filter { $0.role != "officer" } }
+    private var deputyInvites: [Invite] { invites.filter { $0.kind == "deputy" } }
+
+    /// One row per officer on the roll, with the two lookups done once here so the row body stays
+    /// small: two `first { }` lookups inside one expression is what stalled the type checker.
+    private var officerRows: [OfficerInviteRow] {
+        officers.map { officer in
+            let member = members.first { $0.officerRef == officer.id }
+            let invite = invites.first { $0.kind == "officer" && $0.officerRef == officer.id }
+            return OfficerInviteRow(id: officer.id,
+                                    name: officer.name,
+                                    state: InvitesEngine.officerState(registered: member != nil,
+                                                                      invite: invite),
+                                    registered: member != nil,
+                                    needsInvite: member == nil && invite == nil,
+                                    code: invite?.code ?? "",
+                                    why: member == nil ? nil : InvitesEngine.linkedAccountNote)
+        }
+    }
+
+    /// The managers list. A deputy can be removed here; when he cannot, the row says why.
+    private var adminRows: [AdminMemberRow] {
+        let myRole = model.member?.role
+        return admins.map { member in
+            let why = InvitesEngine.dischargeProblem(actor: myRole, role: member.role,
+                                                     linkedOfficer: !member.officerRef.isEmpty,
+                                                     found: true)
+            return AdminMemberRow(id: member.userID,
+                                  name: member.displayName,
+                                  title: member.displayName + " ("
+                                      + InvitesEngine.roleLabel(member.role) + ")",
+                                  removable: why == nil,
+                                  why: why)
+        }
+    }
+
+    var body: some View {
+        ScreenList("members.root") {
+            // ١٧٤: رسالة الرفض فوق، عند عين اللي بيدوس
+            // الشاشة: MembersView
+            if let err = model.error {
+            KitSection {
+            Text(err).font(.system(size: 13)).foregroundColor(Theme.red)
+            .listRowBackground(Color.clear)
+            }
+            
+            }
+            if isDemo {
+                KitSection {
+                    Text("دي شاشة الدعوات زي ما بتظهر مع كتيبة حقيقية — الدعوات بتبعت لما تسجل دخول بكتيبتك.")
+                        .font(.system(size: 12)).foregroundColor(Theme.muted)
+                        .listRowBackground(Theme.card)
+                }
+
+            }
+            KitSection("الضباط والدعوات") {
+                ForEach(officerRows) { row in
+                    OfficerInviteRowView(row: row,
+                                         busy: busy,
+                                         onInvite: { Task { await invite(row) } },
+                                         onCopy: { copyCode(row) },
+                                         onRevoke: { revoke(row.code) })
+                    .listRowBackground(Theme.card)
+                }
+                Text(InvitesEngine.expiryNote)
+                    .font(.system(size: 11))
+                    .foregroundColor(Theme.muted)
+                    .listRowBackground(Theme.card)
+            }
+
+
+            // ١٤٥ — القسم كان بيتشال بالكامل لما مفيش مسؤولين، فزرار «+ دعوة نائب مسؤول ميس»
+            // كان بيختفي في كتيبة جديدة. القسم بقى دايمًا موجود، والفاضي بيقول إنه فاضي.
+            KitSection("المسؤولون") {
+                if admins.isEmpty && deputyInvites.isEmpty {
+                    Text(InvitesEngine.noAdminsNote)
+                        .font(.system(size: 12))
+                        .foregroundColor(Theme.muted)
+                        .accessibilityIdentifier("members.noAdmins")
+                        .listRowBackground(Theme.card)
+                }
+                Group {
+                    ForEach(adminRows) { row in
+                        AdminMemberRowView(row: row, onRemove: { askRemove(row) })
+                            .listRowBackground(Theme.card)
+                    }
+                    ForEach(deputyInvites) { invite in
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("دعوة نائب: " + invite.displayName)
+                                .font(.system(size: 13)).foregroundColor(Theme.label)
+                            HStack(spacing: 12) {
+                                Text(InvitesEngine.display(invite.code))
+                                    .font(.system(size: 12)).foregroundColor(Theme.muted)
+                                    .environment(\.layoutDirection, .leftToRight)
+                                Button("انسخ") { copy(InvitesEngine.normalise(invite.code)) }
+                                    .font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.terra)
+                                Button("إلغاء") { revoke(invite.code) }
+                                    .font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.red)
+                            }
+                        }
+                        .listRowBackground(Theme.card)
+                    }
+                    if isOwner {
+                        FieldRow(label: "اسم النائب", text: $deputyName)
+                            .listRowBackground(Theme.card)
+                        Button("+ دعوة نائب مسؤول ميس") {
+                            Task { await inviteDeputy() }
+                        }
+                        .font(.system(size: 13, weight: .semibold)).foregroundColor(Theme.terra)
+                        .disabled(busy || deputyName.trimmingCharacters(in: .whitespaces).isEmpty)
+                        .listRowBackground(Theme.card)
+                    }
+                }
+
+            }
+
+            if isManager && !members.isEmpty {
+                KitSection("كود استرجاع لعضو") {
+                    Picker("العضو", selection: $recoveryFor) {
+                        ForEach(members, id: \.userID) { m in
+                            Text(m.displayName).tag(m.userID)
+                        }
+                    }
+                    Button("اصدر كود استرجاع") { Task { await issueRecovery() } }
+                        .font(.system(size: 13, weight: .semibold)).foregroundColor(Theme.terra)
+                        .disabled(busy || recoveryFor.isEmpty)
+                    if !recoveryNote.isEmpty {
+                        Text(recoveryNote).font(.system(size: 12)).foregroundColor(Theme.terra)
+                    }
+                    if let recoveryCode {
+                        HStack(spacing: 12) {
+                            Text(InvitesEngine.display(recoveryCode))
+                                .font(.system(size: 14, weight: .semibold)).foregroundColor(Theme.label)
+                                .environment(\.layoutDirection, .leftToRight)
+                                .accessibilityIdentifier("members.recoveryCode")
+                            Button("انسخ") {
+                                UIPasteboard.general.string = InvitesEngine.normalise(recoveryCode)
+                            }
+                            .font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.terra)
+                        }
+                    }
+                }
+                .listRowBackground(Theme.card)
+            }
+
+            if !note.isEmpty {
+                KitSection {
+                    Text(note).font(.system(size: 12))
+                        .foregroundColor(noteTone.color(info: Theme.terra))
+                        .listRowBackground(Theme.card)
+                }
+
+            }
+
+            if !copiedNote.isEmpty {
+                KitSection {
+                    Text(copiedNote)
+                        .font(.system(size: 12, weight: .semibold))
+                        .foregroundColor(Theme.green)
+                        .listRowBackground(Theme.card)
+                        .accessibilityIdentifier("members.copied")
+                }
+            }
+
+            if admin {
+                adminSection
+            }
+        }
+        // nothing on this screen sends anything in the demo: the rows show the shape, the actions
+        // are inert, and the line above the list says why
+        .disabled(isDemo)
+        .refreshable { await load() }
+        .task { await load() }
+        .navigationTitle("الدعوات والأعضاء")
+        .navigationBarTitleDisplayMode(.inline)
+        .alert(InvitesEngine.dischargeQuestion(removing.row?.name ?? ""), isPresented: Binding(
+            get: { removing.isAsking },
+            set: { if !$0 { removing.cancel() } }
+        )) {
+            // the row is taken before the alert closes: reading it afterwards read nil, so «فصل» did
+            // nothing at all (٢٦٠)
+            Button("فصل", role: .destructive) {
+                if let target = removing.take() { Task { await discharge(target) } }
+            }
+            Button("إلغاء", role: .cancel) { removing.cancel() }
+        }
+        .alert(InvitesEngine.revokeQuestion("الدعوة"),
+               isPresented: Binding(get: { revokingInvite != nil },
+                                    set: { if !$0 { revokingInvite = nil } })) {
+            Button("إلغاء الدعوة", role: .destructive) { Task { await revokeInviteNow() } }
+            Button("رجوع", role: .cancel) { revokingInvite = nil }
+        }
+    }
+
+    @ViewBuilder
+    private var adminSection: some View {
+        KitSection("لوحة الأدمن — الأكواد") {
+            ForEach(codes) { code in
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack {
+                        Text(InvitesEngine.display(code.code))
+                            .font(.system(size: 13, weight: .semibold)).foregroundColor(Theme.label)
+                            .environment(\.layoutDirection, .leftToRight)
+                        Spacer()
+                        Text(InvitesEngine.adminState(usedAt: code.usedAt, expiresAt: code.expiresAt,
+                                                      now: Date()))
+                            .font(.system(size: 11)).foregroundColor(Theme.muted)
+                    }
+                    if !code.note.isEmpty || !code.battalionName.isEmpty {
+                        Text(code.note + (code.battalionName.isEmpty ? "" : " · " + code.battalionName))
+                            .font(.system(size: 11)).foregroundColor(Theme.muted)
+                    }
+                    HStack(spacing: 12) {
+                        Button("انسخ") { copy(InvitesEngine.normalise(code.code)) }
+                            .font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.terra)
+                        Button("إلغاء") { revokeAdmin(code.code) }
+                            .font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.red)
+                    }
+                }
+                .listRowBackground(Theme.card)
+            }
+            FieldRow(label: "ملاحظة للكود (مثلاً اسم الكتيبة)", text: $newCodeNote)
+                .listRowBackground(Theme.card)
+            Button("كوّد كتيبة جديدة") { Task { await makeCode() } }
+                .font(.system(size: 13, weight: .semibold)).foregroundColor(Theme.terra)
+                .disabled(busy)
+                .listRowBackground(Theme.card)
+        }
+        .alert(InvitesEngine.revokeQuestion("كود الكتيبة"),
+               isPresented: Binding(get: { revokingAdminCode != nil },
+                                    set: { if !$0 { revokingAdminCode = nil } })) {
+            Button("إلغاء الكود", role: .destructive) { Task { await revokeAdminNow() } }
+            Button("رجوع", role: .cancel) { revokingAdminCode = nil }
+        }
+
+
+        KitSection("الكتائب (\(battalions.count))") {
+            ForEach(battalions) { b in
+                HStack {
+                    Text(b.name).font(.system(size: 13)).foregroundColor(Theme.label)
+                    Spacer()
+                    Text("\(b.members) عضو").font(.system(size: 11)).foregroundColor(Theme.muted)
+                }
+                .listRowBackground(Theme.card)
+            }
+            Text("بتشوف الأسماء والأعداد بس، مش بيانات الميس.")
+                .font(.system(size: 11))
+                .foregroundColor(Theme.muted)
+                .listRowBackground(Theme.card)
+        }
+
+    }
+
+    private func load() async {
+        loading = true
+        if let rows = await model.battalionMembers() {
+            members = rows
+        } else {
+            members = []
+            note = InvitesEngine.rosterMissing
+        }
+        invites = await model.openInvites()
+        if await model.isAdmin() {
+            admin = true
+            codes = await model.adminCodes()
+            battalions = await model.adminBattalions()
+        }
+        loading = false
+    }
+
+    private func invite(_ row: OfficerInviteRow) async {
+        busy = true
+        defer { busy = false }
+        note = ""
+        noteTone = .error
+        if let problem = await model.createInvite(kind: "officer", officerRef: row.id,
+                                                  name: row.name) {
+            note = problem
+        }
+        await load()
+    }
+
+    private func copyCode(_ row: OfficerInviteRow) {
+        copy(InvitesEngine.normalise(row.code))
+    }
+
+    /// بينسخ ويقول «اتنسخ» ثانية ونص، وبعدها بيمسح الرد. لو اتداس تاني في النص، الرد بيرجع يبدأ.
+    private func copy(_ text: String) {
+        guard Clipboard.copy(text) else { return }
+        copiedNote = Clipboard.copied
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: UInt64(Clipboard.feedbackSeconds * 1_000_000_000))
+            copiedNote = ""
+        }
+    }
+
+    /// The member row behind a list row: the discharge call needs the account, not just the name.
+    private func askRemove(_ row: AdminMemberRow) {
+        removing.ask(row)
+    }
+
+    private func inviteDeputy() async {
+        busy = true
+        defer { busy = false }
+        note = ""
+        noteTone = .error
+        let name = deputyName.trimmingCharacters(in: .whitespaces)
+        let taken = admins.map { $0.displayName } + deputyInvites.map { $0.displayName }
+        if let problem = InvitesEngine.deputyNameProblem(name, taken: taken) {
+            note = problem
+            return
+        }
+        if let problem = await model.createInvite(kind: "deputy", officerRef: nil, name: name) {
+            note = problem
+        } else {
+            deputyName = ""
+        }
+        await load()
+    }
+
+    private func revoke(_ code: String) {
+        revokingInvite = code
+    }
+
+    private func revokeInviteNow() async {
+        guard let code = revokingInvite else { return }
+        revokingInvite = nil
+        busy = true
+        defer { busy = false }
+        _ = await model.revokeInvite(code)
+        await load()
+    }
+
+    private func discharge(_ target: AdminMemberRow) async {
+        busy = true
+        defer { busy = false }
+        note = ""
+        if await model.dischargeMember(userID: target.id, name: target.name) {
+            note = "تم فصل " + target.name + "."
+        } else if model.error == nil {
+            note = InvitesEngine.rosterMissing
+        }
+        await load()
+    }
+
+    private func issueRecovery() async {
+        busy = true
+        defer { busy = false }
+        recoveryNote = ""
+        recoveryCode = nil
+        let result = await model.issueRecoveryCode(userID: recoveryFor)
+        recoveryCode = result.code
+        if let problem = result.problem {
+            recoveryNote = problem
+        } else if let name = members.first(where: { $0.userID == recoveryFor })?.displayName {
+            recoveryNote = RecoveryCode.issueNote(name)
+        }
+    }
+
+    private func makeCode() async {
+        busy = true
+        defer { busy = false }
+        if await model.adminNewCode(note: newCodeNote) { newCodeNote = "" }
+        codes = await model.adminCodes()
+    }
+
+    private func revokeAdmin(_ code: String) {
+        revokingAdminCode = code
+    }
+
+    private func revokeAdminNow() async {
+        guard let code = revokingAdminCode else { return }
+        revokingAdminCode = nil
+        busy = true
+        defer { busy = false }
+        _ = await model.adminRevokeCode(code)
+        codes = await model.adminCodes()
+    }
+}
+
+/// One officer on the roll as the members screen shows him: his name, what the list says about his
+/// account, whether he still needs an invite, and the code when he has one.
+struct OfficerInviteRow: Identifiable {
+    let id: String
+    let name: String
+    let state: String
+    let registered: Bool
+    let needsInvite: Bool
+    let code: String
+    /// why his account cannot be cut loose from this screen, when it cannot
+    let why: String?
+}
+
+struct OfficerInviteRowView: View {
+    let row: OfficerInviteRow
+    let busy: Bool
+    let onInvite: () -> Void
+    let onCopy: () -> Void
+    let onRevoke: () -> Void
+
+    private var stateColor: Color { row.registered ? Theme.green : Theme.muted }
+    private var hasCode: Bool { !row.code.isEmpty }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 5) {
+            HStack {
+                Text(row.name).font(.system(size: 14, weight: .semibold))
+                    .foregroundColor(Theme.label)
+                Spacer()
+                Text(row.state)
+                    .font(.system(size: 11))
+                    .foregroundColor(stateColor)
+                    .environment(\.layoutDirection, .leftToRight)
+            }
+            if let why = row.why {
+                Text(why)
+                    .font(.system(size: 10))
+                    .foregroundColor(Theme.muted)
+            }
+            HStack(spacing: 12) {
+                if row.needsInvite {
+                    Button("دعوة", action: onInvite)
+                        .font(.system(size: 12, weight: .semibold))
+                        .foregroundColor(Theme.terra)
+                }
+                if hasCode {
+                    Button("انسخ الكود", action: onCopy)
+                        .font(.system(size: 12, weight: .semibold))
+                        .foregroundColor(Theme.terra)
+                    Button("إلغاء الكود", action: onRevoke)
+                        .font(.system(size: 12, weight: .semibold))
+                        .foregroundColor(Theme.red)
+                }
+                Spacer()
+            }
+            .disabled(busy)
+        }
+    }
+}
+
+/// One manager on the list: a deputy he can discharge, or the reason the button is not there.
+struct AdminMemberRow: Identifiable {
+    let id: String
+    let name: String
+    let title: String
+    let removable: Bool
+    let why: String?
+}
+
+struct AdminMemberRowView: View {
+    let row: AdminMemberRow
+    let onRemove: () -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            HStack {
+                Text(row.title).font(.system(size: 13)).foregroundColor(Theme.label)
+                Spacer()
+                if row.removable {
+                    Button("فصل", action: onRemove)
+                        .font(.system(size: 12, weight: .semibold))
+                        .foregroundColor(Theme.red)
+                }
+            }
+            if let why = row.why {
+                Text(why).font(.system(size: 10)).foregroundColor(Theme.muted)
+            }
+        }
+    }
+}
