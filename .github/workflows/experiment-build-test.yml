@@ -1,0 +1,167 @@
+name: experiment-build-test
+
+# Controlled experiment workflow: build + unit tests only, demo/local, no secrets.
+# Results are published to the experiment-results branch so they can be read back
+# without Actions API access.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: experiment-build-test
+  cancel-in-progress: false
+
+jobs:
+  build-test:
+    runs-on: macos-15
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Restore binary assets from base64
+        run: |
+          set -e
+          for b in Sufra/Assets.xcassets/AppIcon.appiconset/icon-1024.png.b64 Sufra/Assets.xcassets/Logo.imageset/logo.png.b64; do
+            out="${b%.b64}"
+            if [ ! -f "$out" ]; then base64 -D -i "$b" -o "$out"; fi
+          done
+          echo "9ab8f70a5a34e7f8bc8755744f6065b53726b79c33f88cedf69a2aa2324157ac  Sufra/Assets.xcassets/AppIcon.appiconset/icon-1024.png" | shasum -a 256 -c -
+          echo "6f011f09ea6928ea4553912ee8d79fc06a87d58d3ae157ca289d5338d5b838ef  Sufra/Assets.xcassets/Logo.imageset/logo.png" | shasum -a 256 -c -
+
+      - name: Toolchain
+        run: |
+          xcodebuild -version
+          swift --version
+          xcrun simctl list devices available | sed -n '1,20p'
+
+      - name: Generate Xcode project
+        id: gen
+        run: |
+          if ! command -v xcodegen >/dev/null 2>&1; then brew install xcodegen; fi
+          xcodegen --version
+          xcodegen generate
+
+      - name: Tools checkers
+        id: tools
+        continue-on-error: true
+        run: |
+          python3 Tools/check_all.py > tools.log 2>&1; code=$?
+          tail -n 60 tools.log
+          exit $code
+
+      - name: Gate (static checks + tests, no Xcode)
+        id: gate
+        continue-on-error: true
+        run: |
+          tools/gate/gate.sh > gate.log 2>&1; code=$?
+          tail -n 60 gate.log
+          exit $code
+
+      - name: Build for testing
+        id: build
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing \
+            -project Sufra.xcodeproj \
+            -scheme Sufra \
+            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            -derivedDataPath compilecheck \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            > build.log 2>&1; code=$?
+          grep -m 60 -E "error:" build.log || true
+          grep -m 5 -E "BUILD SUCCEEDED|BUILD FAILED" build.log || true
+          exit $code
+
+      - name: Unit tests
+        id: unit
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          rm -rf Unit.xcresult
+          xcodebuild test \
+            -project Sufra.xcodeproj \
+            -scheme Sufra \
+            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            -only-testing:SufraTests \
+            -resultBundlePath Unit.xcresult \
+            > unit.log 2>&1; code=$?
+          grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" unit.log | tail -5 || true
+          grep -m 60 -E "Test Case .* failed" unit.log || true
+          exit $code
+
+      - name: Publish results to experiment-results branch
+        if: always()
+        env:
+          RUN_NUMBER: ${{ github.run_number }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          COMMIT_SHA: ${{ github.sha }}
+          GEN_OUTCOME: ${{ steps.gen.outcome }}
+          TOOLS_OUTCOME: ${{ steps.tools.outcome }}
+          GATE_OUTCOME: ${{ steps.gate.outcome }}
+          BUILD_OUTCOME: ${{ steps.build.outcome }}
+          UNIT_OUTCOME: ${{ steps.unit.outcome }}
+        run: |
+          mkdir -p results
+          {
+            echo "# Experiment run results"
+            echo "- run_number: $RUN_NUMBER"
+            echo "- run_id: $RUN_ID"
+            echo "- run_url: $RUN_URL"
+            echo "- commit: $COMMIT_SHA"
+            echo "- generate: $GEN_OUTCOME"
+            echo "- tools: $TOOLS_OUTCOME"
+            echo "- gate: $GATE_OUTCOME"
+            echo "- build: $BUILD_OUTCOME"
+            echo "- unit: $UNIT_OUTCOME"
+            echo ""
+            echo "## Unit test summary lines"
+            grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" unit.log 2>/dev/null | tail -10 || echo "(no unit.log)"
+            echo ""
+            echo "## Failing tests"
+            grep -E "Test Case .* failed" unit.log 2>/dev/null | sort -u | head -100 || echo "(none found)"
+            echo ""
+            echo "## Build errors (first 60)"
+            grep -m 60 -E "error:" build.log 2>/dev/null || echo "(none)"
+            echo ""
+            echo "## Tools log tail"
+            tail -n 40 tools.log 2>/dev/null || echo "(no tools.log)"
+            echo ""
+            echo "## Gate log tail"
+            tail -n 40 gate.log 2>/dev/null || echo "(no gate.log)"
+            echo ""
+            echo "## Unit log tail"
+            tail -n 40 unit.log 2>/dev/null || echo "(no unit.log)"
+          } > results/summary.md
+          cp unit.log results/unit.log 2>/dev/null || true
+          cp build.log results/build.log 2>/dev/null || true
+          cp tools.log results/tools.log 2>/dev/null || true
+          cp gate.log results/gate.log 2>/dev/null || true
+          git config user.name "sufra-experiment"
+          git config user.email "experiment@localhost"
+          git fetch origin experiment-results 2>/dev/null || true
+          if git rev-parse --verify origin/experiment-results >/dev/null 2>&1; then
+            git checkout -B experiment-results origin/experiment-results
+          else
+            git checkout --orphan experiment-results
+            git rm -rf --cached . >/dev/null 2>&1 || true
+          fi
+          git add results
+          git commit -m "results: run $RUN_NUMBER @ $COMMIT_SHA" || echo "nothing to commit"
+          git push origin experiment-results
+
+      - name: Final gate
+        if: always()
+        run: |
+          if [ "${{ steps.build.outcome }}" != "success" ]; then echo "BUILD FAILED"; exit 1; fi
+          if [ "${{ steps.unit.outcome }}" != "success" ]; then echo "UNIT TESTS FAILED"; exit 1; fi
+          echo "build + unit tests passed"
