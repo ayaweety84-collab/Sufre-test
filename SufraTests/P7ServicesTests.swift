@@ -77,7 +77,7 @@ final class P7ServicesTests: XCTestCase {
         let centre = FakeCentre()
         centre.failOn = "sufra.reminder.x"
         let problem = await NotificationScheduler.sync([reminder("x")], centre: centre)
-        XCTAssertEqual(problem, "التنبيه «تنبيه x» مش اتسجل على الموبايل.")
+        XCTAssertEqual(problem, "التنبيهات دي مش اتسجلت على الموبايل: تنبيه x. جرّب تاني.")
     }
 }
 
