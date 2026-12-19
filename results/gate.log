@@ -1,1 +1,721 @@
-/Users/runner/work/_temp/5f98f07e-30c5-4c83-b75f-fb59b2818e43.sh: line 1: tools/gate/gate.sh: Permission denied
+الفحص سليم: 12 دالة private، 396 نوع، ومفيش `error =` جوّه catch
+البوابة: 103 ملف مصدر، 147 ملف تست — من /Users/runner/work/Sufre-test/Sufre-test
+Building for debugging...
+[0/7] /Users/runner/work/Sufre-test/Sufre-test/.gate-build/.build/arm64-apple-macosx/debug/SufraGatePackageTests.derived/runner.swift
+[1/7] Write sources
+[4/7] Write swift-version--79AA4F9932D1E87A.txt
+[6/50] Emitting module Sufra
+[7/71] Compiling Sufra HandoverRules.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[8/71] Compiling Sufra HomeEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[9/71] Compiling Sufra InvitesEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[10/71] Compiling Sufra IssueEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[11/71] Compiling Sufra ItemNames.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[12/71] Compiling Sufra JoinDate.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[13/71] Compiling Sufra ListCut.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[14/71] Compiling Sufra ListState.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[15/71] Compiling Sufra LogEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[16/71] Compiling Sufra MealDraft.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[17/71] Compiling Sufra MealEdit.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[18/71] Compiling Sufra MealEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[19/71] Compiling Sufra MealNudgeTarget.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[20/71] Compiling Sufra MealWriter.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[21/71] Compiling Sufra MemberExport.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[22/71] Compiling Sufra Models.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[23/71] Compiling Sufra MonitorEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[24/71] Compiling Sufra MonitorPlan.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[25/71] Compiling Sufra MonthCloseEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[26/71] Compiling Sufra NumberField.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[27/71] Compiling Sufra NumberInput.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/MemberExport.swift:366:65: error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+ 12 | /// واللي مربوطة بـ`user_id` (`payment_requests`, `messages`, `member_settlements`) مالهاش المشكلة
+ 13 | /// دي أصلًا، وبتتنسب بالهوية على طول.
+ 14 | enum MemberExport {
+    |      `- note: add @available attribute to enclosing enum
+ 15 | 
+ 16 |     // MARK: النسبة
+    :
+340 | 
+341 |     /// JSON بمفاتيح ثابتة الترتيب، عشان نفس البيانات تطلع نفس الملف في كل مرة.
+342 |     static func json(_ package: Package) -> String {
+    |                 `- note: add @available attribute to enclosing static method
+343 |         func line(_ l: Line) -> [String: Any] {
+344 |             var row: [String: Any] = ["date": l.date, "kind": l.kind, "note": l.note]
+    :
+364 |         guard let data = try? JSONSerialization.data(withJSONObject: root,
+365 |                                                      options: [.prettyPrinted, .sortedKeys,
+366 |                                                                .withoutEscapingSlashes]),
+    |                                                                 |- error: 'withoutEscapingSlashes' is only available in macOS 10.15 or newer
+    |                                                                 `- note: add 'if #available' version check
+367 |               let text = String(data: data, encoding: .utf8)
+368 |         else { return "{}" }
+[28/92] Compiling Sufra AccountColumns.swift
+[29/92] Compiling Sufra AccountDeletion.swift
+[30/92] Compiling Sufra ActionReply.swift
+[31/92] Compiling Sufra AppLock.swift
+[32/92] Compiling Sufra AppMode.swift
+[33/92] Compiling Sufra AppVersion.swift
+[34/92] Compiling Sufra ArabicText.swift
+[35/92] Compiling Sufra AuditEngine.swift
+[36/92] Compiling Sufra Authority.swift
+[37/92] Compiling Sufra BalanceEngine.swift
+[38/92] Compiling Sufra BooksEngine.swift
+[39/92] Compiling Sufra BooksTime.swift
+[40/92] Compiling Sufra CameraAccess.swift
+[41/92] Compiling Sufra CarriedFigure.swift
+[42/92] Compiling Sufra CashCount.swift
+[43/92] Compiling Sufra ChatEngine.swift
+[44/92] Compiling Sufra ChatLive.swift
+[45/92] Compiling Sufra ChatReply.swift
+[46/92] Compiling Sufra ChefEngine.swift
+[47/92] Compiling Sufra CodeAttempts.swift
+[48/92] Compiling Sufra Config.swift
+[49/92] Compiling Sufra CountRecord.swift
+[50/92] Compiling Sufra DailyCloseEngine.swift
+[51/92] Compiling Sufra DayPick.swift
+[52/92] Compiling Sufra DeficitSplit.swift
+[53/92] Compiling Sufra DemoSamples.swift
+[54/92] Compiling Sufra DeviceCheckFigures.swift
+[55/92] Compiling Sufra DocPrune.swift
+[56/92] Compiling Sufra DocRead.swift
+[57/92] Compiling Sufra DocSchema.swift
+[58/92] Compiling Sufra DocumentLoad.swift
+[59/92] Compiling Sufra EmailChange.swift
+[60/92] Compiling Sufra FinanceEngine.swift
+[61/92] Compiling Sufra FindingDoor.swift
+[62/92] Compiling Sufra FractionDecision.swift
+[63/92] Compiling Sufra GasEngine.swift
+[64/92] Compiling Sufra GasGuard.swift
+[65/92] Compiling Sufra GasReminderEngine.swift
+[66/92] Compiling Sufra GasSource.swift
+[67/92] Compiling Sufra GateStubs.swift
+[68/92] Compiling Sufra Handover.swift
+[69/92] Compiling Sufra HandoverEngine.swift
+[70/112] Compiling Sufra NumberText.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[71/112] Compiling Sufra OfficerEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[72/112] Compiling Sufra OpeningDraft.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[73/112] Compiling Sufra OpeningEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[74/112] Compiling Sufra OpeningRules.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[75/112] Compiling Sufra PayStatusSeen.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[76/112] Compiling Sufra PaymentSendGate.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[77/112] Compiling Sufra PaymentsEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[78/112] Compiling Sufra PendingDecision.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[79/112] Compiling Sufra PeopleEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[80/112] Compiling Sufra PlanDraft.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[81/112] Compiling Sufra PurchasesEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[82/112] Compiling Sufra ReceiptStorage.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[83/112] Compiling Sufra RecoveryClosed.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[84/112] Compiling Sufra RecoveryCode.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[85/112] Compiling Sufra RecoveryLock.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[86/112] Compiling Sufra Reminders.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[87/112] Compiling Sufra RootGate.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[88/112] Compiling Sufra RootTab.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[89/112] Compiling Sufra RosterEngine.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[90/112] Compiling Sufra SaveRefusal.swift
+/Users/runner/work/Sufre-test/Sufre-test/.gate-build/Sources/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+54 | 
+55 |         // and everyone the document names who is not on the roll: a soldier, a guest, a supplier's man
+56 |         var officerNames = Set(doc.officers.map { $0.name })
+   |             `- warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+57 |         var others = Set<String>()
+58 |         for row in doc.custodies {
+[91/112] Compiling Sufra SentenceParser.swift
+[92/112] Compiling Sufra SessionVerdict.swift
+[93/112] Compiling Sufra SettingsEdit.swift
+[94/112] Compiling Sufra SettleRecord.swift
+[95/112] Compiling Sufra Severity.swift
+[96/112] Compiling Sufra SignInRules.swift
+[97/112] Compiling Sufra SignUpIntent.swift
+[98/112] Compiling Sufra SpendDates.swift
+[99/112] Compiling Sufra StatementsEngine.swift
+[100/112] Compiling Sufra StockCount.swift
+[101/112] Compiling Sufra StockEngine.swift
+[102/112] Compiling Sufra StocktakeEngine.swift
+[103/112] Compiling Sufra SupplierAccount.swift
+[104/112] Compiling Sufra SupplierEngine.swift
+[105/112] Compiling Sufra TapGate.swift
+[106/112] Compiling Sufra TemplateEngine.swift
+[107/112] Compiling Sufra Tour.swift
+[108/112] Compiling Sufra UndoStack.swift
+[109/112] Compiling Sufra UploadNote.swift
+[110/112] Compiling Sufra WriteGate.swift
+error: fatalError
