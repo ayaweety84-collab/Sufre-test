@@ -60,8 +60,9 @@ jobs:
         id: gate
         continue-on-error: true
         run: |
+          set +e
           tools/gate/gate.sh > gate.log 2>&1; code=$?
-          tail -n 60 gate.log
+          tail -n 80 gate.log
           exit $code
 
       - name: Build for testing
@@ -148,13 +149,16 @@ jobs:
           cp gate.log results/gate.log 2>/dev/null || true
           git config user.name "sufra-experiment"
           git config user.email "experiment@localhost"
+          cp -r results /tmp/results-backup
           git fetch origin experiment-results 2>/dev/null || true
           if git rev-parse --verify origin/experiment-results >/dev/null 2>&1; then
-            git checkout -B experiment-results origin/experiment-results
+            git checkout -f -B experiment-results origin/experiment-results
           else
             git checkout --orphan experiment-results
             git rm -rf --cached . >/dev/null 2>&1 || true
           fi
+          mkdir -p results
+          cp -r /tmp/results-backup/. results/
           git add results
           git commit -m "results: run $RUN_NUMBER @ $COMMIT_SHA" || echo "nothing to commit"
           git push origin experiment-results
