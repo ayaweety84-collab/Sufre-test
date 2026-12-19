@@ -68,6 +68,9 @@ jobs:
             -only-testing:SufraUITests \
             -skip-testing:SufraUITests/SufraUITests/testA_SignInAndScreens \
             -skip-testing:SufraUITests/SufraUITests/testB_LockoutAfterFiveWrongPasswords \
+            -test-timeouts-enabled YES \
+            -default-test-execution-time-allowance 600 \
+            -maximum-test-execution-time-allowance 900 \
             -resultBundlePath UI.xcresult \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
             > ui.log 2>&1; code=$?
@@ -92,6 +95,9 @@ jobs:
             -scheme Sufra \
             -destination "platform=iOS Simulator,id=$SIM_UDID" \
             $ARGS \
+            -test-timeouts-enabled YES \
+            -default-test-execution-time-allowance 600 \
+            -maximum-test-execution-time-allowance 900 \
             -resultBundlePath UI-rerun.xcresult \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
             > ui-rerun.log 2>&1; code=$?
