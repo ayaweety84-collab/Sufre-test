@@ -1,0 +1,166 @@
+name: experiment-ui-tests
+
+# Controlled experiment 2: UI tests on an iPhone simulator, demo mode only,
+# zero network, no secrets. The two server-bound tests are excluded by name
+# and recorded as blocked (needs server); nothing else is skipped.
+# Results are published to the experiment-results branch (results-ui/).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: experiment-ui-tests
+  cancel-in-progress: false
+
+jobs:
+  ui-tests:
+    runs-on: macos-15
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Restore binary assets from base64
+        run: |
+          set -e
+          for b in Sufra/Assets.xcassets/AppIcon.appiconset/icon-1024.png.b64 Sufra/Assets.xcassets/Logo.imageset/logo.png.b64; do
+            out="${b%.b64}"
+            if [ ! -f "$out" ]; then base64 -D -i "$b" -o "$out"; fi
+          done
+          echo "9ab8f70a5a34e7f8bc8755744f6065b53726b79c33f88cedf69a2aa2324157ac  Sufra/Assets.xcassets/AppIcon.appiconset/icon-1024.png" | shasum -a 256 -c -
+          echo "6f011f09ea6928ea4553912ee8d79fc06a87d58d3ae157ca289d5338d5b838ef  Sufra/Assets.xcassets/Logo.imageset/logo.png" | shasum -a 256 -c -
+
+      - name: Toolchain and simulators
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available
+
+      - name: Generate Xcode project
+        id: gen
+        run: |
+          if ! command -v xcodegen >/dev/null 2>&1; then brew install xcodegen; fi
+          xcodegen --version
+          xcodegen generate
+
+      - name: Boot simulator
+        run: |
+          UDID=$(xcrun simctl list devices available | grep -m1 "iPhone 16 (" | grep -oE "[0-9A-Fa-f-]{36}")
+          echo "simulator UDID: $UDID"
+          echo "SIM_UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b || true
+
+      - name: UI tests (demo, zero network; 2 server-bound tests excluded as blocked)
+        id: ui
+        run: |
+          set -o pipefail
+          rm -rf UI.xcresult
+          xcodebuild test \
+            -project Sufra.xcodeproj \
+            -scheme Sufra \
+            -destination "platform=iOS Simulator,id=$SIM_UDID" \
+            -only-testing:SufraUITests \
+            -skip-testing:SufraUITests/SufraUITests/testA_SignInAndScreens \
+            -skip-testing:SufraUITests/SufraUITests/testB_LockoutAfterFiveWrongPasswords \
+            -resultBundlePath UI.xcresult \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            > ui.log 2>&1; code=$?
+          grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" ui.log | tail -5 || true
+          grep -m 100 -E "Test Case .* failed" ui.log || true
+          exit $code
+
+      - name: Re-run failing tests once (stable vs flaky)
+        id: rerun
+        if: failure() && steps.ui.outcome == 'failure'
+        run: |
+          set +e
+          FAILS=$(grep -oE "Test Case '-\[SufraUITests\.[A-Za-z0-9_]+ [A-Za-z0-9_]+\]' failed" ui.log | sed -E "s/Test Case '-\[SufraUITests\.([A-Za-z0-9_]+) ([A-Za-z0-9_]+)\]' failed/\1\/\2/" | sort -u)
+          echo "failing tests to re-run:"
+          echo "$FAILS"
+          if [ -z "$FAILS" ]; then echo "no parseable failing tests"; exit 0; fi
+          ARGS=""
+          for t in $FAILS; do ARGS="$ARGS -only-testing:SufraUITests/$t"; done
+          rm -rf UI-rerun.xcresult
+          xcodebuild test \
+            -project Sufra.xcodeproj \
+            -scheme Sufra \
+            -destination "platform=iOS Simulator,id=$SIM_UDID" \
+            $ARGS \
+            -resultBundlePath UI-rerun.xcresult \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            > ui-rerun.log 2>&1; code=$?
+          grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" ui-rerun.log | tail -5 || true
+          grep -m 100 -E "Test Case .* (passed|failed)" ui-rerun.log || true
+          exit 0
+
+      - name: Publish UI results to experiment-results branch
+        if: always()
+        env:
+          RUN_NUMBER: ${{ github.run_number }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          COMMIT_SHA: ${{ github.sha }}
+          GEN_OUTCOME: ${{ steps.gen.outcome }}
+          UI_OUTCOME: ${{ steps.ui.outcome }}
+          RERUN_OUTCOME: ${{ steps.rerun.outcome }}
+        run: |
+          mkdir -p results-ui
+          {
+            echo "# Experiment UI-test run results"
+            echo "- run_number: $RUN_NUMBER"
+            echo "- run_id: $RUN_ID"
+            echo "- run_url: $RUN_URL"
+            echo "- commit: $COMMIT_SHA"
+            echo "- generate: $GEN_OUTCOME"
+            echo "- ui_tests: $UI_OUTCOME"
+            echo "- rerun: $RERUN_OUTCOME"
+            echo "- blocked (needs server, excluded by name): SufraUITests.testA_SignInAndScreens, SufraUITests.testB_LockoutAfterFiveWrongPasswords"
+            echo ""
+            echo "## UI test summary lines"
+            grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" ui.log 2>/dev/null | tail -10 || echo "(no ui.log)"
+            echo ""
+            echo "## Failing tests (first run)"
+            grep -E "Test Case .* failed" ui.log 2>/dev/null | sort -u | head -100 || echo "(none found)"
+            echo ""
+            echo "## Failure details (first 120 assertion lines)"
+            grep -m 120 -E "error: -\[|XCTAssert|failed -" ui.log 2>/dev/null || echo "(none)"
+            echo ""
+            echo "## Re-run summary lines"
+            grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" ui-rerun.log 2>/dev/null | tail -10 || echo "(no rerun)"
+            echo ""
+            echo "## Re-run per-test outcomes"
+            grep -E "Test Case .* (passed|failed)" ui-rerun.log 2>/dev/null | sort -u | head -100 || echo "(none)"
+            echo ""
+            echo "## UI log tail"
+            tail -n 60 ui.log 2>/dev/null || echo "(no ui.log)"
+          } > results-ui/ui-summary.md
+          cp ui.log results-ui/ui.log 2>/dev/null || true
+          cp ui-rerun.log results-ui/ui-rerun.log 2>/dev/null || true
+          xcrun xcresulttool get test-results summary --path UI.xcresult > results-ui/xcresult-summary.json 2>/dev/null || true
+          git config user.name "sufra-experiment"
+          git config user.email "experiment@localhost"
+          cp -r results-ui /tmp/results-ui-backup
+          git fetch origin experiment-results 2>/dev/null || true
+          if git rev-parse --verify origin/experiment-results >/dev/null 2>&1; then
+            git checkout -f -B experiment-results origin/experiment-results
+          else
+            git checkout --orphan experiment-results
+            git rm -rf --cached . >/dev/null 2>&1 || true
+          fi
+          mkdir -p results-ui
+          cp -r /tmp/results-ui-backup/. results-ui/
+          git add results-ui
+          git commit -m "ui results: run $RUN_NUMBER @ $COMMIT_SHA" || echo "nothing to commit"
+          git push origin experiment-results
+
+      - name: Final gate
+        if: always()
+        run: |
+          if [ "${{ steps.ui.outcome }}" != "success" ]; then echo "UI TESTS FAILED"; exit 1; fi
+          echo "UI tests passed"
