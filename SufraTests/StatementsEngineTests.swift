@@ -1,0 +1,133 @@
+import XCTest
+@testable import Sufra
+
+/// إرسال الكشوف: the per-officer mark the month close reads. One stamp per officer, kept when
+/// another is marked, and the count that tells him who is still owed a statement.
+final class StatementsEngineTests: XCTestCase {
+
+    private func officers(_ json: String) throws -> [Officer] {
+        try JSONDecoder().decode([Officer].self, from: Data(json.utf8))
+    }
+
+    private let two = """
+    [{"id":"o1","name":"محمود","ph":"0100"},{"id":"o2","name":"سيد","ph":""}]
+    """
+
+    func testTheStampIsADateAndTime() {
+        let stamp = StatementsEngine.stamp(Date(timeIntervalSince1970: 1_800_000_000))
+        XCTAssertEqual(stamp.count, 16, stamp)
+        XCTAssertTrue(stamp.contains(" "), stamp)
+        XCTAssertEqual(stamp.prefix(4), "2027", "the year comes first, so it sorts")
+    }
+
+    func testOneMarkDoesNotDisturbAnother() throws {
+        let first = StatementsEngine.marked(["sent": ["o2": "2026-12-15 09:00"]],
+                                            officerID: "o1", stamp: "2026-12-16 10:00")
+        let map = StatementsEngine.sent(first)
+        XCTAssertEqual(map["o1"], "2026-12-16 10:00")
+        XCTAssertEqual(map["o2"], "2026-12-15 09:00", "the other officer keeps his")
+    }
+
+    /// The count is the officers whose statement has no mark, and «تمام» when there are none left.
+    func testTheCountIsWhatIsStillOwed() throws {
+        let roll = try officers(two)
+        XCTAssertEqual(StatementsEngine.left(officers: roll, sent: [:]).map { $0.id }, ["o1", "o2"])
+        XCTAssertEqual(StatementsEngine.headline(officers: roll, sent: [:]), "2 لسه")
+        let partly = ["o1": "2026-12-16 10:00"]
+        XCTAssertEqual(StatementsEngine.left(officers: roll, sent: partly).map { $0.id }, ["o2"])
+        XCTAssertEqual(StatementsEngine.headline(officers: roll, sent: partly), "1 لسه")
+        let all = ["o1": "2026-12-16 10:00", "o2": "2026-12-16 10:00"]
+        XCTAssertEqual(StatementsEngine.headline(officers: roll, sent: all), "تمام — كل الكشوف اتبعتت")
+    }
+
+    /// A mark is one officer's, and it can be taken back without touching anyone else's.
+    func testAMarkIsOneOfficersAndCanBeTakenBack() throws {
+        let roll = try officers(two)
+        let one = StatementsEngine.marked([:], officerID: "o1", stamp: "2026-12-16 11:00")
+        XCTAssertEqual(StatementsEngine.sent(one).count, 1)
+        XCTAssertEqual(StatementsEngine.left(officers: roll, sent: StatementsEngine.sent(one)).map { $0.id },
+                       ["o2"])
+
+        let second = StatementsEngine.marked(one, officerID: "o2", stamp: "2026-12-16 11:30")
+        XCTAssertEqual(StatementsEngine.sent(second)["o1"], "2026-12-16 11:00")
+        XCTAssertEqual(StatementsEngine.left(officers: roll, sent: StatementsEngine.sent(second)).count, 0)
+
+        let back = StatementsEngine.cleared(second, officerID: "o2")
+        XCTAssertEqual(StatementsEngine.sent(back)["o1"], "2026-12-16 11:00")
+        XCTAssertNil(StatementsEngine.sent(back)["o2"])
+        XCTAssertEqual(StatementsEngine.left(officers: roll, sent: StatementsEngine.sent(back)).map { $0.id },
+                       ["o2"])
+    }
+
+    /// A document with no marks at all, and one whose marks are not text, read as empty.
+    func testADocumentWithoutMarksReadsEmpty() {
+        XCTAssertTrue(StatementsEngine.sent([:]).isEmpty)
+        XCTAssertTrue(StatementsEngine.sent(["sent": ["o1": 5]]).isEmpty)
+    }
+
+    /// Two officers with the same name get two files. One file for both meant the second write
+    /// replaced the first, and both rows went on pointing at it.
+    func testTwoOfficersWithTheSameNameGetTwoFiles() {
+        let first = StatementsEngine.fileName(name: "محمود", officerID: "o1")
+        let second = StatementsEngine.fileName(name: "محمود", officerID: "o2")
+        XCTAssertNotEqual(first, second)
+        XCTAssertTrue(first.hasPrefix("كشف-محمود"), first)
+        XCTAssertTrue(first.hasSuffix(".pdf"), first)
+        XCTAssertEqual(StatementsEngine.fileName(name: "محمود", officerID: "o1"), first,
+                       "the same officer always lands on the same file")
+        XCTAssertFalse(StatementsEngine.fileName(name: "أ/ب", officerID: "o1").contains("/"),
+                       "a slash in a name is not a folder")
+    }
+
+    // MARK: - a mark only stands for the statement it was built on
+
+    private func doc(_ json: String) throws -> BattalionData {
+        try JSONDecoder().decode(BattalionData.self, from: Data(json.utf8))
+    }
+
+    private let month = """
+    {"per":3,"fee":100,"cash0":1000,
+     "officers":[{"id":"o1","name":"محمود","req":100}],
+     "meals":[{"id":"m1","date":"2026-12-15","t":"l","name":"غدا","total":300,"eaters":["o1"]}]}
+    """
+
+    private let monthWithAPayment = """
+    {"per":3,"fee":100,"cash0":1000,
+     "officers":[{"id":"o1","name":"محمود","req":100}],
+     "pays":[{"id":"p1","o":"o1","a":100,"d":"2026-12-16"}],
+     "meals":[{"id":"m1","date":"2026-12-15","t":"l","name":"غدا","total":300,"eaters":["o1"]}]}
+    """
+
+    /// A mark stops counting when the figures it was built on move: the close's step would
+    /// otherwise say a statement went out for numbers nobody has seen.
+    func testAMarkGoesStaleWhenTheFiguresChange() throws {
+        let before = try doc(month)
+        let row = try XCTUnwrap(BalanceEngine.accounts(before).rows.first { $0.officerID == "o1" })
+        let mark = StatementsEngine.mark(stamp: "2026-12-16 10:00",
+                                         fingerprint: StatementsEngine.fingerprint(row))
+        let raw = StatementsEngine.marked([:], officerID: "o1", stamp: mark)
+        XCTAssertTrue(StatementsEngine.isCurrent(StatementsEngine.sent(raw)["o1"],
+                                                 fingerprint: StatementsEngine.fingerprint(row)))
+        XCTAssertEqual(StatementsEngine.current(raw, rows: [row]).count, 1)
+        XCTAssertEqual(StatementsEngine.display(mark), "2026-12-16 10:00", "the row still shows a date")
+
+        let after = try doc(monthWithAPayment)
+        let moved = try XCTUnwrap(BalanceEngine.accounts(after).rows.first { $0.officerID == "o1" })
+        XCTAssertNotEqual(StatementsEngine.fingerprint(moved), StatementsEngine.fingerprint(row),
+                          "a payment moved his account")
+        XCTAssertFalse(StatementsEngine.isCurrent(StatementsEngine.sent(raw)["o1"],
+                                                  fingerprint: StatementsEngine.fingerprint(moved)))
+        XCTAssertTrue(StatementsEngine.current(raw, rows: [moved]).isEmpty,
+                      "the mark is not this statement's")
+    }
+
+    /// A mark written before fingerprints existed carries none, and reads stale rather than green.
+    func testAMarkWithNoFingerprintReadsStale() throws {
+        let row = try XCTUnwrap(BalanceEngine.accounts(try doc(month)).rows.first { $0.officerID == "o1" })
+        XCTAssertFalse(StatementsEngine.isCurrent("2026-12-16 10:00",
+                                                  fingerprint: StatementsEngine.fingerprint(row)))
+        XCTAssertFalse(StatementsEngine.isCurrent(nil, fingerprint: StatementsEngine.fingerprint(row)))
+        XCTAssertTrue(StatementsEngine.current(["sent": ["o1": "2026-12-16 10:00"]],
+                                               rows: [row]).isEmpty)
+    }
+}
