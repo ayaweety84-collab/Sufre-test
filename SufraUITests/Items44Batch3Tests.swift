@@ -173,6 +173,10 @@ final class Items44Batch3Tests: XCTestCase {
         type(String(Int((before - 40).rounded())), into: count, in: app)
         app.swipeUp()
         sleep(1)
+        // the decimal pad covers the bottom of the screen where «day.close» sits; tapping the
+        // cash figure resigns it so the close button can become hittable
+        app.descendants(matching: .any).matching(identifier: "day.cash").firstMatch.tap()
+        sleep(1)
 
         // 40 is over the half-pound slack, so the close asks where the 40 goes before it will save
         let split = app.buttons["day.splitEven"]
@@ -303,16 +307,17 @@ final class Items44Batch3Tests: XCTestCase {
             XCTFail("جرد موجّه did not open"); return
         }
 
-        // the line's own balance: the field that prints one, whatever row it sits on. The first field
-        // on the screen is the date picker's own, so taking `boundBy: 0` read nothing countable.
-        guard let field = app.textFields.allElementsBoundByIndex.first(where: {
-            firstNumber($0.placeholderValue ?? "") != nil
-                || firstNumber(($0.value as? String) ?? "") != nil
-        }), reveal(field, in: app) else {
-            XCTFail("no count field prints a balance, so «one unit short» cannot be counted"); return
+        // the line's own balance: since ٢١٨ the field itself prints «العدّ», and the balance is
+        // the «<qty> <unit>» line above the field in the same row. Read the held figure from
+        // that line and type into the row's own count field (identifier stocktake.count).
+        let field = app.textFields["stocktake.count"].firstMatch
+        guard field.waitForExistence(timeout: 30), reveal(field, in: app) else {
+            XCTFail("no stocktake count field on جرد موجّه"); return
         }
-        guard let held = firstNumber(field.placeholderValue ?? "")
-                ?? firstNumber((field.value as? String) ?? ""), held > 0 else {
+        let balanceLine = app.staticTexts.allElementsBoundByIndex.first(where: {
+            firstNumber($0.label) != nil && $0.label.contains("كيلو") || firstNumber($0.label) != nil && $0.label.contains("قطعه")
+        })
+        guard let held = balanceLine.flatMap({ firstNumber($0.label) }), held > 0 else {
             XCTFail("the first stock line's balance could not be read, so «one unit short» cannot be counted"); return
         }
         type(typed(held - 1), into: field, in: app)
