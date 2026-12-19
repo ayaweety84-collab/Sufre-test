@@ -1,0 +1,1176 @@
+import Foundation
+import Combine
+
+struct Session: Codable {
+    var access: String
+    var refresh: String
+    var uid: String
+    var email: String
+    var exp: Date
+
+    var needsRefresh: Bool { exp.timeIntervalSinceNow < 60 }
+}
+
+@MainActor
+final class AppModel: ObservableObject {
+    @Published var session: Session?
+    /// the app is locked until Face ID (or the phone's passcode) opens it
+    @Published var locked = false
+    @Published var booted = false
+    @Published var loading = false
+    @Published var error: String?
+    /// One line about what just happened that he should read once and dismiss. It is not an error:
+    /// nothing failed. The signup that turned out to be an account that already existed is the case
+    /// this exists for.
+    @Published var notice: String?
+    @Published var lockoutUntil: Date?
+    /// what he has typed into الجدول but not saved yet. On the model so leaving the screen does
+    /// not throw it away (١٤٣).
+    @Published var planDraft = PlanDraft()
+    /// what he has typed into بداية الحساب but not written yet (١٠٣)
+    @Published var openingDraft = OpeningDraft()
+
+    /// What the demo battalion has already done. It has no server, so these are what makes the
+    /// screens' own lists change after a discharge or a decision — a demo where the row stays put
+    /// cannot tell a working button from a dead one (٢٦٠، ٢٦١).
+    @Published var demoDischarged: Set<String> = []
+    @Published var demoDecided: [Int: String] = [:]
+
+    @Published var member: Member?
+    /// where the member row stands. The gate reads this, not `member`, so a session that has not
+    /// been told who it belongs to never lands on the manager's screens: see RootGate.
+    @Published var memberState: MemberState = .loading
+    @Published var stock = StockResult(lines: [], totalValue: 0)
+    @Published var doc = BattalionData()
+    @Published var today = ""
+    @Published var battalionID = "" {
+        didSet { Config.currentBattalionID = battalionID }
+    }
+    @Published var closing = false
+    @Published var expiringReceipts: [StoredReceipt] = []
+    /// the document exactly as it came from the server, so a write keeps every
+    /// field even the ones this app does not read yet
+    var rawDoc: [String: Any] = [:]
+
+    @Published var version = 0
+    @Published var lastLoaded: Date?
+
+    private let base = Config.supabaseURL.absoluteString
+    /// whether the cold-launch lock has been decided in this process
+    private var lockDecided = false
+
+    // MARK: boot
+
+    func restore() async {
+        #if DEBUG
+        // screenshots and anyone opening the app in demo mode: sample battalion,
+        // no session, no network. See DemoData.
+        let demoEnv = ProcessInfo.processInfo.environment
+        if demoEnv["SUFRA_DEMO"] == "1" {
+            enterDemo(role: demoEnv["SUFRA_DEMO_ROLE"] ?? "owner",
+                      discharged: demoEnv["SUFRA_DEMO_DISCHARGED"] == "1")
+            // A battalion that was loaded, and then the account turned out to be in none: the state
+            // a deleted account lands in. It goes through the same `memberGone()` the real path
+            // calls, so a UI test can prove the join screen carries none of the old figures.
+            if demoEnv["SUFRA_DEMO_ABSENT"] == "1" { memberGone() }
+            // The owner has just handed the Mays over: the row comes back as deputy, the way the
+            // server's own answer leaves it. It goes through the same `handOver` the screen calls,
+            // so a UI test can prove the gate moves him off the manager's screens with no relaunch.
+            if demoEnv["SUFRA_DEMO_HANDOVER"] == "1" {
+                _ = await handOver(rawDoc, to: session?.uid ?? "demo-user")
+            }
+            booted = true
+            return
+        }
+        #endif
+        loadLockout()
+        #if DEBUG
+        let env = ProcessInfo.processInfo.environment
+        if env["SUFRA_RESET_SESSION"] == "1" { Keychain.clear() }
+        if env["SUFRA_RESET_LOCKOUT"] == "1" { clearFailures() }
+        #endif
+        if let data = Keychain.load(),
+           let saved = try? JSONDecoder().decode(Session.self, from: data) {
+            session = saved
+            await loadInventory()
+        }
+        #if DEBUG
+        // CI affordance: lets the screenshot run start from a real session when the
+        // sign-in form itself is what is being screenshotted separately.
+        if session == nil,
+           let rt = ProcessInfo.processInfo.environment["SUFRA_REFRESH_TOKEN"], !rt.isEmpty {
+            if let s = try? await refreshSession(refreshToken: rt) {
+                session = s
+                persist(s)
+                await loadInventory()
+            }
+        }
+        #endif
+        booted = true
+        // the reminders are the phone's own, and they were only ever handed over from the reminders
+        // screen: a reminder he turned on was never scheduled until he went back there, and one the
+        // phone dropped stayed dropped (٣٩)
+        await syncReminders()
+    }
+
+    /// Hands the stored reminders to the phone again. Nothing is asked and nothing is said here: a
+    /// phone that has not granted notifications keeps its answer, and the reminders screen is where
+    /// he is told about it.
+    func syncReminders() async {
+        let list = Reminders.load(UserDefaults.standard.data(forKey: Reminders.storeKey))
+        guard list.contains(where: { $0.enabled }) else { return }
+        let status = await NotificationScheduler.status()
+        guard status == .authorized || status == .provisional else { return }
+        _ = await NotificationScheduler.sync(list)
+    }
+
+    #if DEBUG
+    /// Puts the app in a self-contained state so every screen can be opened and
+    /// photographed without an account, a network or a real battalion.
+    func enterDemo(role: String, discharged: Bool = false) {
+        Keychain.clear()
+        session = Session(access: "demo", refresh: "demo", uid: "demo-user",
+                          email: "demo@sufra.app",
+                          exp: Date().addingTimeInterval(86_400))
+        member = DemoData.member(role: role, discharged: discharged)
+        memberState = .loaded
+        battalionID = DemoData.battalionID
+        doc = DemoData.doc()
+        rawDoc = DemoData.raw()
+        stock = StockEngine.compute(doc)
+        today = DemoData.today
+        demoDischarged = []
+        demoDecided = [:]
+        version = 1
+        error = nil
+        lastLoaded = Date()
+        DemoData.seedReceipt(id: "phdemo1")
+        expiringReceipts = [StoredReceipt(id: "phdemo1",
+                                          createdAt: Date().addingTimeInterval(-29.4 * 86_400),
+                                          bytes: 148_000)]
+        openDemoBooks()
+    }
+
+    /// The demo's books open on their own, with the figures the document already holds.
+    ///
+    /// «بداية الحساب» is a form: its asset side is what the manager types, so an untouched demo
+    /// shows nothing there and the fee already in the drawer reads as a difference — and the open
+    /// button refuses any difference at all (`OpeningRules.canFix`), so every screen that needs the
+    /// books stayed shut in demo mode (item 263). This writes the same record the screen writes,
+    /// from the document's own figures, with the difference kept as the mess's equity — which is
+    /// what the equity line is for. Demo only: a real battalion still goes through the screen, and
+    /// nothing here runs when the session is not the demo.
+    private func openDemoBooks() {
+        guard session?.access == "demo" else { return }
+        var raw = rawDoc
+        var books = raw["books"] as? [String: Any] ?? [:]
+        for (key, value) in DemoBooks.opening(doc) { books[key] = value }
+        raw["books"] = books
+        rawDoc = raw
+        print("DEMO-BOOKS open=\(books["open"] ?? "-") cash=\(books["cash"] ?? "-") stock=\(books["stock"] ?? "-") gas=\(books["gas"] ?? "-") equity=\(books["equity"] ?? "-")")
+    }
+    #endif
+
+    // MARK: auth
+
+    // MARK: wrong-password lockout
+
+    private static let attemptsKey = "sufra.failedAttempts"
+    private static let lockoutKey = "sufra.lockoutUntil"
+
+    private var failedAttempts: Int {
+        get { UserDefaults.standard.integer(forKey: Self.attemptsKey) }
+        set { UserDefaults.standard.set(newValue, forKey: Self.attemptsKey) }
+    }
+
+    private func loadLockout() {
+        let until = UserDefaults.standard.double(forKey: Self.lockoutKey)
+        lockoutUntil = until > 0 ? Date(timeIntervalSince1970: until) : nil
+        if let until = lockoutUntil, until <= Date() {
+            lockoutUntil = nil
+            UserDefaults.standard.removeObject(forKey: Self.lockoutKey)
+            failedAttempts = 0
+        }
+    }
+
+    var isLockedOut: Bool {
+        if let until = lockoutUntil { return until > Date() }
+        return false
+    }
+
+    var lockoutMessage: String {
+        guard let until = lockoutUntil else { return "" }
+        let mins = max(1, Int(ceil(until.timeIntervalSinceNow / 60)))
+        return "وقفت المحاولة بعد \(Config.maxFailedAttempts) مرات كلمة سر غلط. جرّب تاني بعد \(mins) دقيقة."
+    }
+
+    private func registerFailure() {
+        failedAttempts += 1
+        if failedAttempts >= Config.maxFailedAttempts {
+            let until = Date().addingTimeInterval(Double(Config.lockoutMinutes) * 60)
+            lockoutUntil = until
+            UserDefaults.standard.set(until.timeIntervalSince1970, forKey: Self.lockoutKey)
+        }
+    }
+
+    private func clearFailures() {
+        failedAttempts = 0
+        lockoutUntil = nil
+        UserDefaults.standard.removeObject(forKey: Self.lockoutKey)
+    }
+
+    // MARK: the lock
+
+    /// Face ID locks the app when it is opened cold with a saved session. The decision is made
+    /// once, when the process starts, so coming back from the background never locks it again —
+    /// and an app killed in the background locks when it is opened, because that is a cold launch.
+    func lockOnColdLaunch() {
+        guard !lockDecided else { return }
+        lockDecided = true
+        locked = AppLock.shouldLock(.coldLaunch, hasSession: session != nil,
+                                    isDemo: session?.access == "demo")
+    }
+
+    func unlock() {
+        locked = false
+    }
+
+    func signIn(email: String, password: String, captcha: String?) async {
+        if isLockedOut {
+            error = lockoutMessage
+            return
+        }
+        loading = true
+        error = nil
+        defer { loading = false }
+
+        var body: [String: Any] = ["email": email, "password": password]
+        if let captcha, !captcha.isEmpty {
+            body["gotrue_meta_security"] = ["captcha_token": captcha]
+        }
+
+        do {
+            let data = try await send(
+                path: "/auth/v1/token?grant_type=password",
+                method: "POST",
+                body: body,
+                token: nil
+            )
+            let s = try parseSession(data, fallbackEmail: email)
+            session = s
+            persist(s)
+            clearFailures()
+            await loadInventory()
+        } catch {
+            let message = (error as? ApiError)?.message ?? error.localizedDescription
+            if message.contains("الإيميل أو كلمة السر غلط") {
+                registerFailure()
+                self.error = isLockedOut ? lockoutMessage : message
+            } else {
+                self.error = message
+            }
+        }
+    }
+
+    /// صف راجع من recover_key: السؤال والملح والnonce والنص المشفّر، ومن غير أي إيميل ولا user_id.
+    struct RecoveryRow: Identifiable {
+        let id = UUID()
+        let displayName: String
+        let question: String
+        let salt: String
+        let nonce: String
+        let cipher: String
+        let iters: Int
+    }
+
+    /// بيدوّر على الاسم بالظبط بعد التطبيع، والسيرفر بيرجّع صف لكل حساب ليه سؤال أمان.
+    func recoveryLookup(name: String) async -> (rows: [RecoveryRow], problem: String?) {
+        let n = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !n.isEmpty else { return ([], "اكتب اسمك زي ما هو في الكتيبة.") }
+        do {
+            let data = try await send(path: "/rest/v1/rpc/recover_key", method: "POST",
+                                      body: ["p_name": n], token: nil)
+            let arr = (try? JSONSerialization.jsonObject(with: data)) as? [[String: Any]] ?? []
+            let rows = arr.map { o in
+                RecoveryRow(displayName: (o["display_name"] as? String) ?? "",
+                            question: (o["question"] as? String) ?? "",
+                            salt: (o["salt"] as? String) ?? "",
+                            nonce: (o["nonce"] as? String) ?? "",
+                            cipher: (o["ciphertext"] as? String) ?? "",
+                            iters: (o["iters"] as? Int) ?? 0)
+            }
+            return (rows, nil)
+        } catch {
+            let m = (error as? ApiError)?.message ?? ""
+            if let closed = RecoveryClosed.message(for: m) { return ([], closed) }
+            if m.contains("too_many_tries") { return ([], "جرّبت كتير على الاسم ده. استنى ساعة وجرّب تاني.") }
+            if m.contains("name_required") { return ([], "اكتب اسمك زي ما هو في الكتيبة.") }
+            return ([], m.isEmpty ? "مش عارفين نوصل للسيرفر دلوقتي. جرّب تاني." : m)
+        }
+    }
+
+    /// بيفتح النص المشفّر بالجواب، وبيدخل بالإيميل وكلمة السر اللي جوه. بيرجّع نهاية معروفة: الدخول
+    /// تم، أو الجواب غلط، أو مشكلة مش من عند المستخدم. الشاشة بتعدّ المحاولات على التانية بس.
+    func recoverSignIn(row: RecoveryRow, answer: String) async -> RecoveryOutcome {
+        // رقم التشفير مش مقروء = عيب عندنا، مش جواب غلط. بنقف هنا بدل ما نتهم جوابه.
+        guard row.iters >= 100_000 else {
+            return .problem("مش عارفين نشغّل الاسترجاع دلوقتي. جرّب تاني، ولو فضل كده كلّم القائد.")
+        }
+        guard let salt = Data(base64Encoded: row.salt),
+              let key = SecurityKeyCrypto.deriveKey(answer: answer, salt: salt,
+                                                    iterations: Int32(row.iters)) else {
+            return .problem("مش عارفين نشغّل الاسترجاع دلوقتي. جرّب تاني، ولو فضل كده كلّم القائد.")
+        }
+        guard let plain = SecurityKeyCrypto.open(nonce: row.nonce, cipher: row.cipher, key: key) else {
+            return .wrongAnswer
+        }
+        guard let pair = SecurityKeyCrypto.split(plain) else {
+            // اتفك بس اللي جوه مش إيميل وسطر وكلمة سر: عيب عندنا
+            return .problem("الاسترجاع ده مش مقروء. ظبّط سؤال الأمان تاني من «حسابي» بعد ما تدخل بكلمة السر.")
+        }
+        // الجواب صح والنص اتفك. لو الدخول اترفض، فكلمة السر اللي جوه بقت قديمة — مش جوابه الغلط.
+        await signIn(email: pair.email, password: pair.password, captcha: nil)
+        if session == nil {
+            let m = error ?? ""
+            if m.contains("الإيميل أو كلمة السر غلط") {
+                return .problem("الجواب صح، بس كلمة السر اتغيرت بعد ما ظبّطت السؤال. "
+                    + "سجّل دخول بكلمة السر الجديدة، وبعدها ظبّط سؤال الأمان تاني من «حسابي».")
+            }
+            return .problem(m.isEmpty ? "الدخول ما تمّش. جرّب تاني." : m)
+        }
+        return .signedIn
+    }
+
+    /// بيحفظ سؤال الأمان. كلمة السر الحالية بتتأكد الأول، وبعدها (الإيميل + سطر جديد + كلمة السر)
+    /// بيتشفّر على الجهاز بمفتاح مشتق من الجواب، والسيرفر بياخد السؤال والملح والnonce والنص
+    /// المشفّر بس. بيرجّع nil لو نجح، أو الجملة اللي تتقال.
+    func saveSecurityKey(question: String, answer: String, password: String) async -> String? {
+        guard let s = session else { return "مش مسجل الدخول." }
+        let q = question.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard q.count >= 3 else { return "اكتب سؤال الأمان بكلامك." }
+        if let problem = SecurityKeyCrypto.answerProblem(answer) { return problem }
+        if let problem = await checkPassword(password) { return problem }
+        let salt = SecurityKeyCrypto.makeSalt()
+        guard let key = SecurityKeyCrypto.deriveKey(answer: answer, salt: salt),
+              let sealed = SecurityKeyCrypto.seal(
+                SecurityKeyCrypto.payload(email: s.email, password: password), key: key) else {
+            return "مش عارفين نجهّز التشفير على الجهاز. جرّب تاني."
+        }
+        do {
+            _ = try await send(path: "/rest/v1/rpc/set_security_key", method: "POST", body: [
+                "p_question": q,
+                "p_answer_len": SecurityKeyCrypto.normalise(answer).count,
+                "p_salt": salt.base64EncodedString(),
+                "p_nonce": sealed.nonce,
+                "p_ciphertext": sealed.cipher,
+                "p_iters": Int(SecurityKeyCrypto.iterations)
+            ], token: s.access)
+        } catch {
+            let m = (error as? ApiError)?.message ?? ""
+            return m.isEmpty ? "السيرفر ما حفظش السؤال. جرّب تاني." : m
+        }
+        UserDefaults.standard.set(true, forKey: "securityKeySet")
+        return nil
+    }
+
+    /// بيتأكد من كلمة السر الحالية بنفس نداء الدخول، وبيرجع nil لو صحت أو الجملة اللي تتقال.
+    /// الشاشة بتستخدمه عشان ما تطلبش الإيميل الجديد غير بعد ما كلمة السر تبقى صح.
+    func checkPassword(_ password: String) async -> String? {
+        guard let s = session else { return "مش مسجل الدخول." }
+        guard !password.isEmpty else { return "اكتب كلمة السر الحالية الأول." }
+        do {
+            _ = try await send(path: "/auth/v1/token?grant_type=password", method: "POST",
+                               body: ["email": s.email, "password": password], token: nil)
+            return nil
+        } catch {
+            let m = (error as? ApiError)?.message ?? ""
+            if m.contains("الإيميل أو كلمة السر غلط") { return "كلمة السر مش صح." }
+            return m.isEmpty ? "مش عارفين نتأكد من كلمة السر دلوقتي. جرّب تاني." : m
+        }
+    }
+
+    /// تغيير إيميل الدخول. الترتيب اللي طلبه بالحرف: كلمة السر الحالية الأول، ولو صحت بس بيتطلب
+    /// الإيميل الجديد مرتين. كلمة السر بتتأكد بنفس نداء الدخول اللي شاشة الدخول بتستخدمه، مش بمقارنة
+    /// محلية. بترجع `EmailChange.Outcome`: نهاية معروفة ومعاها الجملة، والشاشة ما بتقراش النص.
+    func changeEmail(currentPassword: String, newEmail: String, confirm: String) async -> EmailChange.Outcome {
+        guard let s = session else { return .refused("مش مسجل الدخول.") }
+        let a = newEmail.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        let b = confirm.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        guard !a.isEmpty else { return .refused("اكتب الإيميل الجديد.") }
+        guard a.contains("@"), a.contains("."), !a.hasPrefix("@"), !a.hasSuffix("@") else {
+            return .refused("الإيميل ده مش مكتوب صح.")
+        }
+        guard a == b else { return .refused("الإيميلين مش زي بعض.") }
+        guard a != s.email.lowercased() else { return .refused("ده نفس الإيميل اللي بتدخل بيه.") }
+        guard !currentPassword.isEmpty else { return .refused("اكتب كلمة السر الحالية الأول.") }
+
+        // ١) كلمة السر الحالية، بنفس نداء الدخول
+        do {
+            _ = try await send(path: "/auth/v1/token?grant_type=password", method: "POST",
+                               body: ["email": s.email, "password": currentPassword], token: nil)
+        } catch {
+            let m = (error as? ApiError)?.message ?? ""
+            if m.contains("الإيميل أو كلمة السر غلط") { return .refused("كلمة السر مش صح.") }
+            return .refused(m.isEmpty ? "مش عارفين نتأكد من كلمة السر دلوقتي. جرّب تاني." : m)
+        }
+
+        // ٢) التغيير نفسه
+        var changed = false, pending = false
+        do {
+            let data = try await send(path: "/auth/v1/user", method: "PUT",
+                                      body: ["email": a], token: s.access)
+            let obj = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any] ?? [:]
+            let now = ((obj["email"] as? String) ?? "").lowercased()
+            let asked = ((obj["new_email"] as? String) ?? "").lowercased()
+            changed = now == a
+            pending = !changed && asked == a
+        } catch {
+            let m = (error as? ApiError)?.message ?? ""
+            return .refused(m.isEmpty ? EmailChange.notChanged : m)
+        }
+
+        // ٣) هل الجلسة عاشت بعد التغيير؟ ده اللي بيقرر لو هيتطرد من نفسه بعد ما نجح.
+        var alive = true
+        do {
+            _ = try await send(path: "/auth/v1/user", method: "GET", body: nil, token: s.access)
+        } catch {
+            alive = false
+            session = nil
+        }
+
+        let outcome = EmailChange.outcome(changed: changed, pending: pending, alive: alive, wanted: a)
+        switch outcome {
+        case .changed:
+            var keep = s
+            keep.email = a
+            session = keep
+            persist(keep)
+        case .changedSessionEnded:
+            // الجلسة ماتت مع التغيير، فاللي كان بيتخزن هنا جلسة ميتة بتفضل في الكيتشين
+            session = nil
+            Keychain.clear()
+        case .pending, .refused:
+            break
+        }
+        return outcome
+    }
+
+    /// استرجاع بكود من مسؤول الكتيبة: بيغيّر كلمة السر. بيرجّع nil لو نجح، أو الجملة اللي تتقال.
+    /// النداء بيروح من غير توكن: الضابط اللي نسي كلمة السر مش داخل أصلاً.
+    func redeemRecoveryCode(code: String, password: String) async -> String? {
+        let c = RecoveryCode.normalise(code)
+        if let problem = RecoveryCode.problem(code: c, password: password, confirm: password) {
+            return problem
+        }
+        do {
+            _ = try await send(path: "/rest/v1/rpc/redeem_recovery_code", method: "POST",
+                               body: ["p_code": c, "p_new_password": password], token: nil)
+            return nil
+        } catch {
+            let m = (error as? ApiError)?.message ?? ""
+            if let known = RecoveryCode.serverMessage(m) { return known }
+            return m.isEmpty ? "مش عارفين نغيّر كلمة السر دلوقتي. جرّب تاني." : m
+        }
+    }
+
+    /// إصدار كود استرجاع لضابط في كتيبة المسؤول. بيرجّع الكود (بيتعرض مرة واحدة) أو السبب.
+    func issueRecoveryCode(userID: String) async -> (code: String?, problem: String?) {
+        guard let s = session else { return (nil, "مش مسجل الدخول.") }
+        do {
+            let data = try await sendTeam(path: "/rest/v1/rpc/issue_recovery_code", method: "POST",
+                                          body: ["p_officer_user": userID], token: s.access)
+            let text = (String(data: data, encoding: .utf8) ?? "")
+                .trimmingCharacters(in: CharacterSet(charactersIn: "\" \n\r"))
+            return text.isEmpty ? (nil, "السيرفر ما رجّعش كود.") : (text, nil)
+        } catch {
+            let m = (error as? ApiError)?.message ?? ""
+            if let known = RecoveryCode.issueMessage(m) { return (nil, known) }
+            return (nil, m.isEmpty ? "الكود ما اتعملش. جرّب تاني." : m)
+        }
+    }
+
+    /// Deleting the account ends it on the server and here, through the web app's own
+    /// delete_my_account. The server refuses while he owns a battalion that still has members:
+    /// walking away would strand them, so the responsibility has to move first.
+    func deleteAccount() async -> Bool {
+        guard let s = session else { return false }
+        error = nil
+        if s.access == "demo" {
+            signOut()
+            return true
+        }
+        do {
+            _ = try await sendRaw(path: "/rest/v1/rpc/delete_my_account", method: "POST",
+                                  body: [:], token: s.access, extraHeaders: [:])
+            signOut()
+            return true
+        } catch {
+            let text = (error as? ApiError)?.message ?? ""
+            if text.contains("owner_has_members") {
+                self.error = AccountDeletion.ownerRefusal
+                return false
+            }
+            if let money = AccountDeletion.balanceRefusal(in: text) {
+                // the account still carries a balance: a refusal the server did send,
+                // so there is nothing to probe - he settles it or takes it back first
+                self.error = money
+                return false
+            }
+            // A refusal that never arrived is not a refusal. The request may have landed and only
+            // the reply been lost, and the app would then keep a dead session and tell him «جرّب
+            // تاني» for ever, with the battalion document still on the phone. One question to the
+            // server settles it, and nothing is deleted twice: the probe is a read.
+            switch await probeAccount() {
+            case .gone:
+                endDeadSession(AccountDeletion.deleted)
+                return true
+            case .stillThere:
+                self.error = text.isEmpty ? "الحساب ما اتحذفش. جرّب تاني." : text
+                return false
+            case .unsure:
+                // Not settled. No claim either way, and the session stays as it was.
+                self.error = SessionNote.probeUnsure
+                return false
+            }
+        }
+    }
+
+    /// Whether the account behind this session is still there, asked of the server rather than
+    /// guessed from a reply that never came. A read of the auth user: it writes nothing, deletes
+    /// nothing, and is allowed in a read-only build.
+    func probeAccount() async -> AccountProbe {
+        guard let s = session, s.access != "demo" else { return .unsure }
+        do {
+            // The probe answers its own question from the same status, so it does not also run the
+            // central verdict: one failure, one decision.
+            _ = try await sendRaw(path: "/auth/v1/user", method: "GET", body: nil,
+                                  token: s.access, extraHeaders: [:], judgeSession: false)
+            return .stillThere
+        } catch {
+            let api = error as? ApiError
+            return AccountProbe.of(status: api?.status, serverText: api?.serverText)
+        }
+    }
+
+    /// The session the server has ended. Signed out, the battalion document gone, and the sign-in
+    /// screen says why: the account is not there, the phone is fine.
+    func endDeadSession(_ note: String = SessionNote.ended) {
+        signOut()
+        error = note
+    }
+
+    /// The one place that decides a failure ends the session. The rule itself is `SessionVerdict`,
+    /// where it is pure and tested; this only carries it out, and says whether it did.
+    ///
+    /// A wrong password answers 401 on the sign-in, and that is not a session ending. A 401 on the
+    /// refresh grant is: the refresh token is dead and the session cannot be brought back.
+    @discardableResult
+    func applySessionVerdict(_ status: Int?, _ serverText: String?, path: String) -> Bool {
+        guard SessionVerdict.endsSession(status: status, serverText: serverText, path: path) else {
+            return false
+        }
+        endDeadSession()
+        return true
+    }
+
+    func signOut() {
+        Keychain.clear()
+        clearFailures()
+        session = nil
+        member = nil
+        memberState = .loading
+        notice = nil
+        locked = false
+        stock = StockResult(lines: [], totalValue: 0)
+        clearDocument()
+        error = nil
+    }
+
+    /// Everything the app read out of the battalion document, dropped in one place.
+    ///
+    /// The document lives in memory only, so this is the whole of what stands between one account's
+    /// battalion and the next account signed in on this phone. `battalionID` carries a `didSet`
+    /// that writes `Config.currentBattalionID`, so clearing it clears the stored battalion too.
+    func clearDocument() {
+        doc = BattalionData()
+        rawDoc = [:]
+        version = 0
+        battalionID = ""
+        stock = StockResult(lines: [], totalValue: 0)
+        today = ""
+        lastLoaded = nil
+        expiringReceipts = []
+        staleVersion = false
+        documentTooNew = nil
+    }
+
+    /// The server answered, and the answer is that this account is in no battalion. Whatever was
+    /// read before belongs to a battalion this session no longer has, so it goes with it: the join
+    /// screen must not sit on top of the old battalion's figures.
+    func memberGone() {
+        member = nil
+        memberState = .absent
+        clearDocument()
+    }
+
+
+    private func refreshSession(refreshToken: String) async throws -> Session {
+        let data = try await send(
+            path: "/auth/v1/token?grant_type=refresh_token",
+            method: "POST",
+            body: ["refresh_token": refreshToken],
+            token: nil
+        )
+        return try parseSession(data, fallbackEmail: session?.email ?? "")
+    }
+
+    func persist(_ s: Session) {
+        if let data = try? JSONEncoder().encode(s) {
+            Keychain.save(data)
+        }
+    }
+
+    // MARK: data
+
+    /// Somebody else wrote the document after this app read it. The save refused rather than overwrote
+    /// his work, and the screen offers the one thing that fixes it: load the new document.
+    @Published var staleVersion = false
+
+    /// The schema number of a document this build is too old to read (item 40). Non-nil means the
+    /// load was refused before any screen was drawn: the shape is newer than this build knows, so
+    /// every figure on screen would be missing whatever the newer build added, and the refusal
+    /// would only arrive at the first write — after he had read the numbers.
+    @Published var documentTooNew: Int?
+
+    /// The button behind a stale save: bring the document down and clear the offer.
+    func reloadNow() async {
+        staleVersion = false
+        await loadInventory()
+    }
+
+    func loadInventory() async {
+        guard var s = session else { return }
+        if s.access == "demo" { return }
+        // a screen refreshing does not blank what is already known; only the first answer decides
+        // which screens this session may see
+        if member == nil { memberState = .loading }
+        loading = true
+        error = nil
+        defer { loading = false }
+        do {
+            if s.needsRefresh {
+                s = try await refreshSession(refreshToken: s.refresh)
+                session = s
+                persist(s)
+            }
+            let memberData = try await send(
+                path: "/rest/v1/members?select=role,display_name,officer_ref,battalion_id,status,battalions(name)&user_id=eq.\(s.uid)",
+                method: "GET",
+                body: nil,
+                token: s.access
+            )
+            let rows = (try? JSONDecoder().decode([Member].self, from: memberData)) ?? []
+            guard let m = rows.first else {
+                // the server answered, and the answer is that this account is in no battalion
+                memberGone()
+                return
+            }
+            member = m
+            memberState = .loaded
+
+            let payloadData = try await send(
+                path: "/rest/v1/battalion_data?select=data,version",
+                method: "GET",
+                body: nil,
+                token: s.access
+            )
+            // the readable document and the raw one are published together or not at all: a payload
+            // that does not decode used to leave the raw full and the readable empty, so the screens
+            // read zero while the next write carried the full document over a version nobody had
+            // read (item 38)
+            let result = Self.loadResult(payloadData)
+            guard case .ok(let loaded) = result else {
+                // an answer with no readable document in it is not a document: the one from the
+                // account that was here before does not stand in for it (item 47)
+                clearDocument()
+                if case .tooNew(let number) = result {
+                    // the refusal comes before any screen, not at the first write (item 40)
+                    documentTooNew = number
+                    self.error = DocSchema.tooNewNote
+                } else {
+                    self.error = "المستند مش مقروء، فمفيش شاشات لحد ما ييجي صح."
+                }
+                return
+            }
+            // a different battalion is a different document: nothing of the old one is kept
+            if !DocumentLoad.sameAccount(previous: battalionID, next: m.battalionID ?? "") {
+                clearDocument()
+            }
+            battalionID = m.battalionID ?? ""
+            rawDoc = loaded.raw
+            doc = loaded.doc
+            version = loaded.version
+            stock = StockEngine.compute(doc)
+            today = Self.dayString(Date())
+            lastLoaded = Date()
+        } catch {
+            let api = error as? ApiError
+            // A session the server has ended is not a network problem, and it must not leave the
+            // officer on the manager's screens: `member` is still set from the last good read, so
+            // the gate would keep showing the battalion of an account that is gone.
+            if SessionVerdict.of(status: api?.status, serverText: api?.serverText) == .dead {
+                endDeadSession()
+                return
+            }
+            // an answer we could not get is not an answer: no screens until it comes
+            if member == nil { memberState = .failed }
+            clearDocument()
+            self.error = api?.message ?? error.localizedDescription
+        }
+    }
+
+    /// What the screens read and what a write carries back, taken from the same bytes.
+    struct LoadedDocument {
+        let raw: [String: Any]
+        let doc: BattalionData
+        let version: Int
+    }
+
+    /// What a load's answer amounts to: the document, or the reason it is not this build's to read.
+    enum LoadResult {
+        case ok(LoadedDocument)
+        /// the answer carried no document this build could read
+        case unreadable
+        /// a document whose schema number is newer than this build knows (item 40)
+        case tooNew(Int)
+    }
+
+    /// The document in a load's answer, or nil when any part of it does not decode. Pure, so the
+    /// two halves can be held against each other in a test (item 38).
+    static func loadedDocument(_ payloadData: Data) -> LoadedDocument? {
+        if case .ok(let loaded) = loadResult(payloadData) { return loaded }
+        return nil
+    }
+
+    /// The same answer with the reason kept, so a newer document is refused by name rather than
+    /// read as a shape that is missing fields (item 40).
+    ///
+    /// The number is read from the raw bytes first, before the typed half is trusted: a document
+    /// written by a newer build may not decode here at all, and then the answer would say
+    /// «مش مقروء» instead of «أحدث من التطبيق».
+    static func loadResult(_ payloadData: Data) -> LoadResult {
+        guard let rows = (try? JSONSerialization.jsonObject(with: payloadData)) as? [[String: Any]],
+              let raw = rows.first?["data"] as? [String: Any] else { return .unreadable }
+        if DocSchema.tooNew(raw) { return .tooNew(DocSchema.of(raw)) }
+        guard let payloads = try? JSONDecoder().decode([BattalionPayload].self, from: payloadData),
+              let payload = payloads.first,
+              // the payload's two halves are optional, and a load with either missing is not a load
+              let doc = payload.data,
+              let version = payload.version else { return .unreadable }
+        return .ok(LoadedDocument(raw: raw, doc: doc, version: version))
+    }
+
+    // MARK: cash side
+
+    var drawerCash: Double { FinanceEngine.cash(doc) }
+
+    var todayLines: DayLines {
+        FinanceEngine.dayLines(doc, today: today, day: today)
+    }
+
+    /// يوم الدفتر: بيتحسب بتوقيت الكتيبة (`BooksTime`)، مش بتوقيت الجهاز.
+    private static func dayString(_ date: Date) -> String {
+        BooksTime.day(date)
+    }
+
+    // MARK: closing the day
+
+    var allocationNames: [String] {
+        ["الميس"] + doc.officers.map { $0.name }
+    }
+
+    /// Port of the web app's closeDay(). A count that does not match the ledger
+    /// has to be allocated before the day can be recorded.
+    func closeDay(count: Double?, allocation: [String: Double]) async {
+        guard session != nil, !battalionID.isEmpty else { return }
+        closing = true
+        error = nil
+        defer { closing = false }
+
+        func rd(_ x: Double) -> Double { (x * 100).rounded() / 100 }
+
+        let lines = todayLines
+        let stockValue = stock.totalValue
+        let before = BalanceEngine.recon(doc, stockValue: stockValue)
+        let cashAtClose = FinanceEngine.cash(doc)
+        let exp = rd(before.expectedCash)
+        let dg = count.map { rd($0 - exp) }
+
+        var rows: [(who: String, a: Double)] = []
+        if let dg, abs(dg) >= BalanceEngine.countSlack {
+            let allocated = allocation.values.reduce(0.0, +)
+            guard abs(abs(dg) - allocated) <= 0.005 else {
+                error = "التوزيع مش مظبوط — الباقي \(Theme.number(abs(abs(dg) - allocated))) جنيه لازم يتوزّع"
+                return
+            }
+            for (name, amount) in allocation where amount > 0.005 {
+                let who = name == "الميس" ? (member?.displayName ?? "مسؤول الميس") : name
+                rows.append((who: who, a: rd(amount)))
+            }
+            guard !rows.isEmpty else {
+                error = "وزّع العجز على حد الأول"
+                return
+            }
+        }
+
+        let who = member?.displayName ?? "مسؤول الميس"
+        var docJSON = rawDoc
+        // the day is written over both arrays, so both have to be readable whole first (item 77ب)
+        guard let dayRows = DocRows.writable(docJSON, "days"),
+              let custodyRows = DocRows.writable(docJSON, "cl") else {
+            error = "السجل فيه سطر مش مقروء، فمش هقفل اليوم فوقه."
+            return
+        }
+        var days = dayRows
+        var custodies = custodyRows
+
+        // A gap is written only for what the drawer is still off by: this screen and التقفيل both
+        // compare the count against the drawer as it stands, so the same gap recorded twice — in
+        // either order, from either screen — leaves one row and one amount, and no close deletes
+        // a shortage it did not write.
+        var after = doc
+        if let dg, !rows.isEmpty {
+            let short = dg < 0
+            for r in rows {
+                let row: [String: Any] = [
+                    "id": UUID().uuidString,
+                    "k": short ? "adv" : "ret",
+                    "who": r.who,
+                    "a": r.a,
+                    "d": today,
+                    "at": Date().timeIntervalSince1970 * 1000,
+                    "by": who,
+                    "note": (short ? "عجز" : "زيادة") + " عدّ الخزنة",
+                    "p": doc.per,
+                    "sg": today
+                ]
+                custodies.append(row)
+                after.custodies.append(Custody(id: row["id"] as? String ?? UUID().uuidString,
+                                               kind: short ? "adv" : "ret",
+                                               who: r.who,
+                                               to: "",
+                                               amount: r.a,
+                                               d: today,
+                                               per: doc.per,
+                                               at: row["at"] as? Double,
+                                               by: who,
+                                               note: (short ? "عجز" : "زيادة") + " عدّ الخزنة",
+                                               sg: today))
+            }
+        }
+
+        // the web app works the gap out after the allocation is in place
+        let sides = BalanceEngine.sides(after, stockValue: stockValue, counted: count)
+        let sysDiff = BalanceEngine.recon(after, stockValue: stockValue).systemDiff
+
+        let rec: [String: Any] = [
+            "d": today,
+            "at": Date().timeIntervalSince1970 * 1000,
+            "inn": lines.inn,
+            "out": lines.out,
+            "net": lines.net,
+            "cash": rd(cashAtClose),
+            "gap": rd(sides.gap),
+            "n": lines.rows.count,
+            "cnt": (count.map { rd($0) as Any }) ?? NSNull(),
+            "exp": exp,
+            "dg": (dg.map { rd($0) as Any }) ?? NSNull(),
+            "by": who,
+            "sgs": rows.isEmpty ? (NSNull() as Any) : (rows.map { ["who": $0.who, "a": $0.a] as [String: Any] } as Any),
+            "sys": sysDiff
+        ]
+        if let idx = days.firstIndex(where: { ($0["d"] as? String) == today }) {
+            days[idx] = rec
+        } else {
+            days.insert(rec, at: 0)
+        }
+        if days.count > 120 { days = Array(days.prefix(120)) }
+
+        docJSON["days"] = days
+        docJSON["cl"] = custodies
+        if let c = count {
+            // the count is a fact about the drawer, with the day and the period it belongs to, so a
+            // count taken from تقفيل اليوم reads the same way as one taken from دفتر الخزنة
+            docJSON = CashCount.recorded(docJSON, value: rd(c), day: today,
+                                         at: Date().timeIntervalSince1970 * 1000, period: doc.per)
+            // and the drawer the books expected when it was taken, so a difference compares
+            // against that figure and not with the drawer as it stands today
+            docJSON["countExp"] = rd(FinanceEngine.ledgerRows(doc, today: today).last?.bal ?? 0)
+        }
+        if let dg, !rows.isEmpty {
+            let what = dg < 0 ? "عجز" : "زيادة"
+            let spread = rows.map { $0.who + " " + Theme.number($0.a) }.joined(separator: " · ")
+            appendLog(&docJSON, what + " عدّ الخزنة " + Theme.number(abs(dg)) + " جنيه — اتوزّع: " + spread)
+        }
+
+        await push(docJSON, expectedVersion: version)
+    }
+
+    func push(_ docJSON: [String: Any], expectedVersion: Int) async {
+        guard let s = session else { return }
+        // a document written by a build that knows a shape this one does not is not ours to write
+        // over, and the refusal says so in a sentence (item 40)
+        guard !DocSchema.tooNew(docJSON) else {
+            error = DocSchema.tooNewNote
+            return
+        }
+        let stamped = DocSchema.stamped(docJSON)
+        // The one-cylinder rule, satisfied here instead of left to the server. The screens let him
+        // buy a second cylinder while one is still open, and the database refuses that document as
+        // `gas_multiple_open` with nothing on the screen that caused it to fix. Parking the extras
+        // as waiting moves no money — a waiting cylinder keeps its whole value in the gas balance —
+        // and the notice names them, so his document never changes without him being told.
+        //
+        // A cylinder the meals are still marked on is not parked: parking it leaves a mark pointing
+        // at a waiting cylinder, which the database refuses as `gas_unsettled_not_open`. That
+        // sentence says how to clear it first.
+        var payload = stamped
+        if let park = GasGuard.parked(payload), !park.ids.isEmpty {
+            let marked = GasGuard.pending(payload)
+            if park.ids.allSatisfy({ (marked[$0] ?? 0) == 0 }) {
+                payload = park.doc
+                notice = GasGuard.parkedNote(park.ids)
+            } else {
+                error = GasGuard.unsettled(payload)
+                return
+            }
+        }
+        // a demo battalion is a real document, and a write to it lands exactly as it would on the
+        // server: in the document the screens read, with the version moving under it. Nothing is
+        // sent anywhere, and nothing is dropped — a write that cannot be read back says so.
+        if s.access == "demo" {
+            applyDemo(payload)
+            return
+        }
+        // the guard: a verification build must never write to his real document
+        guard Config.mayWrite(battalionID: battalionID) else {
+            error = Config.readOnlyNote
+            return
+        }
+        // the gas rule, checked here rather than left to the database: a cylinder whose cost is not
+        // what is left in it plus what the meals took stops the write, with a sentence that names
+        // the figures and the way out — unless the document was already in that state when it was
+        // loaded, in which case blocking the write would leave him with no way out at all.
+        //
+        // Nothing is parked and nothing is repaired here: the database counts a cylinder as open
+        // only when `closed` is not true AND `waiting` is not true, so a second cylinder parked as
+        // waiting, a bought one and a stranded one reopened are all states it accepts. The cylinders
+        // are written exactly as the screens left them.
+        if GasGuard.breaks(rawDoc).isEmpty, let broken = GasGuard.breaks(docJSON).first {
+            error = broken.text
+            return
+        }
+        // The write goes through save_data_v2, the way the web app writes it. battalion_data grants
+        // the authenticated role SELECT only and RLS has a SELECT policy and nothing else, so a direct
+        // PATCH is refused with «permission denied for table battalion_data» and every save from this
+        // app failed. The function owns the version check and the gas validation, and answers with the
+        // version the document now carries.
+        do {
+            let data = try await sendRaw(
+                path: "/rest/v1/rpc/save_data_v2",
+                method: "POST",
+                body: ["p_base": expectedVersion, "p_data": payload],
+                token: s.access,
+                extraHeaders: [:]
+            )
+            guard let newVersion = Self.versionFromRPC(data) else {
+                error = "السيرفر رد على الحفظ بشكل مش متوقع (مش رقم نسخة)، فمش متأكد إنه اتسجل. "
+                    + "اسحب لتحديث الشاشة وشوف، ولو المستند مش هناك تاني كلّم مسؤول الميس."
+                return
+            }
+            version = newVersion
+            staleVersion = false
+            await loadInventory()
+        } catch {
+            let api = error as? ApiError
+            let reason = api?.reason ?? ""
+            let code = api?.code
+            let fallback = api?.message ?? error.localizedDescription
+            // a gas refusal is answered with its own figures and the way out, never with the
+            // database's own words
+            if let refusal = GasGuard.refusal(reason.isEmpty ? fallback : reason, raw: docJSON) {
+                self.error = refusal
+                return
+            }
+            staleVersion = SaveRefusal.isStale(code: code, reason: reason)
+            self.error = SaveRefusal.message(code: code, reason: reason, fallback: fallback)
+        }
+    }
+
+    /// The version save_data_v2 answered with. PostgREST returns a scalar function's result as JSON:
+    /// a bare number, or a row keyed by the function's own name.
+    static func versionFromRPC(_ data: Data) -> Int? {
+        // `fragmentsAllowed` مش تفصيلة: من غيره JSONSerialization بيرفض أي رد على مستوى واحد
+        // (رقم أو نص)، وsave_data_v2 بيرجّع رقم على طول. من غيرها كل حفظ ناجح كان بيتقرا كأنه
+        // رد غريب، والحفظ بيتم على السيرفر والشاشة ما بتتحدثش.
+        guard let value = try? JSONSerialization.jsonObject(with: data, options: [.fragmentsAllowed]) else {
+            return nil
+        }
+        if let n = value as? Int { return n }
+        if let n = value as? NSNumber { return n.intValue }
+        if let row = value as? [String: Any] { return intValue(row) }
+        if let list = value as? [Any] {
+            for item in list {
+                if let n = item as? Int { return n }
+                if let n = item as? NSNumber { return n.intValue }
+                if let row = item as? [String: Any], let n = intValue(row) { return n }
+            }
+        }
+        return nil
+    }
+
+    private static func intValue(_ row: [String: Any]) -> Int? {
+        for key in ["save_data_v2", "version", "v"] {
+            if let n = row[key] as? Int { return n }
+            if let n = row[key] as? NSNumber { return n.intValue }
+        }
+        return nil
+    }
+
+    /// The demo's own write: the document is replaced by what was just written and the version
+    /// moves, the same two things a server round trip does for a real battalion. A document the app
+    /// cannot read back is refused out loud rather than dropped on the floor.
+    /// داخلي مش خاص لنفس السبب: `AppModelDoc` بيطبّقه في التسليم التجريبي.
+    func applyDemo(_ docJSON: [String: Any]) {
+        do {
+            let data = try JSONSerialization.data(withJSONObject: docJSON)
+            let next = try JSONDecoder().decode(BattalionData.self, from: data)
+            doc = next
+            rawDoc = docJSON
+            stock = StockEngine.compute(next)
+            version += 1
+            error = nil
+            lastLoaded = Date()
+        } catch {
+            self.error = "التعديل مش مقروء في النسخة التجريبية، فما اتسجلش. جرّب تاني."
+        }
+    }
+
+    /// The day record already stored for today, if the day is closed.
+    var todayRecord: DayRecord? {
+        doc.days.first { $0.d == today }
+    }
+
+    var balance: BalanceSides {
+        BalanceEngine.sides(doc, stockValue: stock.totalValue, counted: nil)
+    }
+
+    // MARK: plumbing
+
+    func parseSession(_ data: Data, fallbackEmail: String) throws -> Session {
+        guard let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let access = obj["access_token"] as? String,
+              let refresh = obj["refresh_token"] as? String
+        else {
+            throw ApiError(message: "رد السيرفر مش مفهوم. جرّب تاني.")
+        }
+        let user = obj["user"] as? [String: Any]
+        let uid = (user?["id"] as? String) ?? ""
+        let email = (user?["email"] as? String) ?? fallbackEmail
+        let expiresIn = (obj["expires_in"] as? Double) ?? 3600
+        return Session(
+            access: access,
+            refresh: refresh,
+            uid: uid,
+            email: email,
+            exp: Date().addingTimeInterval(expiresIn)
+        )
+    }
+
+    private func send(
+        path: String,
+        method: String,
+        body: [String: Any]?,
+        token: String?
+    ) async throws -> Data {
+        try await sendRaw(path: path, method: method, body: body, token: token, extraHeaders: [:])
+    }
+
+    /// داخلي مش خاص: `AppModelDoc` بينده عليه للتسليم، و`private` في Swift على مستوى الملف مش النوع.
+    func sendRaw(
+        path: String,
+        method: String,
+        body: [String: Any]?,
+        token: String?,
+        extraHeaders: [String: String],
+        judgeSession: Bool = true
+    ) async throws -> Data {
+        if !WriteGate.allows(path: path, method: method,
+                             mayWrite: Config.mayWrite(battalionID: battalionID)) {
+            throw ApiError(message: Config.readOnlyNote)
+        }
+        guard let url = URL(string: base + path) else {
+            throw ApiError(message: "عنوان السيرفر غلط.")
+        }
+        var req = URLRequest(url: url)
+        req.httpMethod = method
+        req.setValue(Config.anonKey, forHTTPHeaderField: "apikey")
+        req.setValue("Bearer \(token ?? Config.anonKey)", forHTTPHeaderField: "Authorization")
+        req.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        req.setValue("application/json", forHTTPHeaderField: "Accept")
+        req.timeoutInterval = 25
+        for (k, v) in extraHeaders { req.setValue(v, forHTTPHeaderField: k) }
+        if let body {
+            req.httpBody = try? JSONSerialization.data(withJSONObject: body)
+        }
+
+        let data: Data
+        let response: URLResponse
+        do {
+            (data, response) = try await URLSession.shared.data(for: req)
+        } catch {
+            throw ApiError(message: "مفيش اتصال بالإنترنت. جرّب تاني.")
+        }
+
+        let code = (response as? HTTPURLResponse)?.statusCode ?? 0
+        if code >= 400 {
+            // The status goes onto the error now. It was computed here and dropped, so a dead
+            // session and a dead server reached the screens as the same sentence.
+            let failure = ApiFailure.make(status: code, body: data)
+            // Every request in the app comes through here, so this is the one place a dead session
+            // is caught: no screen can keep a session the server has ended.
+            if judgeSession {
+                applySessionVerdict(failure.status, failure.serverText, path: path)
+            }
+            throw failure
+        }
+        return data
+    }
+}
+
+#if DEBUG
+/// The opening the demo writes, kept apart from the writing so a test can hold it against the
+/// arithmetic the opening screen does for the same figures.
+///
+/// The three figures come from the same engines the screen's card reads — the drawer, the stock and
+/// the gas — and the equity is that card's own difference for them. Demo only.
+enum DemoBooks {
+    static func opening(_ doc: BattalionData) -> [String: Any] {
+        let cashValue = rd(FinanceEngine.cash(doc))
+        let stockValue = rd(StockEngine.compute(doc).totalValue)
+        let gasValue = rd(BalanceEngine.gasBalance(doc))
+        let equity = rd(OpeningMath.gap(exists: cashValue + stockValue + gasValue,
+                                        onPeople: 0, lost: 0,
+                                        intoMays: rd(FinanceEngine.depositsCash(doc)),
+                                        supplierDebt: 0))
+        return ["open": true,
+                "cash": cashValue,
+                "stock": stockValue,
+                "gas": gasValue,
+                "equity": equity,
+                "openedAt": Date().timeIntervalSince1970 * 1000]
+    }
+
+    static func rd(_ x: Double) -> Double { (x * 100).rounded() / 100 }
+}
+#endif
