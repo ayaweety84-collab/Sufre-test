@@ -11,6 +11,7 @@ enum HomeRoute: Hashable {
 
 struct HomeView: View {
     @EnvironmentObject var model: AppModel
+    @EnvironmentObject var router: TabRouter
 
     @State private var mealType = "l"
 
@@ -58,6 +59,8 @@ struct HomeView: View {
         NavigationStack(path: $path) {
             content(snap)
         }
+        // re-tapping الرئيسية returns its stack to the root list
+        .onChange(of: router.homePop) { _ in path = [] }
     }
 
     /// Everything الرئيسية draws, inside the stack the shortcut tiles push onto.

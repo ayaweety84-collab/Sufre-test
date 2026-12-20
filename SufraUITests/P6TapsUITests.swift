@@ -79,11 +79,13 @@ final class P6TapsUITests: XCTestCase {
             throw XCTSkip("the demo battalion has no pending request to reject")
         }
         reject.tap()
-        let alert = app.alerts.firstMatch
-        guard alert.waitForExistence(timeout: 15) else {
+        // wait for the reject alert's own button, not any alert: a wrong alert presenting
+        // (confirm's تأكيد/إلغاء) must fail here by name, not slip past as "an alert appeared"
+        let rejectButton = app.buttons["رفض الطلب"]
+        guard rejectButton.waitForExistence(timeout: 15) else {
             XCTFail("the rejection question never appeared"); return
         }
-        alert.buttons["رفض الطلب"].tap()
+        rejectButton.tap()
 
         XCTAssertTrue(app.staticTexts["مفيش طلبات سداد مستنية قرارك."].waitForExistence(timeout: 30),
                       "the request stayed in «مستني قرارك» after «رفض الطلب»")

@@ -65,8 +65,8 @@ begin
   -- ٣) المستند الأول — ولسه الدور مع اللي بيسلّم
   new_version := public.save_data_v2(p_base => p_base, p_data => p_data);
 
-  -- ٤) وبعدين الدور: اللي سلّم ينزل نائب، والمستلم يبقى owner، والنواب التانيين ما بيتلمسوش
-  update public.members set role = 'deputy' where user_id = auth.uid();
+  -- ٤) وبعدين الدور: اللي سلّم يبقى ضابط عادي (قرار 117)، والمستلم يبقى owner، والنواب التانيين ما بيتلمسوش
+  update public.members set role = 'officer' where user_id = auth.uid();
   update public.members set role = 'owner'  where user_id = p_to;
 
   return new_version;

@@ -73,9 +73,10 @@ final class AppModel: ObservableObject {
             // a deleted account lands in. It goes through the same `memberGone()` the real path
             // calls, so a UI test can prove the join screen carries none of the old figures.
             if demoEnv["SUFRA_DEMO_ABSENT"] == "1" { memberGone() }
-            // The owner has just handed the Mays over: the row comes back as deputy, the way the
-            // server's own answer leaves it. It goes through the same `handOver` the screen calls,
-            // so a UI test can prove the gate moves him off the manager's screens with no relaunch.
+            // The owner has just handed the Mays over: the row comes back as a normal officer
+            // (decision 117), the way the server's own answer leaves it. It goes through the same
+            // `handOver` the screen calls, so a UI test can prove the gate moves him off the
+            // manager's screens with no relaunch.
             if demoEnv["SUFRA_DEMO_HANDOVER"] == "1" {
                 _ = await handOver(rawDoc, to: session?.uid ?? "demo-user")
             }

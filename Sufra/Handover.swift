@@ -26,7 +26,7 @@ enum HandoverTransfer {
 
     static let selfTargetMessage = "مش ممكن تسلّم الميس لنفسك. اختار حد تاني."
     static let recipientMissingMessage = "الحساب اللي اخترته مش في الكتيبة. التسليم بيكون لحساب موجود فيها."
-    static let doneNotice = "الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي نائب."
+    static let doneNotice = "الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي ضابط."
 
     static let staleMessage = "حد تاني عدّل المستند قبل التسليم، فمفيش حاجة اتغيّرت. "
         + "حمّل الجديد وبصّ عليه، وبعدين سلّم."

@@ -45,7 +45,8 @@ extension AppModel {
             // demo: there is no server to answer with the new row, so the row changes here through
             // the same path the answer would take.
             applyDemo(docJSON)
-            if let me = member { member = me.withRole(Authority.deputy) }
+            // decision 117: the giver becomes a normal officer; existing deputies stay
+            if let me = member { member = me.withRole(Authority.officer) }
             memberState = .loaded
             notice = HandoverTransfer.doneNotice
             return error == nil

@@ -151,6 +151,8 @@ final class P5MembersShots: P5ScreenHelpers {
 
     func testTheAdminsSectionStaysWhenItIsEmpty() {
         let app = demoApp()
+        // a battalion with no deputy yet: the state this test measures (١٤٥)
+        app.launchEnvironment["SUFRA_DEMO_NO_DEPUTIES"] = "1"
         app.launch()
         XCTAssertTrue(app.staticTexts["home.cash"].waitForExistence(timeout: 60), "الرئيسية did not render")
         XCTAssertTrue(openMore(app, "more.members", markers: ["members.root"]), "شاشة الدعوات والأعضاء مافتحتش")

@@ -29,7 +29,11 @@ final class P6PlanSaveTapUITests: XCTestCase {
         guard more.waitForExistence(timeout: 30) else {
             XCTFail("قايمة الوجبات did not open"); return
         }
-        more.tap()
+        // tap the menu button at its own centre: element.tap() first tries an AX
+        // scroll-to-visible that cannot complete on this toolbar Menu element
+        // (kAXErrorCannotComplete, frame {{16,58.7},{34,34}} in runs 7/11), while the
+        // button itself is on screen and tappable where it is drawn
+        more.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
         let plan = app.buttons["الجدول"]
         guard plan.waitForExistence(timeout: 20) else {
             XCTFail("«الجدول» was not in the menu"); return

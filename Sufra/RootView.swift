@@ -158,7 +158,7 @@ struct RootView: View {
                 .environmentObject(router)
                 // الشريط المرسوم بدل شريط النظام: كبسولة معتمة، أيقونات مخططة عنابي، وكبسولة رملية
                 // حوالين الأيقونة والاسم للتاب المفتوح. شريط النظام بيتخفي في كل تاب فوق.
-                DesignedTabBar(selection: $router.tab, simple: simple)
+                DesignedTabBar(selection: $router.tab, simple: simple) { router.reselect($0) }
             }
         }
         // the simple layout drops المخزون: standing on a tab that is no longer there leaves the bar

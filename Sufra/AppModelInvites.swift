@@ -47,7 +47,12 @@ extension AppModel {
     func battalionMembers() async -> [BattalionMember]? {
         guard let s = session else { return [] }
         if s.access == "demo" {
-            return DemoData.members.filter { !demoDischarged.contains($0.userID) }
+            // SUFRA_DEMO_NO_DEPUTIES=1: a battalion with no deputy yet, so the empty «المسؤولون»
+            // state can be exercised (١٤٥); the default demo keeps its deputy for «فصل» (٢٦٠)
+            let noDeputies = ProcessInfo.processInfo.environment["SUFRA_DEMO_NO_DEPUTIES"] == "1"
+            return DemoData.members.filter {
+                !demoDischarged.contains($0.userID) && !(noDeputies && $0.role == Authority.deputy)
+            }
         }
         guard let data = try? await sendTeam(
             path: "/rest/v1/members?select=user_id,role,display_name,officer_ref,status",

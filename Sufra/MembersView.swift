@@ -40,6 +40,9 @@ struct MembersView: View {
 
     private var officers: [Officer] { model.doc.officers }
     private var admins: [BattalionMember] { members.filter { $0.role != "officer" } }
+    /// deputies only: the empty note below is about having no deputy, and the owner himself is
+    /// always in `admins`, so counting him made the empty state unreachable (١٤٥)
+    private var deputies: [BattalionMember] { members.filter { $0.role == Authority.deputy } }
     private var deputyInvites: [Invite] { invites.filter { $0.kind == "deputy" } }
 
     /// One row per officer on the roll, with the two lookups done once here so the row body stays
@@ -108,12 +111,13 @@ struct MembersView: View {
                     .foregroundColor(Theme.muted)
                     .listRowBackground(Theme.card)
             }
+            .disabled(isDemo)
 
 
             // ١٤٥ — القسم كان بيتشال بالكامل لما مفيش مسؤولين، فزرار «+ دعوة نائب مسؤول ميس»
             // كان بيختفي في كتيبة جديدة. القسم بقى دايمًا موجود، والفاضي بيقول إنه فاضي.
             KitSection("المسؤولون") {
-                if admins.isEmpty && deputyInvites.isEmpty {
+                if deputies.isEmpty && deputyInvites.isEmpty {
                     Text(InvitesEngine.noAdminsNote)
                         .font(.system(size: 12))
                         .foregroundColor(Theme.muted)
@@ -142,14 +146,17 @@ struct MembersView: View {
                         .listRowBackground(Theme.card)
                     }
                     if isOwner {
-                        FieldRow(label: "اسم النائب", text: $deputyName)
+                        Group {
+                            FieldRow(label: "اسم النائب", text: $deputyName)
+                                .listRowBackground(Theme.card)
+                            Button("+ دعوة نائب مسؤول ميس") {
+                                Task { await inviteDeputy() }
+                            }
+                            .font(.system(size: 13, weight: .semibold)).foregroundColor(Theme.terra)
+                            .disabled(busy || deputyName.trimmingCharacters(in: .whitespaces).isEmpty)
                             .listRowBackground(Theme.card)
-                        Button("+ دعوة نائب مسؤول ميس") {
-                            Task { await inviteDeputy() }
                         }
-                        .font(.system(size: 13, weight: .semibold)).foregroundColor(Theme.terra)
-                        .disabled(busy || deputyName.trimmingCharacters(in: .whitespaces).isEmpty)
-                        .listRowBackground(Theme.card)
+                        .disabled(isDemo)
                     }
                 }
 
@@ -182,6 +189,7 @@ struct MembersView: View {
                     }
                 }
                 .listRowBackground(Theme.card)
+                .disabled(isDemo)
             }
 
             if !note.isEmpty {
@@ -205,11 +213,12 @@ struct MembersView: View {
 
             if admin {
                 adminSection
+                    .disabled(isDemo)
             }
         }
-        // nothing on this screen sends anything in the demo: the rows show the shape, the actions
-        // are inert, and the line above the list says why
-        .disabled(isDemo)
+        // demo: the invite-issuing controls stay inert (they send to a server that is not there),
+        // but the member rows stay live — discharging in the demo only edits the demo's own list
+        // (AppModelInvites.demoDischarged), so «فصل» has to work here or it looks dead (٢٦٠)
         .refreshable { await load() }
         .task { await load() }
         .navigationTitle("الدعوات والأعضاء")
