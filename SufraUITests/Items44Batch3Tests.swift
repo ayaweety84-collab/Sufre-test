@@ -173,9 +173,9 @@ final class Items44Batch3Tests: XCTestCase {
         type(String(Int((before - 40).rounded())), into: count, in: app)
         app.swipeUp()
         sleep(1)
-        // the decimal pad covers the bottom of the screen where «day.close» sits; tapping the
-        // cash figure resigns it so the close button can become hittable
-        app.descendants(matching: .any).matching(identifier: "day.cash").firstMatch.tap()
+        // the decimal pad covers the bottom of the screen where «day.close» sits; a downward
+        // drag dismisses it interactively so the close button can become hittable
+        app.swipeDown()
         sleep(1)
 
         // 40 is over the half-pound slack, so the close asks where the 40 goes before it will save
@@ -325,6 +325,12 @@ final class Items44Batch3Tests: XCTestCase {
         let commit = app.buttons["جرد"].firstMatch
         guard reveal(commit, in: app) else { XCTFail("the «جرد» button never became tappable"); return }
         commit.tap()
+        // «جرد» asks first («تأكيد الجرد»): the adjustment is written only on «سجّل»
+        let confirm = app.alerts.buttons["سجّل"]
+        guard confirm.waitForExistence(timeout: 10) else {
+            XCTFail("the stocktake confirmation never appeared"); return
+        }
+        confirm.tap()
         sleep(2)
 
         app.navigationBars.buttons.element(boundBy: 0).tap()
