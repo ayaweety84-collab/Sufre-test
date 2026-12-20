@@ -11,8 +11,8 @@
         "platform" : "iOS Simulator"
       },
       "expectedFailures" : 0,
-      "failedTests" : 11,
-      "passedTests" : 33,
+      "failedTests" : 10,
+      "passedTests" : 34,
       "skippedTests" : 3,
       "testPlanConfiguration" : {
         "configurationId" : "1",
@@ -22,18 +22,18 @@
   ],
   "environmentDescription" : "Sufra · Built with macOS 15.8.3",
   "expectedFailures" : 0,
-  "failedTests" : 11,
-  "finishTime" : 1797730244.102,
-  "passedTests" : 33,
+  "failedTests" : 10,
+  "finishTime" : 1797733447.625,
+  "passedTests" : 34,
   "result" : "Failed",
   "skippedTests" : 3,
-  "startTime" : 1797728186.298,
+  "startTime" : 1797731366.954,
   "statistics" : [
 
   ],
   "testFailures" : [
     {
-      "failureText" : "XCTAssertTrue failed - the walk claims one picture of every screen المزيد can push, and 2 were not taken: more.statements did not open [row: على القايمة وقابل للضغط | bars: [المزيد] | buttons: [tab.الرئيسية,tab.المشتريات,tab.الوجبات,tab.المخزون,tab.المزيد,more.officers,more.accounts,more.handovers,more.collection,more.misc,more.people,more.custodyhandover,more.cashbook,more.spend]] | more.complaints did not open [row: على القايمة وقابل للضغط | bars: [المزيد] | buttons: [tab.الرئيسية,tab.المشتريات,tab.الوجبات,tab.المخزون,tab.المزيد,more.cashbook,more.spend,more.payrequests,more.members,more.statements,more.issues,more.suppliers,more.tasks,more.archive]]",
+      "failureText" : "XCTAssertTrue failed - the walk claims one picture of every screen المزيد can push, and 1 were not taken: more.statements did not open [row: على القايمة وقابل للضغط | bars: [المزيد] | buttons: [tab.الرئيسية,tab.المشتريات,tab.الوجبات,tab.المخزون,tab.المزيد,more.officers,more.accounts,more.handovers,more.collection,more.misc,more.people,more.custodyhandover,more.cashbook,more.spend]]",
       "targetName" : "SufraUITests",
       "testIdentifier" : 42,
       "testIdentifierString" : "SufraShotsCoverageTests/test01_EveryMoreScreen()",
@@ -41,7 +41,7 @@
       "testName" : "test01_EveryMoreScreen()"
     },
     {
-      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 54600, elementOrHash.elementID: 105553169818208.176. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 54600, elementOrHash.elementID: 105553169818208.176)",
+      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 57062, elementOrHash.elementID: 105553169873280.176. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 57062, elementOrHash.elementID: 105553169873280.176)",
       "targetName" : "SufraUITests",
       "testIdentifier" : 33,
       "testIdentifierString" : "P6PlanSaveTapUITests/test166SavingAPlanSlotSticks()",
@@ -89,14 +89,6 @@
       "testName" : "test262TheDayCloseTileOpensWithoutScrollingFirst()"
     },
     {
-      "failureText" : "failed - day.cash could not be read after the close",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 14,
-      "testIdentifierString" : "Items44Batch3Tests/testItem03TheDayCloseTakesTheShortageOutOnce()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem03TheDayCloseTakesTheShortageOutOnce",
-      "testName" : "testItem03TheDayCloseTakesTheShortageOutOnce()"
-    },
-    {
       "failureText" : "failed - المزيد has no more.cashbook row, so «دفتر الخزنة» cannot be opened",
       "targetName" : "SufraUITests",
       "testIdentifier" : 20,
@@ -125,8 +117,8 @@
   "topInsights" : [
     {
       "category" : "Longest Test Runs",
-      "impact" : "39% of duration",
-      "text" : "2 longest test runs with outlier durations exceeding 265.95s (three standard deviations)"
+      "impact" : "37% of duration",
+      "text" : "2 longest test runs with outlier durations exceeding 250.10s (three standard deviations)"
     }
   ],
   "totalTestCount" : 47
