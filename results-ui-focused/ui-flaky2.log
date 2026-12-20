@@ -605,7 +605,7 @@ PhaseScriptExecution Stamp\ build\ number\ from\ git /Users/runner/Library/Devel
     export arch\=undefined_arch
     export variant\=normal
     /bin/sh -c /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Script-09C2176AA04492EFA1A20E1A.sh
-build number: 111 at 4c3aecf
+build number: 112 at 70c49bf
 
 ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Info.plist /Users/runner/work/Sufre-test/Sufre-test/SufraInfo.plist (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
@@ -614,156 +614,200 @@ ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhe
 AppIntentsSSUTraining (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/ssu --bundle-id com.sufra.mis --product-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Metadata.appintents --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra.DependencyMetadataFileList --archive-ssu-assets
-2026-12-20 04:07:32.554 appintentsnltrainingprocessor[29668:85301] Parsing options for appintentsnltrainingprocessor
-2026-12-20 04:07:32.554 appintentsnltrainingprocessor[29668:85301] No AppShortcuts found - Skipping.
+2026-12-20 04:22:20.589 appintentsnltrainingprocessor[28050:81540] Parsing options for appintentsnltrainingprocessor
+2026-12-20 04:22:20.592 appintentsnltrainingprocessor[28050:81540] No AppShortcuts found - Skipping.
 
 Validate /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     builtin-validationUtility /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app -infoplist-subpath Info.plist
 
-2026-12-20 04:07:38.700448+0000 SufraUITests-Runner[30324:86822] [Default] Running tests...
+2026-12-20 04:22:28.152227+0000 SufraUITests-Runner[28170:81957] [Default] Running tests...
     t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-20 04:07:41.012.
-Test Suite 'SufraUITests.xctest' started at 2026-12-20 04:07:41.013.
-Test Suite 'P6PlanSaveTapUITests' started at 2026-12-20 04:07:41.013.
+Test Suite 'Selected tests' started at 2026-12-20 04:22:30.884.
+Test Suite 'SufraUITests.xctest' started at 2026-12-20 04:22:30.885.
+Test Suite 'P6PlanSaveTapUITests' started at 2026-12-20 04:22:30.885.
 Test Case '-[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks]' started.
-    t =     0.00s Start Test at 2026-12-20 04:07:41.014
-    t =     0.08s Set Up
-    t =     0.09s Open com.sufra.mis
-    t =     0.09s     Launch com.sufra.mis
-    t =     1.97s         Setting up automation session
-    t =     2.84s         Wait for com.sufra.mis to idle
-    t =     5.38s Waiting 120.0s for "home.cash" StaticText to exist
-    t =     6.40s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
-    t =     6.40s         Checking existence of `"home.cash" StaticText`
-    t =     6.55s Waiting 30.0s for "tab.الوجبات" Button to exist
-    t =     7.59s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.الوجبات" Button`
-    t =     7.59s         Checking existence of `"tab.الوجبات" Button`
-    t =     7.63s Find the "tab.الوجبات" Button
-    t =     7.68s Tap "tab.الوجبات" Button
-    t =     7.68s     Wait for com.sufra.mis to idle
-    t =     7.69s     Find the "tab.الوجبات" Button
-    t =     7.72s     Check for interrupting elements affecting "tab.الوجبات" Button
-    t =     7.77s     Synthesize event
-    t =     8.07s     Wait for com.sufra.mis to idle
-    t =     8.15s Waiting 30.0s for "meals.more" Button to exist
-    t =     9.21s     Checking `Expect predicate `existsNoRetry == 1` for object "meals.more" Button`
-    t =     9.21s         Checking existence of `"meals.more" Button`
-    t =     9.28s Tap "meals.more" Button
-    t =     9.28s     Wait for com.sufra.mis to idle
-    t =     9.28s     Find the "meals.more" Button
-    t =     9.31s     Check for interrupting elements affecting "meals.more" Button
-    t =     9.34s     Synthesize event
-    t =     9.38s         Scroll element to visible
-    t =     9.38s         Find the "meals.more" Button
-    t =     9.45s         Computed hit point {-1, -1} after scrolling to visible
-    t =     9.45s         Failed: Failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 30339, elementOrHash.elementID: 105553169866720.175
-    t =    10.46s     Retrying `Tap "meals.more" Button` (attempt #2)
-    t =    10.46s         Wait for com.sufra.mis to idle
-    t =    10.47s         Find the "meals.more" Button
-    t =    10.51s         Check for interrupting elements affecting "meals.more" Button
-    t =    10.55s         Synthesize event
-    t =    10.59s             Scroll element to visible
-    t =    10.59s             Find the "meals.more" Button
-    t =    10.65s             Computed hit point {-1, -1} after scrolling to visible
-    t =    10.65s             Failed: Failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 30339, elementOrHash.elementID: 105553169866720.175
-    t =    11.66s     Retrying `Tap "meals.more" Button` (attempt #3)
-    t =    11.66s         Wait for com.sufra.mis to idle
-    t =    11.66s         Find the "meals.more" Button
-    t =    11.69s         Check for interrupting elements affecting "meals.more" Button
-    t =    11.72s         Synthesize event
-    t =    11.75s             Scroll element to visible
-    t =    11.76s             Find the "meals.more" Button
-    t =    11.83s             Computed hit point {-1, -1} after scrolling to visible
-    t =    11.83s             Failed: Failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 30339, elementOrHash.elementID: 105553169866720.175
-    t =    11.83s Requesting snapshot of accessibility hierarchy for app with pid 30339
-/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6PlanSaveTapUITests.swift:32: error: -[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks] : Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 30339, elementOrHash.elementID: 105553169866720.175. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 30339, elementOrHash.elementID: 105553169866720.175)
-    t =    12.07s Tear Down
-Test Case '-[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks]' failed (12.325 seconds).
-Test Suite 'P6PlanSaveTapUITests' failed at 2026-12-20 04:07:53.339.
-	 Executed 1 test, with 1 failure (0 unexpected) in 12.325 (12.325) seconds
-Test Suite 'P6TapsUITests' started at 2026-12-20 04:07:53.339.
+    t =     0.00s Start Test at 2026-12-20 04:22:30.885
+    t =     0.09s Set Up
+    t =     0.10s Open com.sufra.mis
+    t =     0.10s     Launch com.sufra.mis
+    t =     1.87s         Setting up automation session
+    t =     2.96s         Wait for com.sufra.mis to idle
+    t =     5.70s Waiting 120.0s for "home.cash" StaticText to exist
+    t =     6.76s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
+    t =     6.76s         Checking existence of `"home.cash" StaticText`
+    t =     6.94s Waiting 30.0s for "tab.الوجبات" Button to exist
+    t =     7.98s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.الوجبات" Button`
+    t =     7.98s         Checking existence of `"tab.الوجبات" Button`
+    t =     8.03s Find the "tab.الوجبات" Button
+    t =     8.12s Tap "tab.الوجبات" Button
+    t =     8.12s     Wait for com.sufra.mis to idle
+    t =     8.13s     Find the "tab.الوجبات" Button
+    t =     8.17s     Check for interrupting elements affecting "tab.الوجبات" Button
+    t =     8.23s     Synthesize event
+    t =     8.53s     Wait for com.sufra.mis to idle
+    t =     8.70s Waiting 30.0s for "meals.more" Button to exist
+    t =     9.77s     Checking `Expect predicate `existsNoRetry == 1` for object "meals.more" Button`
+    t =     9.77s         Checking existence of `"meals.more" Button`
+    t =     9.86s Tap "meals.more" Button[0.50, 0.50]
+    t =     9.86s     Wait for com.sufra.mis to idle
+    t =     9.86s     Find the "meals.more" Button
+    t =     9.92s     Check for interrupting elements affecting "meals.more" Button
+    t =     9.97s     Synthesize event
+    t =     9.97s         Find the "meals.more" Button
+    t =    10.04s         Find the "meals.more" Button
+    t =    10.08s         Find the "meals.more" Button
+    t =    10.40s     Wait for com.sufra.mis to idle
+    t =    10.41s Waiting 20.0s for "الجدول" Button to exist
+    t =    11.47s     Checking `Expect predicate `existsNoRetry == 1` for object "الجدول" Button`
+    t =    11.47s         Checking existence of `"الجدول" Button`
+    t =    11.52s Tap "الجدول" Button
+    t =    11.52s     Wait for com.sufra.mis to idle
+    t =    11.52s     Find the "الجدول" Button
+    t =    11.56s     Check for interrupting elements affecting "calendar" Button
+    t =    11.60s     Synthesize event
+    t =    11.91s     Wait for com.sufra.mis to idle
+    t =    12.16s Waiting 30.0s for TextField (First Match) to exist
+    t =    13.22s     Checking `Expect predicate `existsNoRetry == 1` for object TextField (First Match)`
+    t =    13.22s         Checking existence of `TextField (First Match)`
+    t =    13.31s Find the TextField (First Match)
+    t =    13.38s Tap "plan.text.2026-12-01.b" TextField
+    t =    13.38s     Wait for com.sufra.mis to idle
+    t =    13.38s     Find the "plan.text.2026-12-01.b" TextField
+    t =    13.44s     Check for interrupting elements affecting "plan.text.2026-12-01.b" TextField
+    t =    13.48s     Synthesize event
+    t =    13.78s     Wait for com.sufra.mis to idle
+    t =    15.03s Type 'كبسة' into "plan.text.2026-12-01.b" TextField
+    t =    15.16s     Wait for com.sufra.mis to idle
+    t =    15.75s     Find the "plan.text.2026-12-01.b" TextField
+    t =    16.24s     Check for interrupting elements affecting "plan.text.2026-12-01.b" TextField
+    t =    16.58s     Synthesize event
+    t =    16.85s     Wait for com.sufra.mis to idle
+    t =    17.19s Waiting 10.0s for "plan.save.2026-12-01.b" Button to exist
+    t =    18.24s     Checking `Expect predicate `existsNoRetry == 1` for object "plan.save.2026-12-01.b" Button`
+    t =    18.24s         Checking existence of `"plan.save.2026-12-01.b" Button`
+    t =    18.33s Find the "plan.save.2026-12-01.b" Button
+    t =    18.44s Tap "plan.save.2026-12-01.b" Button
+    t =    18.44s     Wait for com.sufra.mis to idle
+    t =    18.44s     Find the "plan.save.2026-12-01.b" Button
+    t =    18.53s     Check for interrupting elements affecting "plan.save.2026-12-01.b" Button
+    t =    18.62s     Synthesize event
+    t =    18.99s     Wait for com.sufra.mis to idle
+    t =    19.45s Find the "plan.text.2026-12-01.b" TextField
+    t =    19.62s Tear Down
+Test Case '-[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks]' passed (19.898 seconds).
+Test Suite 'P6PlanSaveTapUITests' passed at 2026-12-20 04:22:50.784.
+	 Executed 1 test, with 0 failures (0 unexpected) in 19.898 (19.899) seconds
+Test Suite 'P6TapsUITests' started at 2026-12-20 04:22:50.784.
 Test Case '-[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList]' started.
-    t =     0.00s Start Test at 2026-12-20 04:07:53.340
+    t =     0.00s Start Test at 2026-12-20 04:22:50.785
     t =     0.03s Set Up
     t =     0.03s Open com.sufra.mis
     t =     0.03s     Launch com.sufra.mis
-    t =     0.03s         Terminate com.sufra.mis:30339
-    t =     1.39s         Setting up automation session
-    t =     2.29s         Wait for com.sufra.mis to idle
-    t =     4.05s Waiting 120.0s for "home.cash" StaticText to exist
-    t =     5.09s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
-    t =     5.09s         Checking existence of `"home.cash" StaticText`
-    t =     5.20s Waiting 30.0s for "tab.المزيد" Button to exist
-    t =     6.23s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
-    t =     6.23s         Checking existence of `"tab.المزيد" Button`
-    t =     6.28s Find the "tab.المزيد" Button
-    t =     6.34s Tap "tab.المزيد" Button
-    t =     6.34s     Wait for com.sufra.mis to idle
-    t =     6.34s     Find the "tab.المزيد" Button
-    t =     6.39s     Check for interrupting elements affecting "tab.المزيد" Button
-    t =     6.43s     Synthesize event
-    t =     6.73s     Wait for com.sufra.mis to idle
-    t =     6.87s Checking existence of `"more.payrequests" Button`
-    t =     7.16s Find the "more.payrequests" Button
-    t =     7.29s Checking existence of `"more.payrequests" Button`
-    t =     7.39s Find the "more.payrequests" Button
-    t =     7.49s Tap "more.payrequests" Button
-    t =     7.49s     Wait for com.sufra.mis to idle
-    t =     7.52s     Find the "more.payrequests" Button
-    t =     7.61s     Check for interrupting elements affecting "more.payrequests" Button
-    t =     7.67s     Synthesize event
-    t =     7.96s     Wait for com.sufra.mis to idle
-    t =     8.37s Waiting 30.0s for "طلبات السداد" NavigationBar to exist
-    t =     9.42s     Checking `Expect predicate `existsNoRetry == 1` for object "طلبات السداد" NavigationBar`
-    t =     9.42s         Checking existence of `"طلبات السداد" NavigationBar`
-    t =     9.46s Waiting 30.0s for "رفض" Button to exist
-    t =    10.47s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض" Button`
-    t =    10.47s         Checking existence of `"رفض" Button`
-    t =    10.53s Tap "رفض" Button
-    t =    10.53s     Wait for com.sufra.mis to idle
-    t =    10.53s     Find the "رفض" Button
-    t =    10.61s     Check for interrupting elements affecting "رفض" Button
-    t =    10.64s     Synthesize event
-    t =    10.94s     Wait for com.sufra.mis to idle
-    t =    11.69s Waiting 15.0s for Alert (First Match) to exist
-    t =    12.70s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    12.70s         Checking existence of `Alert (First Match)`
-    t =    12.73s Tap "رفض الطلب" Button
-    t =    12.73s     Wait for com.sufra.mis to idle
-    t =    12.73s     Find the "رفض الطلب" Button
-    t =    13.77s         Find the "رفض الطلب" Button (retry 1)
-    t =    14.81s         Find the "رفض الطلب" Button (retry 2)
-    t =    14.86s Requesting snapshot of accessibility hierarchy for app with pid 31052
-/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6TapsUITests.swift:86: error: -[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList] : Failed to tap "رفض الطلب" Button: No matches found for Elements matching predicate '"رفض الطلب" IN identifiers' from input {(
-    Button, label: 'إلغاء',
-    Button, label: 'تأكيد'
-)}
-Possibly caused by runtime issues:
-Automation type mismatch: computed Alert from legacy attributes vs Sheet from modern attribute. Input attributes and values: {
-    "XC_kAXXCAttributeAutomationType" = 3;
-    "XC_kAXXCAttributeElementBaseType" = "_UIAlertControllerPhoneTVMacView";
-    "XC_kAXXCAttributeElementType" = "_UIAlertControllerPhoneTVMacView";
-    "XC_kAXXCAttributeTraits" = 72057602627862528;
-}
-See test report attachments for more detail.
-    t =    15.01s Tear Down
-Test Case '-[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList]' failed (15.260 seconds).
-Test Suite 'P6TapsUITests' failed at 2026-12-20 04:08:08.599.
-	 Executed 1 test, with 1 failure (0 unexpected) in 15.260 (15.260) seconds
-Test Suite 'SufraUITests.xctest' failed at 2026-12-20 04:08:08.600.
-	 Executed 2 tests, with 2 failures (0 unexpected) in 27.584 (27.586) seconds
-Test Suite 'Selected tests' failed at 2026-12-20 04:08:08.600.
-	 Executed 2 tests, with 2 failures (0 unexpected) in 27.584 (27.588) seconds
-2026-12-20 04:08:28.411 xcodebuild[29621:85097] [MT] IDETestOperationsObserverDebug: 55.844 elapsed -- Testing started completed.
-2026-12-20 04:08:28.411 xcodebuild[29621:85097] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
-2026-12-20 04:08:28.411 xcodebuild[29621:85097] [MT] IDETestOperationsObserverDebug: 55.844 sec, +55.844 sec -- end
+    t =     0.03s         Terminate com.sufra.mis:28189
+    t =     1.55s         Setting up automation session
+    t =     3.12s         Wait for com.sufra.mis to idle
+    t =     5.31s Waiting 120.0s for "home.cash" StaticText to exist
+    t =     6.34s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
+    t =     6.34s         Checking existence of `"home.cash" StaticText`
+    t =     6.49s Waiting 30.0s for "tab.المزيد" Button to exist
+    t =     7.52s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
+    t =     7.52s         Checking existence of `"tab.المزيد" Button`
+    t =     7.56s Find the "tab.المزيد" Button
+    t =     7.63s Tap "tab.المزيد" Button
+    t =     7.63s     Wait for com.sufra.mis to idle
+    t =     7.63s     Find the "tab.المزيد" Button
+    t =     7.67s     Check for interrupting elements affecting "tab.المزيد" Button
+    t =     7.71s     Synthesize event
+    t =     8.01s     Wait for com.sufra.mis to idle
+    t =     8.11s Checking existence of `"more.payrequests" Button`
+    t =     8.39s Find the "more.payrequests" Button
+    t =     8.65s Checking existence of `"more.payrequests" Button`
+    t =     8.82s Find the "more.payrequests" Button
+    t =     9.01s Tap "more.payrequests" Button
+    t =     9.01s     Wait for com.sufra.mis to idle
+    t =     9.01s     Find the "more.payrequests" Button
+    t =     9.10s     Check for interrupting elements affecting "more.payrequests" Button
+    t =     9.13s     Synthesize event
+    t =     9.43s     Wait for com.sufra.mis to idle
+    t =     9.88s Waiting 30.0s for "طلبات السداد" NavigationBar to exist
+    t =    10.92s     Checking `Expect predicate `existsNoRetry == 1` for object "طلبات السداد" NavigationBar`
+    t =    10.92s         Checking existence of `"طلبات السداد" NavigationBar`
+    t =    10.97s Waiting 30.0s for "رفض" Button to exist
+    t =    12.01s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض" Button`
+    t =    12.01s         Checking existence of `"رفض" Button`
+    t =    12.09s Tap "رفض" Button
+    t =    12.09s     Wait for com.sufra.mis to idle
+    t =    12.09s     Find the "رفض" Button
+    t =    12.15s     Check for interrupting elements affecting "رفض" Button
+    t =    12.17s     Synthesize event
+    t =    12.47s     Wait for com.sufra.mis to idle
+    t =    13.09s Waiting 15.0s for "رفض الطلب" Button to exist
+    t =    14.15s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    14.15s         Checking existence of `"رفض الطلب" Button`
+    t =    14.21s         Capturing element debug description
+    t =    15.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    15.14s         Checking existence of `"رفض الطلب" Button`
+    t =    15.21s         Capturing element debug description
+    t =    16.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    16.15s         Checking existence of `"رفض الطلب" Button`
+    t =    16.21s         Capturing element debug description
+    t =    17.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    17.14s         Checking existence of `"رفض الطلب" Button`
+    t =    17.19s         Capturing element debug description
+    t =    18.12s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    18.12s         Checking existence of `"رفض الطلب" Button`
+    t =    18.16s         Capturing element debug description
+    t =    19.09s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    19.09s         Checking existence of `"رفض الطلب" Button`
+    t =    19.13s         Capturing element debug description
+    t =    20.11s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    20.13s         Checking existence of `"رفض الطلب" Button`
+    t =    20.44s         Capturing element debug description
+    t =    21.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    21.14s         Checking existence of `"رفض الطلب" Button`
+    t =    21.20s         Capturing element debug description
+    t =    22.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    22.14s         Checking existence of `"رفض الطلب" Button`
+    t =    22.21s         Capturing element debug description
+    t =    23.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    23.15s         Checking existence of `"رفض الطلب" Button`
+    t =    23.20s         Capturing element debug description
+    t =    24.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    24.14s         Checking existence of `"رفض الطلب" Button`
+    t =    24.19s         Capturing element debug description
+    t =    25.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    25.14s         Checking existence of `"رفض الطلب" Button`
+    t =    25.21s         Capturing element debug description
+    t =    26.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    26.14s         Checking existence of `"رفض الطلب" Button`
+    t =    26.20s         Capturing element debug description
+    t =    27.14s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    27.14s         Checking existence of `"رفض الطلب" Button`
+    t =    27.20s         Capturing element debug description
+    t =    28.09s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض الطلب" Button`
+    t =    28.09s         Checking existence of `"رفض الطلب" Button`
+    t =    28.14s         Capturing element debug description
+    t =    28.14s     Checking existence of `"رفض الطلب" Button`
+    t =    28.20s Collecting debug information to assist test failure triage
+    t =    28.20s     Requesting snapshot of accessibility hierarchy for app with pid 29174
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6TapsUITests.swift:86: error: -[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList] : failed - the rejection question never appeared
+    t =    28.56s Tear Down
+Test Case '-[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList]' failed (28.778 seconds).
+Test Suite 'P6TapsUITests' failed at 2026-12-20 04:23:19.563.
+	 Executed 1 test, with 1 failure (0 unexpected) in 28.778 (28.779) seconds
+Test Suite 'SufraUITests.xctest' failed at 2026-12-20 04:23:19.564.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 48.677 (48.679) seconds
+Test Suite 'Selected tests' failed at 2026-12-20 04:23:19.564.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 48.677 (48.680) seconds
+2026-12-20 04:23:47.094 xcodebuild[27449:80224] [MT] IDETestOperationsObserverDebug: 86.484 elapsed -- Testing started completed.
+2026-12-20 04:23:47.095 xcodebuild[27449:80224] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-20 04:23:47.095 xcodebuild[27449:80224] [MT] IDETestOperationsObserverDebug: 86.484 sec, +86.484 sec -- end
 
 Test session results, code coverage, and logs:
 	/Users/runner/work/Sufre-test/Sufre-test/UI-flaky2.xcresult
 
 Failing tests:
-	P6PlanSaveTapUITests.test166SavingAPlanSlotSticks()
 	P6TapsUITests.test261RejectingARequestTakesItOutOfTheWaitingList()
 
 ** TEST FAILED **
