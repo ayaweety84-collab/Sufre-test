@@ -11,8 +11,8 @@
         "platform" : "iOS Simulator"
       },
       "expectedFailures" : 0,
-      "failedTests" : 6,
-      "passedTests" : 38,
+      "failedTests" : 7,
+      "passedTests" : 37,
       "skippedTests" : 3,
       "testPlanConfiguration" : {
         "configurationId" : "1",
@@ -22,18 +22,26 @@
   ],
   "environmentDescription" : "Sufra · Built with macOS 15.8.3",
   "expectedFailures" : 0,
-  "failedTests" : 6,
-  "finishTime" : 1797737698.19,
-  "passedTests" : 38,
+  "failedTests" : 7,
+  "finishTime" : 1797740723.883,
+  "passedTests" : 37,
   "result" : "Failed",
   "skippedTests" : 3,
-  "startTime" : 1797736019.993,
+  "startTime" : 1797739168.024,
   "statistics" : [
 
   ],
   "testFailures" : [
     {
-      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 45375, elementOrHash.elementID: 105553169875744.175. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 45375, elementOrHash.elementID: 105553169875744.175)",
+      "failureText" : "failed - more.opening was tapped but «رصيد البداية» did not open",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 36,
+      "testIdentifierString" : "P6SilentButtonsUITests/test166AddingStockWaitsForAName()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6SilentButtonsUITests/test166AddingStockWaitsForAName",
+      "testName" : "test166AddingStockWaitsForAName()"
+    },
+    {
+      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 52047, elementOrHash.elementID: 105553169875744.175. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 52047, elementOrHash.elementID: 105553169875744.175)",
       "targetName" : "SufraUITests",
       "testIdentifier" : 33,
       "testIdentifierString" : "P6PlanSaveTapUITests/test166SavingAPlanSlotSticks()",
@@ -86,7 +94,7 @@
     {
       "category" : "Longest Test Runs",
       "impact" : "22% of duration",
-      "text" : "1 longest test run with outlier durations exceeding 186.80s (three standard deviations)"
+      "text" : "1 longest test run with outlier durations exceeding 173.63s (three standard deviations)"
     }
   ],
   "totalTestCount" : 47

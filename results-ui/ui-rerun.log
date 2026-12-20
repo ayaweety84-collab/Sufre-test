@@ -1,5 +1,5 @@
 Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test -project Sufra.xcodeproj -scheme Sufra -destination "platform=iOS Simulator,id=124A5207-8557-4449-A3CD-D20DDB70528D" "-only-testing:SufraUITests/HandoverUITests/testTheOwnerWhoHandsOverLandsOnTheOfficersScreens" "-only-testing:SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite" "-only-testing:SufraUITests/P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty" "-only-testing:SufraUITests/P6PlanSaveTapUITests/test166SavingAPlanSlotSticks" "-only-testing:SufraUITests/P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList" "-only-testing:SufraUITests/P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList" -test-timeouts-enabled YES -default-test-execution-time-allowance 600 -maximum-test-execution-time-allowance 900 -resultBundlePath UI-rerun.xcresult CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test -project Sufra.xcodeproj -scheme Sufra -destination "platform=iOS Simulator,id=124A5207-8557-4449-A3CD-D20DDB70528D" "-only-testing:SufraUITests/HandoverUITests/testTheOwnerWhoHandsOverLandsOnTheOfficersScreens" "-only-testing:SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite" "-only-testing:SufraUITests/P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty" "-only-testing:SufraUITests/P6PlanSaveTapUITests/test166SavingAPlanSlotSticks" "-only-testing:SufraUITests/P6SilentButtonsUITests/test166AddingStockWaitsForAName" "-only-testing:SufraUITests/P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList" "-only-testing:SufraUITests/P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList" -test-timeouts-enabled YES -default-test-execution-time-allowance 600 -maximum-test-execution-time-allowance 900 -resultBundlePath UI-rerun.xcresult CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=
 
 Build settings from command line:
     CODE_SIGN_IDENTITY = 
@@ -46,8 +46,8 @@ ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/X
 
 ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --version --output-format xml1
 
-Build description signature: 86a0e176922b4cb1946d3565396978a3
-Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/XCBuildData/86a0e176922b4cb1946d3565396978a3.xcbuilddata
+Build description signature: 32b7c9a1d99ddcc8c427a03dca62ce28
+Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/XCBuildData/32b7c9a1d99ddcc8c427a03dca62ce28.xcbuilddata
 ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
     cd /Users/runner/work/Sufre-test/Sufre-test/Sufra.xcodeproj
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -o /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
@@ -617,7 +617,7 @@ PhaseScriptExecution Stamp\ build\ number\ from\ git /Users/runner/Library/Devel
     export arch\=undefined_arch
     export variant\=normal
     /bin/sh -c /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Script-09C2176AA04492EFA1A20E1A.sh
-build number: 110 at 8aa928e
+build number: 111 at 4c3aecf
 
 ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Info.plist /Users/runner/work/Sufre-test/Sufre-test/SufraInfo.plist (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
@@ -626,8 +626,8 @@ ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhe
 AppIntentsSSUTraining (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/ssu --bundle-id com.sufra.mis --product-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Metadata.appintents --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra.DependencyMetadataFileList --archive-ssu-assets
-2026-12-20 03:35:37.647 appintentsnltrainingprocessor[86631:216568] Parsing options for appintentsnltrainingprocessor
-2026-12-20 03:35:37.650 appintentsnltrainingprocessor[86631:216568] No AppShortcuts found - Skipping.
+2026-12-20 04:25:40.509 appintentsnltrainingprocessor[98667:240630] Parsing options for appintentsnltrainingprocessor
+2026-12-20 04:25:40.510 appintentsnltrainingprocessor[98667:240630] No AppShortcuts found - Skipping.
 
 CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
@@ -656,998 +656,1145 @@ CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzp
     builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/SufraUITests-Runner.app/PlugIns/SufraUITests.xctest/SufraUITests --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/SufraUITests-Runner.app/PlugIns/SufraUITests.xctest/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/SufraUITests-Runner.app/PlugIns/SufraUITests.xctest/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/SufraUITests-Runner.app/PlugIns/SufraUITests.xctest/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/SufraUITests-Runner.app/PlugIns/SufraUITests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/SufraUITests-Runner.app/PlugIns/SufraUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/SufraUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
 Ignoring --strip-bitcode because --sign was not passed
 
-2026-12-20 03:35:57.711301+0000 SufraUITests-Runner[87665:219063] [Default] Running tests...
+2026-12-20 04:25:46.348425+0000 SufraUITests-Runner[98683:240837] [Default] Running tests...
     t =      nans Interface orientation changed to Portrait
-Test Suite 'Selected tests' started at 2026-12-20 03:36:03.604.
-Test Suite 'SufraUITests.xctest' started at 2026-12-20 03:36:03.605.
-Test Suite 'HandoverUITests' started at 2026-12-20 03:36:03.605.
+Test Suite 'Selected tests' started at 2026-12-20 04:25:48.771.
+Test Suite 'SufraUITests.xctest' started at 2026-12-20 04:25:48.772.
+Test Suite 'HandoverUITests' started at 2026-12-20 04:25:48.772.
 Test Case '-[SufraUITests.HandoverUITests testTheOwnerWhoHandsOverLandsOnTheOfficersScreens]' started.
-    t =     0.00s Start Test at 2026-12-20 03:36:03.606
-    t =     0.17s Set Up
-    t =     0.22s Open com.sufra.mis
-    t =     0.22s     Launch com.sufra.mis
-    t =     4.60s         Setting up automation session
-    t =     6.36s         Wait for com.sufra.mis to idle
-    t =    11.55s Waiting 25.0s for "officer.root" Other to exist
-    t =    12.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    12.56s         Checking existence of `"officer.root" Other`
-    t =    12.82s         Capturing element debug description
-    t =    13.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    13.56s         Checking existence of `"officer.root" Other`
-    t =    13.68s         Capturing element debug description
-    t =    14.62s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    14.62s         Checking existence of `"officer.root" Other`
-    t =    14.68s         Capturing element debug description
-    t =    15.62s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    15.63s         Checking existence of `"officer.root" Other`
-    t =    15.71s         Capturing element debug description
-    t =    16.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    16.56s         Checking existence of `"officer.root" Other`
-    t =    16.62s         Capturing element debug description
-    t =    17.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    17.56s         Checking existence of `"officer.root" Other`
-    t =    17.64s         Capturing element debug description
-    t =    18.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    18.56s         Checking existence of `"officer.root" Other`
-    t =    18.62s         Capturing element debug description
-    t =    19.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    19.56s         Checking existence of `"officer.root" Other`
-    t =    19.63s         Capturing element debug description
-    t =    20.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    20.56s         Checking existence of `"officer.root" Other`
-    t =    20.62s         Capturing element debug description
-    t =    21.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    21.56s         Checking existence of `"officer.root" Other`
-    t =    21.63s         Capturing element debug description
-    t =    22.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    22.56s         Checking existence of `"officer.root" Other`
-    t =    22.63s         Capturing element debug description
-    t =    23.57s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    23.58s         Checking existence of `"officer.root" Other`
-    t =    23.65s         Capturing element debug description
-    t =    24.58s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    24.58s         Checking existence of `"officer.root" Other`
-    t =    24.66s         Capturing element debug description
-    t =    25.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    25.56s         Checking existence of `"officer.root" Other`
-    t =    25.69s         Capturing element debug description
-    t =    26.62s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    26.62s         Checking existence of `"officer.root" Other`
-    t =    26.70s         Capturing element debug description
-    t =    27.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    27.56s         Checking existence of `"officer.root" Other`
-    t =    27.64s         Capturing element debug description
-    t =    28.58s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    28.58s         Checking existence of `"officer.root" Other`
-    t =    28.64s         Capturing element debug description
-    t =    29.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    29.56s         Checking existence of `"officer.root" Other`
-    t =    29.64s         Capturing element debug description
-    t =    30.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    30.56s         Checking existence of `"officer.root" Other`
-    t =    30.65s         Capturing element debug description
-    t =    31.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    31.56s         Checking existence of `"officer.root" Other`
-    t =    31.62s         Capturing element debug description
-    t =    32.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    32.56s         Checking existence of `"officer.root" Other`
-    t =    32.66s         Capturing element debug description
-    t =    33.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    33.57s         Checking existence of `"officer.root" Other`
-    t =    33.66s         Capturing element debug description
-    t =    34.57s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    34.58s         Checking existence of `"officer.root" Other`
-    t =    34.79s         Capturing element debug description
-    t =    35.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    35.57s         Checking existence of `"officer.root" Other`
-    t =    35.77s         Capturing element debug description
-    t =    36.56s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
-    t =    36.57s         Checking existence of `"officer.root" Other`
-    t =    36.65s         Capturing element debug description
-    t =    36.65s     Checking existence of `"officer.root" Other`
-    t =    36.73s Collecting debug information to assist test failure triage
-    t =    36.74s     Requesting snapshot of accessibility hierarchy for app with pid 88088
-    t =    36.94s Waiting 5.0s for "officer.signout" Button to exist
-    t =    37.96s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
-    t =    37.96s         Checking existence of `"officer.signout" Button`
-    t =    38.28s         Capturing element debug description
-    t =    39.01s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
-    t =    39.01s         Checking existence of `"officer.signout" Button`
-    t =    39.16s         Capturing element debug description
-    t =    39.96s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
-    t =    39.96s         Checking existence of `"officer.signout" Button`
-    t =    40.10s         Capturing element debug description
-    t =    40.95s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
-    t =    40.95s         Checking existence of `"officer.signout" Button`
-    t =    41.11s         Capturing element debug description
-    t =    41.95s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
-    t =    41.95s         Checking existence of `"officer.signout" Button`
-    t =    42.18s         Capturing element debug description
-    t =    42.18s     Checking existence of `"officer.signout" Button`
-    t =    42.31s Collecting debug information to assist test failure triage
-    t =    42.31s     Requesting snapshot of accessibility hierarchy for app with pid 88088
+    t =     0.00s Start Test at 2026-12-20 04:25:48.772
+    t =     0.07s Set Up
+    t =     0.08s Open com.sufra.mis
+    t =     0.08s     Launch com.sufra.mis
+    t =     1.52s         Setting up automation session
+    t =     2.25s         Wait for com.sufra.mis to idle
+    t =     4.74s Waiting 25.0s for "officer.root" Other to exist
+    t =     5.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =     5.75s         Checking existence of `"officer.root" Other`
+    t =     5.86s         Capturing element debug description
+    t =     6.79s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =     6.80s         Checking existence of `"officer.root" Other`
+    t =     6.85s         Capturing element debug description
+    t =     7.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =     7.75s         Checking existence of `"officer.root" Other`
+    t =     7.79s         Capturing element debug description
+    t =     8.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =     8.75s         Checking existence of `"officer.root" Other`
+    t =     8.79s         Capturing element debug description
+    t =     9.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =     9.75s         Checking existence of `"officer.root" Other`
+    t =     9.78s         Capturing element debug description
+    t =    10.74s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    10.75s         Checking existence of `"officer.root" Other`
+    t =    10.79s         Capturing element debug description
+    t =    11.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    11.75s         Checking existence of `"officer.root" Other`
+    t =    11.82s         Capturing element debug description
+    t =    12.74s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    12.75s         Checking existence of `"officer.root" Other`
+    t =    12.81s         Capturing element debug description
+    t =    13.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    13.75s         Checking existence of `"officer.root" Other`
+    t =    13.79s         Capturing element debug description
+    t =    14.74s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    14.75s         Checking existence of `"officer.root" Other`
+    t =    14.80s         Capturing element debug description
+    t =    15.74s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    15.74s         Checking existence of `"officer.root" Other`
+    t =    15.78s         Capturing element debug description
+    t =    16.79s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    16.79s         Checking existence of `"officer.root" Other`
+    t =    16.83s         Capturing element debug description
+    t =    17.74s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    17.74s         Checking existence of `"officer.root" Other`
+    t =    17.79s         Capturing element debug description
+    t =    18.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    18.75s         Checking existence of `"officer.root" Other`
+    t =    18.81s         Capturing element debug description
+    t =    19.78s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    19.78s         Checking existence of `"officer.root" Other`
+    t =    19.83s         Capturing element debug description
+    t =    20.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    20.75s         Checking existence of `"officer.root" Other`
+    t =    20.81s         Capturing element debug description
+    t =    21.74s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    21.75s         Checking existence of `"officer.root" Other`
+    t =    21.79s         Capturing element debug description
+    t =    22.74s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    22.75s         Checking existence of `"officer.root" Other`
+    t =    22.81s         Capturing element debug description
+    t =    23.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    23.75s         Checking existence of `"officer.root" Other`
+    t =    23.79s         Capturing element debug description
+    t =    24.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    24.75s         Checking existence of `"officer.root" Other`
+    t =    24.79s         Capturing element debug description
+    t =    25.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    25.75s         Checking existence of `"officer.root" Other`
+    t =    25.79s         Capturing element debug description
+    t =    26.74s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    26.75s         Checking existence of `"officer.root" Other`
+    t =    26.79s         Capturing element debug description
+    t =    27.75s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    27.75s         Checking existence of `"officer.root" Other`
+    t =    27.78s         Capturing element debug description
+    t =    28.79s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    28.79s         Checking existence of `"officer.root" Other`
+    t =    28.83s         Capturing element debug description
+    t =    29.74s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.root" Other`
+    t =    29.74s         Checking existence of `"officer.root" Other`
+    t =    29.78s         Capturing element debug description
+    t =    29.78s     Checking existence of `"officer.root" Other`
+    t =    29.81s Collecting debug information to assist test failure triage
+    t =    29.81s     Requesting snapshot of accessibility hierarchy for app with pid 98700
+    t =    29.89s Waiting 5.0s for "officer.signout" Button to exist
+    t =    30.93s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
+    t =    30.93s         Checking existence of `"officer.signout" Button`
+    t =    30.97s         Capturing element debug description
+    t =    31.93s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
+    t =    31.93s         Checking existence of `"officer.signout" Button`
+    t =    31.97s         Capturing element debug description
+    t =    32.90s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
+    t =    32.90s         Checking existence of `"officer.signout" Button`
+    t =    32.95s         Capturing element debug description
+    t =    33.90s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
+    t =    33.90s         Checking existence of `"officer.signout" Button`
+    t =    33.93s         Capturing element debug description
+    t =    34.90s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.signout" Button`
+    t =    34.90s         Checking existence of `"officer.signout" Button`
+    t =    34.98s         Capturing element debug description
+    t =    34.99s     Checking existence of `"officer.signout" Button`
+    t =    35.05s Collecting debug information to assist test failure triage
+    t =    35.05s     Requesting snapshot of accessibility hierarchy for app with pid 98700
 /Users/runner/work/Sufre-test/Sufre-test/SufraUITests/HandoverUITests.swift:27: error: -[SufraUITests.HandoverUITests testTheOwnerWhoHandsOverLandsOnTheOfficersScreens] : XCTAssertTrue failed - شاشة الضابط مش ظاهرة بعد التسليم
-    t =    42.87s Checking existence of `"الرئيسية" StaticText`
+    t =    35.38s Checking existence of `"الرئيسية" StaticText`
 /Users/runner/work/Sufre-test/Sufre-test/SufraUITests/HandoverUITests.swift:30: error: -[SufraUITests.HandoverUITests testTheOwnerWhoHandsOverLandsOnTheOfficersScreens] : XCTAssertFalse failed - اللي سلّم لسه شايف تاب الرئيسية — دي شاشة مدير
-    t =    42.95s Waiting 10.0s for "الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي نائب." StaticText to exist
-    t =    43.96s     Checking `Expect predicate `existsNoRetry == 1` for object "الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي نائب." StaticText`
-    t =    43.96s         Checking existence of `"الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي نائب." StaticText`
-    t =    44.06s Tear Down
-Test Case '-[SufraUITests.HandoverUITests testTheOwnerWhoHandsOverLandsOnTheOfficersScreens]' failed (44.309 seconds).
-Test Suite 'HandoverUITests' failed at 2026-12-20 03:36:47.915.
-	 Executed 1 test, with 2 failures (0 unexpected) in 44.309 (44.310) seconds
-Test Suite 'Items44Batch3Tests' started at 2026-12-20 03:36:47.916.
+    t =    35.44s Waiting 10.0s for "الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي نائب." StaticText to exist
+    t =    36.46s     Checking `Expect predicate `existsNoRetry == 1` for object "الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي نائب." StaticText`
+    t =    36.46s         Checking existence of `"الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي نائب." StaticText`
+    t =    36.50s Tear Down
+Test Case '-[SufraUITests.HandoverUITests testTheOwnerWhoHandsOverLandsOnTheOfficersScreens]' failed (36.748 seconds).
+Test Suite 'HandoverUITests' failed at 2026-12-20 04:26:25.520.
+	 Executed 1 test, with 2 failures (0 unexpected) in 36.748 (36.748) seconds
+Test Suite 'Items44Batch3Tests' started at 2026-12-20 04:26:25.520.
 Test Case '-[SufraUITests.Items44Batch3Tests testItem30ADoubleTapOnCollectRecordsOneWrite]' started.
-    t =     0.00s Start Test at 2026-12-20 03:36:47.918
-    t =     0.06s Set Up
-    t =     0.06s Open com.sufra.mis
-    t =     0.06s     Launch com.sufra.mis
-    t =     0.06s         Terminate com.sufra.mis:88088
-    t =     1.82s         Setting up automation session
-    t =     4.29s         Wait for com.sufra.mis to idle
-    t =     7.05s Waiting 60.0s for "home.cash" StaticText to exist
-    t =     8.10s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
-    t =     8.10s         Checking existence of `"home.cash" StaticText`
-    t =     8.34s Waiting 30.0s for "tab.المزيد" Button to exist
-    t =     9.38s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
-    t =     9.38s         Checking existence of `"tab.المزيد" Button`
-    t =     9.49s Find the "tab.المزيد" Button
-    t =     9.66s Tap "tab.المزيد" Button
-    t =     9.66s     Wait for com.sufra.mis to idle
-    t =     9.66s     Find the "tab.المزيد" Button
-    t =     9.74s     Check for interrupting elements affecting "tab.المزيد" Button
-    t =     9.85s     Synthesize event
-    t =    10.18s     Wait for com.sufra.mis to idle
-    t =    10.81s Checking existence of `"more.cashbook" Button`
-    t =    11.43s Find the "more.cashbook" Button
-    t =    11.91s Checking existence of `"more.cashbook" Button`
-    t =    12.30s Find the "more.cashbook" Button
-    t =    12.59s Tap "more.cashbook" Button
-    t =    12.59s     Wait for com.sufra.mis to idle
-    t =    12.60s     Find the "more.cashbook" Button
-    t =    12.84s     Check for interrupting elements affecting "more.cashbook" Button
-    t =    12.95s     Synthesize event
-    t =    13.30s     Wait for com.sufra.mis to idle
-    t =    13.81s Waiting 30.0s for "دفتر الخزنة" NavigationBar to exist
-    t =    14.86s     Checking `Expect predicate `existsNoRetry == 1` for object "دفتر الخزنة" NavigationBar`
-    t =    14.87s         Checking existence of `"دفتر الخزنة" NavigationBar`
-    t =    15.18s Get number of matches for: Elements matching predicate 'label BEGINSWITH "دفعة من"'
-    t =    15.30s Checking existence of `Button (Element at index 0)`
-    t =    15.37s Tap Button (Element at index 0)
-    t =    15.37s     Wait for com.sufra.mis to idle
-    t =    15.38s     Find the Button (Element at index 0)
-    t =    15.47s     Check for interrupting elements affecting "المزيد" Button
-    t =    15.54s     Synthesize event
-    t =    15.85s     Wait for com.sufra.mis to idle
-    t =    17.25s Waiting 30.0s for "tab.المزيد" Button to exist
-    t =    18.31s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
-    t =    18.31s         Checking existence of `"tab.المزيد" Button`
-    t =    18.40s Find the "tab.المزيد" Button
-    t =    18.51s Tap "tab.المزيد" Button
-    t =    18.51s     Wait for com.sufra.mis to idle
-    t =    18.52s     Find the "tab.المزيد" Button
-    t =    18.57s     Check for interrupting elements affecting "tab.المزيد" Button
-    t =    18.63s     Synthesize event
-    t =    18.96s     Wait for com.sufra.mis to idle
-    t =    18.96s Checking existence of `"more.collection" Button`
-    t =    19.11s Find the "more.collection" Button
-    t =    19.33s Checking existence of `"more.collection" Button`
-    t =    19.47s Find the "more.collection" Button
-    t =    19.63s Tap "more.collection" Button
-    t =    19.63s     Wait for com.sufra.mis to idle
-    t =    19.63s     Find the "more.collection" Button
-    t =    19.79s     Check for interrupting elements affecting "more.collection" Button
-    t =    19.87s     Synthesize event
-    t =    20.21s     Wait for com.sufra.mis to idle
-    t =    20.34s Waiting 30.0s for "التحصيل" NavigationBar to exist
-    t =    21.38s     Checking `Expect predicate `existsNoRetry == 1` for object "التحصيل" NavigationBar`
-    t =    21.38s         Checking existence of `"التحصيل" NavigationBar`
-    t =    21.49s Get number of matches for: Elements matching predicate 'label BEGINSWITH "عليه "'
-    t =    21.57s Checking existence of `"املا الكل بالمتبقي" Button`
-    t =    21.68s Find the "املا الكل بالمتبقي" Button
-    t =    21.90s Find the "املا الكل بالمتبقي" Button
-    t =    22.14s Find the Target Application 'com.sufra.mis'
-    t =    23.09s Checking existence of `"املا الكل بالمتبقي" Button`
-    t =    23.23s Find the "املا الكل بالمتبقي" Button
-    t =    23.40s Find the "املا الكل بالمتبقي" Button
-    t =    23.55s Find the Target Application 'com.sufra.mis'
-    t =    23.61s Tap "املا الكل بالمتبقي" Button
-    t =    23.61s     Wait for com.sufra.mis to idle
-    t =    23.61s     Find the "املا الكل بالمتبقي" Button
-    t =    23.77s     Check for interrupting elements affecting "املا الكل بالمتبقي" Button
-    t =    23.86s     Synthesize event
-    t =    24.19s     Wait for com.sufra.mis to idle
-    t =    25.21s Checking existence of `"تسجيل التحصيل" Button`
-    t =    25.39s Find the "تسجيل التحصيل" Button
-    t =    25.57s Find the "تسجيل التحصيل" Button
-    t =    25.76s Find the Target Application 'com.sufra.mis'
-    t =    25.81s Swipe up Target Application 'com.sufra.mis'
-    t =    25.81s     Wait for com.sufra.mis to idle
-    t =    25.81s     Find the Target Application 'com.sufra.mis'
-    t =    25.86s     Check for interrupting elements affecting "سفرة" Application
-    t =    25.93s     Synthesize event
-    t =    26.36s     Wait for com.sufra.mis to idle
-    t =    27.97s Checking existence of `"تسجيل التحصيل" Button`
-    t =    28.27s Find the "تسجيل التحصيل" Button
-    t =    28.73s Find the "تسجيل التحصيل" Button
-    t =    29.13s Find the Target Application 'com.sufra.mis'
-    t =    30.11s Checking existence of `"تسجيل التحصيل" Button`
-    t =    30.61s Find the "تسجيل التحصيل" Button
-    t =    31.59s Find the "تسجيل التحصيل" Button
-    t =    33.35s Find the Target Application 'com.sufra.mis'
-    t =    33.46s Tap "تسجيل التحصيل" Button
-    t =    33.46s     Wait for com.sufra.mis to idle
-    t =    33.48s     Find the "تسجيل التحصيل" Button
-    t =    34.00s     Check for interrupting elements affecting "تسجيل التحصيل" Button
-    t =    34.14s     Synthesize event
-    t =    34.50s     Wait for com.sufra.mis to idle
-    t =    34.69s Tap "تسجيل التحصيل" Button
-    t =    34.69s     Wait for com.sufra.mis to idle
-    t =    34.70s     Find the "تسجيل التحصيل" Button
-    t =    35.55s     Check for interrupting elements affecting "تسجيل التحصيل" Button
-    t =    35.67s     Synthesize event
-    t =    36.04s     Wait for com.sufra.mis to idle
-    t =    36.06s Waiting 30.0s for StaticText (First Match) to exist
-    t =    37.11s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
-    t =    37.11s         Checking existence of `StaticText (First Match)`
-    t =    37.93s Find the StaticText (First Match)
-    t =    38.74s Waiting 30.0s for "tab.المزيد" Button to exist
-    t =    39.81s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
-    t =    39.81s         Checking existence of `"tab.المزيد" Button`
-    t =    39.99s Find the "tab.المزيد" Button
-    t =    40.18s Tap "tab.المزيد" Button
-    t =    40.18s     Wait for com.sufra.mis to idle
-    t =    40.19s     Find the "tab.المزيد" Button
-    t =    40.39s     Check for interrupting elements affecting "tab.المزيد" Button
-    t =    40.57s     Synthesize event
-    t =    40.94s     Wait for com.sufra.mis to idle
-    t =    40.94s Checking existence of `"more.cashbook" Button`
-    t =    42.49s Swipe up Target Application 'com.sufra.mis'
-    t =    42.49s     Wait for com.sufra.mis to idle
-    t =    42.50s     Find the Target Application 'com.sufra.mis'
-    t =    42.58s     Check for interrupting elements affecting "سفرة" Application
-    t =    42.64s     Synthesize event
-    t =    43.07s     Wait for com.sufra.mis to idle
-    t =    43.56s Checking existence of `"more.cashbook" Button`
-    t =    44.82s Swipe up Target Application 'com.sufra.mis'
-    t =    44.83s     Wait for com.sufra.mis to idle
-    t =    44.85s     Find the Target Application 'com.sufra.mis'
-    t =    44.97s     Check for interrupting elements affecting "سفرة" Application
-    t =    45.06s     Synthesize event
-    t =    45.50s     Wait for com.sufra.mis to idle
-    t =    46.00s Checking existence of `"more.cashbook" Button`
-    t =    46.84s Swipe up Target Application 'com.sufra.mis'
-    t =    46.84s     Wait for com.sufra.mis to idle
-    t =    46.86s     Find the Target Application 'com.sufra.mis'
-    t =    46.98s     Check for interrupting elements affecting "سفرة" Application
-    t =    47.10s     Synthesize event
-    t =    47.57s     Wait for com.sufra.mis to idle
-    t =    48.03s Checking existence of `"more.cashbook" Button`
-    t =    48.34s Swipe up Target Application 'com.sufra.mis'
-    t =    48.34s     Wait for com.sufra.mis to idle
-    t =    48.35s     Find the Target Application 'com.sufra.mis'
-    t =    48.46s     Check for interrupting elements affecting "سفرة" Application
-    t =    48.55s     Synthesize event
-    t =    48.99s     Wait for com.sufra.mis to idle
-    t =    49.49s Checking existence of `"more.cashbook" Button`
-    t =    49.91s Swipe up Target Application 'com.sufra.mis'
-    t =    49.91s     Wait for com.sufra.mis to idle
-    t =    49.94s     Find the Target Application 'com.sufra.mis'
-    t =    49.99s     Check for interrupting elements affecting "سفرة" Application
-    t =    50.06s     Synthesize event
-    t =    50.50s     Wait for com.sufra.mis to idle
-    t =    50.97s Checking existence of `"more.cashbook" Button`
-    t =    51.35s Swipe up Target Application 'com.sufra.mis'
-    t =    51.35s     Wait for com.sufra.mis to idle
-    t =    51.35s     Find the Target Application 'com.sufra.mis'
-    t =    51.44s     Check for interrupting elements affecting "سفرة" Application
-    t =    51.50s     Synthesize event
-    t =    51.95s     Wait for com.sufra.mis to idle
-    t =    52.44s Checking existence of `"more.cashbook" Button`
-    t =    52.75s Swipe up Target Application 'com.sufra.mis'
-    t =    52.75s     Wait for com.sufra.mis to idle
-    t =    52.75s     Find the Target Application 'com.sufra.mis'
-    t =    52.80s     Check for interrupting elements affecting "سفرة" Application
-    t =    52.87s     Synthesize event
-    t =    53.30s     Wait for com.sufra.mis to idle
-    t =    53.81s Checking existence of `"more.cashbook" Button`
-    t =    54.24s Swipe up Target Application 'com.sufra.mis'
-    t =    54.24s     Wait for com.sufra.mis to idle
-    t =    54.24s     Find the Target Application 'com.sufra.mis'
-    t =    54.33s     Check for interrupting elements affecting "سفرة" Application
-    t =    54.44s     Synthesize event
-    t =    54.89s     Wait for com.sufra.mis to idle
-    t =    55.39s Checking existence of `"more.cashbook" Button`
-    t =    55.79s Swipe up Target Application 'com.sufra.mis'
-    t =    55.79s     Wait for com.sufra.mis to idle
-    t =    55.81s     Find the Target Application 'com.sufra.mis'
-    t =    55.89s     Check for interrupting elements affecting "سفرة" Application
-    t =    55.95s     Synthesize event
-    t =    56.39s     Wait for com.sufra.mis to idle
-    t =    56.87s Checking existence of `"more.cashbook" Button`
-    t =    57.29s Swipe up Target Application 'com.sufra.mis'
-    t =    57.29s     Wait for com.sufra.mis to idle
-    t =    57.30s     Find the Target Application 'com.sufra.mis'
-    t =    57.40s     Check for interrupting elements affecting "سفرة" Application
-    t =    57.46s     Synthesize event
-    t =    57.91s     Wait for com.sufra.mis to idle
-    t =    58.42s Checking existence of `"more.cashbook" Button`
-    t =    58.74s Swipe up Target Application 'com.sufra.mis'
-    t =    58.74s     Wait for com.sufra.mis to idle
-    t =    58.75s     Find the Target Application 'com.sufra.mis'
-    t =    58.79s     Check for interrupting elements affecting "سفرة" Application
-    t =    58.85s     Synthesize event
-    t =    59.28s     Wait for com.sufra.mis to idle
-    t =    59.77s Checking existence of `"more.cashbook" Button`
-    t =    60.26s Swipe up Target Application 'com.sufra.mis'
-    t =    60.26s     Wait for com.sufra.mis to idle
-    t =    60.26s     Find the Target Application 'com.sufra.mis'
-    t =    60.29s     Check for interrupting elements affecting "سفرة" Application
-    t =    60.35s     Synthesize event
-    t =    60.76s     Wait for com.sufra.mis to idle
-    t =    61.27s Checking existence of `"more.cashbook" Button`
-    t =    61.75s Swipe up Target Application 'com.sufra.mis'
-    t =    61.75s     Wait for com.sufra.mis to idle
-    t =    61.76s     Find the Target Application 'com.sufra.mis'
-    t =    61.79s     Check for interrupting elements affecting "سفرة" Application
-    t =    61.85s     Synthesize event
-    t =    62.28s     Wait for com.sufra.mis to idle
-    t =    62.77s Checking existence of `"more.cashbook" Button`
-    t =    63.06s Swipe up Target Application 'com.sufra.mis'
-    t =    63.06s     Wait for com.sufra.mis to idle
-    t =    63.06s     Find the Target Application 'com.sufra.mis'
-    t =    63.11s     Check for interrupting elements affecting "سفرة" Application
-    t =    63.18s     Synthesize event
-    t =    63.60s     Wait for com.sufra.mis to idle
-    t =    64.08s Checking existence of `"more.cashbook" Button`
-    t =    64.51s Swipe down Target Application 'com.sufra.mis'
-    t =    64.51s     Wait for com.sufra.mis to idle
-    t =    64.52s     Find the Target Application 'com.sufra.mis'
-    t =    64.58s     Check for interrupting elements affecting "سفرة" Application
-    t =    64.67s     Synthesize event
-    t =    65.10s     Wait for com.sufra.mis to idle
-    t =    65.60s Checking existence of `"more.cashbook" Button`
-    t =    65.96s Swipe down Target Application 'com.sufra.mis'
-    t =    65.96s     Wait for com.sufra.mis to idle
-    t =    65.96s     Find the Target Application 'com.sufra.mis'
-    t =    66.01s     Check for interrupting elements affecting "سفرة" Application
-    t =    66.07s     Synthesize event
-    t =    66.50s     Wait for com.sufra.mis to idle
-    t =    66.99s Checking existence of `"more.cashbook" Button`
-    t =    67.33s Swipe down Target Application 'com.sufra.mis'
-    t =    67.33s     Wait for com.sufra.mis to idle
-    t =    67.34s     Find the Target Application 'com.sufra.mis'
-    t =    67.41s     Check for interrupting elements affecting "سفرة" Application
-    t =    67.46s     Synthesize event
-    t =    67.89s     Wait for com.sufra.mis to idle
-    t =    68.38s Checking existence of `"more.cashbook" Button`
-    t =    68.63s Swipe down Target Application 'com.sufra.mis'
-    t =    68.63s     Wait for com.sufra.mis to idle
-    t =    68.63s     Find the Target Application 'com.sufra.mis'
-    t =    68.70s     Check for interrupting elements affecting "سفرة" Application
-    t =    68.76s     Synthesize event
-    t =    69.20s     Wait for com.sufra.mis to idle
-    t =    69.68s Checking existence of `"more.cashbook" Button`
-    t =    69.97s Swipe down Target Application 'com.sufra.mis'
-    t =    69.97s     Wait for com.sufra.mis to idle
-    t =    69.98s     Find the Target Application 'com.sufra.mis'
-    t =    70.03s     Check for interrupting elements affecting "سفرة" Application
-    t =    70.10s     Synthesize event
-    t =    70.54s     Wait for com.sufra.mis to idle
-    t =    71.03s Checking existence of `"more.cashbook" Button`
-    t =    71.44s Swipe down Target Application 'com.sufra.mis'
-    t =    71.44s     Wait for com.sufra.mis to idle
-    t =    71.45s     Find the Target Application 'com.sufra.mis'
-    t =    71.52s     Check for interrupting elements affecting "سفرة" Application
-    t =    71.58s     Synthesize event
-    t =    72.02s     Wait for com.sufra.mis to idle
-    t =    72.50s Checking existence of `"more.cashbook" Button`
-    t =    72.70s Swipe down Target Application 'com.sufra.mis'
-    t =    72.70s     Wait for com.sufra.mis to idle
-    t =    72.71s     Find the Target Application 'com.sufra.mis'
-    t =    72.75s     Check for interrupting elements affecting "سفرة" Application
-    t =    72.80s     Synthesize event
-    t =    73.23s     Wait for com.sufra.mis to idle
-    t =    73.72s Checking existence of `"more.cashbook" Button`
-    t =    73.90s Swipe down Target Application 'com.sufra.mis'
-    t =    73.90s     Wait for com.sufra.mis to idle
-    t =    73.91s     Find the Target Application 'com.sufra.mis'
-    t =    73.96s     Check for interrupting elements affecting "سفرة" Application
-    t =    74.01s     Synthesize event
-    t =    74.44s     Wait for com.sufra.mis to idle
-    t =    74.92s Checking existence of `"more.cashbook" Button`
-    t =    75.12s Swipe down Target Application 'com.sufra.mis'
-    t =    75.12s     Wait for com.sufra.mis to idle
-    t =    75.13s     Find the Target Application 'com.sufra.mis'
-    t =    75.17s     Check for interrupting elements affecting "سفرة" Application
-    t =    75.22s     Synthesize event
-    t =    75.66s     Wait for com.sufra.mis to idle
-    t =    76.13s Checking existence of `"more.cashbook" Button`
-    t =    76.36s Swipe down Target Application 'com.sufra.mis'
-    t =    76.36s     Wait for com.sufra.mis to idle
-    t =    76.36s     Find the Target Application 'com.sufra.mis'
-    t =    76.41s     Check for interrupting elements affecting "سفرة" Application
-    t =    76.46s     Synthesize event
-    t =    76.90s     Wait for com.sufra.mis to idle
-    t =    77.38s Checking existence of `"more.cashbook" Button`
-    t =    77.64s Swipe down Target Application 'com.sufra.mis'
-    t =    77.64s     Wait for com.sufra.mis to idle
-    t =    77.66s     Find the Target Application 'com.sufra.mis'
-    t =    77.68s     Check for interrupting elements affecting "سفرة" Application
-    t =    77.74s     Synthesize event
-    t =    78.17s     Wait for com.sufra.mis to idle
-    t =    78.65s Checking existence of `"more.cashbook" Button`
-    t =    78.93s Swipe down Target Application 'com.sufra.mis'
-    t =    78.93s     Wait for com.sufra.mis to idle
-    t =    78.93s     Find the Target Application 'com.sufra.mis'
-    t =    78.99s     Check for interrupting elements affecting "سفرة" Application
-    t =    79.04s     Synthesize event
-    t =    79.49s     Wait for com.sufra.mis to idle
-    t =    80.00s Checking existence of `"more.cashbook" Button`
-    t =    80.40s Swipe down Target Application 'com.sufra.mis'
-    t =    80.40s     Wait for com.sufra.mis to idle
-    t =    80.40s     Find the Target Application 'com.sufra.mis'
-    t =    80.43s     Check for interrupting elements affecting "سفرة" Application
-    t =    80.49s     Synthesize event
-    t =    80.92s     Wait for com.sufra.mis to idle
-    t =    81.42s Checking existence of `"more.cashbook" Button`
-    t =    81.66s Swipe down Target Application 'com.sufra.mis'
-    t =    81.66s     Wait for com.sufra.mis to idle
-    t =    81.67s     Find the Target Application 'com.sufra.mis'
-    t =    81.71s     Check for interrupting elements affecting "سفرة" Application
-    t =    81.76s     Synthesize event
-    t =    82.19s     Wait for com.sufra.mis to idle
-    t =    82.67s Checking existence of `"more.cashbook" Button`
-    t =    83.10s Checking existence of `"more.cashbook" Any`
-    t =    83.56s Swipe up Target Application 'com.sufra.mis'
-    t =    83.56s     Wait for com.sufra.mis to idle
-    t =    83.57s     Find the Target Application 'com.sufra.mis'
-    t =    83.60s     Check for interrupting elements affecting "سفرة" Application
-    t =    83.64s     Synthesize event
-    t =    84.07s     Wait for com.sufra.mis to idle
-    t =    84.57s Checking existence of `"more.cashbook" Any`
-    t =    85.20s Swipe up Target Application 'com.sufra.mis'
-    t =    85.20s     Wait for com.sufra.mis to idle
-    t =    85.20s     Find the Target Application 'com.sufra.mis'
-    t =    85.24s     Check for interrupting elements affecting "سفرة" Application
-    t =    85.28s     Synthesize event
-    t =    85.74s     Wait for com.sufra.mis to idle
-    t =    86.21s Checking existence of `"more.cashbook" Any`
-    t =    86.93s Swipe up Target Application 'com.sufra.mis'
-    t =    86.93s     Wait for com.sufra.mis to idle
-    t =    86.94s     Find the Target Application 'com.sufra.mis'
-    t =    87.03s     Check for interrupting elements affecting "سفرة" Application
-    t =    87.09s     Synthesize event
-    t =    87.54s     Wait for com.sufra.mis to idle
-    t =    88.04s Checking existence of `"more.cashbook" Any`
-    t =    88.55s Swipe up Target Application 'com.sufra.mis'
-    t =    88.55s     Wait for com.sufra.mis to idle
-    t =    88.55s     Find the Target Application 'com.sufra.mis'
-    t =    88.59s     Check for interrupting elements affecting "سفرة" Application
-    t =    88.63s     Synthesize event
-    t =    89.07s     Wait for com.sufra.mis to idle
-    t =    89.55s Checking existence of `"more.cashbook" Any`
-    t =    90.02s Swipe up Target Application 'com.sufra.mis'
-    t =    90.02s     Wait for com.sufra.mis to idle
-    t =    90.03s     Find the Target Application 'com.sufra.mis'
-    t =    90.07s     Check for interrupting elements affecting "سفرة" Application
-    t =    90.12s     Synthesize event
-    t =    90.55s     Wait for com.sufra.mis to idle
-    t =    91.02s Checking existence of `"more.cashbook" Any`
-    t =    91.55s Swipe up Target Application 'com.sufra.mis'
-    t =    91.55s     Wait for com.sufra.mis to idle
-    t =    91.56s     Find the Target Application 'com.sufra.mis'
-    t =    91.61s     Check for interrupting elements affecting "سفرة" Application
-    t =    91.65s     Synthesize event
-    t =    92.12s     Wait for com.sufra.mis to idle
-    t =    92.62s Checking existence of `"more.cashbook" Any`
-    t =    93.01s Swipe up Target Application 'com.sufra.mis'
-    t =    93.01s     Wait for com.sufra.mis to idle
-    t =    93.03s     Find the Target Application 'com.sufra.mis'
-    t =    93.06s     Check for interrupting elements affecting "سفرة" Application
-    t =    93.11s     Synthesize event
-    t =    93.54s     Wait for com.sufra.mis to idle
-    t =    94.03s Checking existence of `"more.cashbook" Any`
-    t =    94.47s Swipe up Target Application 'com.sufra.mis'
-    t =    94.47s     Wait for com.sufra.mis to idle
-    t =    94.48s     Find the Target Application 'com.sufra.mis'
-    t =    94.51s     Check for interrupting elements affecting "سفرة" Application
-    t =    94.55s     Synthesize event
-    t =    94.98s     Wait for com.sufra.mis to idle
-    t =    95.45s Checking existence of `"more.cashbook" Any`
-    t =    95.78s Swipe up Target Application 'com.sufra.mis'
-    t =    95.78s     Wait for com.sufra.mis to idle
-    t =    95.79s     Find the Target Application 'com.sufra.mis'
-    t =    95.83s     Check for interrupting elements affecting "سفرة" Application
-    t =    95.87s     Synthesize event
-    t =    96.30s     Wait for com.sufra.mis to idle
-    t =    96.77s Checking existence of `"more.cashbook" Any`
-    t =    97.23s Swipe up Target Application 'com.sufra.mis'
-    t =    97.23s     Wait for com.sufra.mis to idle
-    t =    97.23s     Find the Target Application 'com.sufra.mis'
-    t =    97.27s     Check for interrupting elements affecting "سفرة" Application
-    t =    97.32s     Synthesize event
-    t =    97.75s     Wait for com.sufra.mis to idle
-    t =    98.24s Checking existence of `"more.cashbook" Any`
-    t =    98.65s Swipe up Target Application 'com.sufra.mis'
-    t =    98.65s     Wait for com.sufra.mis to idle
-    t =    98.66s     Find the Target Application 'com.sufra.mis'
-    t =    98.71s     Check for interrupting elements affecting "سفرة" Application
-    t =    98.78s     Synthesize event
-    t =    99.21s     Wait for com.sufra.mis to idle
-    t =    99.70s Checking existence of `"more.cashbook" Any`
-    t =   100.14s Swipe up Target Application 'com.sufra.mis'
-    t =   100.14s     Wait for com.sufra.mis to idle
-    t =   100.14s     Find the Target Application 'com.sufra.mis'
-    t =   100.21s     Check for interrupting elements affecting "سفرة" Application
-    t =   100.26s     Synthesize event
-    t =   100.68s     Wait for com.sufra.mis to idle
-    t =   101.19s Checking existence of `"more.cashbook" Any`
-    t =   101.58s Swipe up Target Application 'com.sufra.mis'
-    t =   101.59s     Wait for com.sufra.mis to idle
-    t =   101.59s     Find the Target Application 'com.sufra.mis'
-    t =   101.62s     Check for interrupting elements affecting "سفرة" Application
-    t =   101.68s     Synthesize event
-    t =   102.12s     Wait for com.sufra.mis to idle
-    t =   102.62s Checking existence of `"more.cashbook" Any`
-    t =   103.29s Swipe up Target Application 'com.sufra.mis'
-    t =   103.29s     Wait for com.sufra.mis to idle
-    t =   103.29s     Find the Target Application 'com.sufra.mis'
-    t =   103.34s     Check for interrupting elements affecting "سفرة" Application
-    t =   103.40s     Synthesize event
-    t =   103.83s     Wait for com.sufra.mis to idle
-    t =   104.32s Checking existence of `"more.cashbook" Any`
-    t =   104.91s Swipe down Target Application 'com.sufra.mis'
-    t =   104.91s     Wait for com.sufra.mis to idle
-    t =   104.92s     Find the Target Application 'com.sufra.mis'
-    t =   104.97s     Check for interrupting elements affecting "سفرة" Application
-    t =   105.04s     Synthesize event
-    t =   105.47s     Wait for com.sufra.mis to idle
-    t =   105.99s Checking existence of `"more.cashbook" Any`
-    t =   106.99s Swipe down Target Application 'com.sufra.mis'
-    t =   106.99s     Wait for com.sufra.mis to idle
-    t =   107.00s     Find the Target Application 'com.sufra.mis'
-    t =   107.08s     Check for interrupting elements affecting "سفرة" Application
-    t =   107.15s     Synthesize event
-    t =   107.59s     Wait for com.sufra.mis to idle
-    t =   108.09s Checking existence of `"more.cashbook" Any`
-    t =   108.82s Swipe down Target Application 'com.sufra.mis'
-    t =   108.82s     Wait for com.sufra.mis to idle
-    t =   108.82s     Find the Target Application 'com.sufra.mis'
-    t =   108.91s     Check for interrupting elements affecting "سفرة" Application
-    t =   109.06s     Synthesize event
-    t =   109.52s     Wait for com.sufra.mis to idle
-    t =   109.99s Checking existence of `"more.cashbook" Any`
-    t =   111.06s Swipe down Target Application 'com.sufra.mis'
-    t =   111.06s     Wait for com.sufra.mis to idle
-    t =   111.07s     Find the Target Application 'com.sufra.mis'
-    t =   111.15s     Check for interrupting elements affecting "سفرة" Application
-    t =   111.24s     Synthesize event
-    t =   111.72s     Wait for com.sufra.mis to idle
-    t =   112.20s Checking existence of `"more.cashbook" Any`
-    t =   113.21s Swipe down Target Application 'com.sufra.mis'
-    t =   113.21s     Wait for com.sufra.mis to idle
-    t =   113.22s     Find the Target Application 'com.sufra.mis'
-    t =   113.42s     Check for interrupting elements affecting "سفرة" Application
-    t =   113.54s     Synthesize event
-    t =   113.98s     Wait for com.sufra.mis to idle
-    t =   114.45s Checking existence of `"more.cashbook" Any`
-    t =   115.28s Swipe down Target Application 'com.sufra.mis'
-    t =   115.28s     Wait for com.sufra.mis to idle
-    t =   115.29s     Find the Target Application 'com.sufra.mis'
-    t =   115.36s     Check for interrupting elements affecting "سفرة" Application
-    t =   115.50s     Synthesize event
-    t =   115.94s     Wait for com.sufra.mis to idle
-    t =   116.44s Checking existence of `"more.cashbook" Any`
-    t =   117.80s Swipe down Target Application 'com.sufra.mis'
-    t =   117.80s     Wait for com.sufra.mis to idle
-    t =   117.81s     Find the Target Application 'com.sufra.mis'
-    t =   117.92s     Check for interrupting elements affecting "سفرة" Application
-    t =   118.04s     Synthesize event
-    t =   118.47s     Wait for com.sufra.mis to idle
-    t =   118.97s Checking existence of `"more.cashbook" Any`
-    t =   120.74s Swipe down Target Application 'com.sufra.mis'
-    t =   120.74s     Wait for com.sufra.mis to idle
-    t =   120.78s     Find the Target Application 'com.sufra.mis'
-    t =   120.84s     Check for interrupting elements affecting "سفرة" Application
-    t =   120.91s     Synthesize event
-    t =   121.35s     Wait for com.sufra.mis to idle
-    t =   121.84s Checking existence of `"more.cashbook" Any`
-    t =   123.08s Swipe down Target Application 'com.sufra.mis'
-    t =   123.08s     Wait for com.sufra.mis to idle
-    t =   123.08s     Find the Target Application 'com.sufra.mis'
-    t =   123.19s     Check for interrupting elements affecting "سفرة" Application
-    t =   123.33s     Synthesize event
-    t =   123.82s     Wait for com.sufra.mis to idle
-    t =   124.28s Checking existence of `"more.cashbook" Any`
-    t =   125.88s Swipe down Target Application 'com.sufra.mis'
-    t =   125.88s     Wait for com.sufra.mis to idle
-    t =   125.88s     Find the Target Application 'com.sufra.mis'
-    t =   125.96s     Check for interrupting elements affecting "سفرة" Application
-    t =   126.07s     Synthesize event
-    t =   126.50s     Wait for com.sufra.mis to idle
-    t =   126.99s Checking existence of `"more.cashbook" Any`
-    t =   127.66s Swipe down Target Application 'com.sufra.mis'
-    t =   127.66s     Wait for com.sufra.mis to idle
-    t =   127.69s     Find the Target Application 'com.sufra.mis'
-    t =   127.75s     Check for interrupting elements affecting "سفرة" Application
-    t =   127.80s     Synthesize event
-    t =   128.26s     Wait for com.sufra.mis to idle
-    t =   128.73s Checking existence of `"more.cashbook" Any`
-    t =   129.45s Swipe down Target Application 'com.sufra.mis'
-    t =   129.45s     Wait for com.sufra.mis to idle
-    t =   129.45s     Find the Target Application 'com.sufra.mis'
-    t =   129.50s     Check for interrupting elements affecting "سفرة" Application
-    t =   129.57s     Synthesize event
-    t =   130.03s     Wait for com.sufra.mis to idle
-    t =   130.52s Checking existence of `"more.cashbook" Any`
-    t =   131.04s Swipe down Target Application 'com.sufra.mis'
-    t =   131.04s     Wait for com.sufra.mis to idle
-    t =   131.04s     Find the Target Application 'com.sufra.mis'
-    t =   131.10s     Check for interrupting elements affecting "سفرة" Application
-    t =   131.17s     Synthesize event
-    t =   131.64s     Wait for com.sufra.mis to idle
-    t =   132.14s Checking existence of `"more.cashbook" Any`
-    t =   132.76s Swipe down Target Application 'com.sufra.mis'
-    t =   132.76s     Wait for com.sufra.mis to idle
-    t =   132.76s     Find the Target Application 'com.sufra.mis'
-    t =   132.79s     Check for interrupting elements affecting "سفرة" Application
-    t =   132.84s     Synthesize event
-    t =   133.27s     Wait for com.sufra.mis to idle
-    t =   133.76s Checking existence of `"more.cashbook" Any`
-/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/Items44Batch3Tests.swift:590: error: -[SufraUITests.Items44Batch3Tests testItem30ADoubleTapOnCollectRecordsOneWrite] : failed - المزيد has no more.cashbook row, so «دفتر الخزنة» cannot be opened
-    t =   135.00s Tear Down
-Test Case '-[SufraUITests.Items44Batch3Tests testItem30ADoubleTapOnCollectRecordsOneWrite]' failed (135.289 seconds).
-Test Suite 'Items44Batch3Tests' failed at 2026-12-20 03:39:03.207.
-	 Executed 1 test, with 1 failure (0 unexpected) in 135.289 (135.290) seconds
-Test Suite 'P5MembersShots' started at 2026-12-20 03:39:03.207.
-Test Case '-[SufraUITests.P5MembersShots testTheAdminsSectionStaysWhenItIsEmpty]' started.
-    t =     0.00s Start Test at 2026-12-20 03:39:03.208
-    t =     0.10s Set Up
-    t =     0.11s Open com.sufra.mis
-    t =     0.11s     Launch com.sufra.mis
-    t =     0.11s         Terminate com.sufra.mis:89463
-    t =     4.39s         Setting up automation session
-    t =     6.12s         Wait for com.sufra.mis to idle
-    t =     8.70s Waiting 60.0s for "home.cash" StaticText to exist
-    t =     9.73s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
-    t =     9.74s         Checking existence of `"home.cash" StaticText`
-    t =    10.10s Waiting 30.0s for "tab.المزيد" Button to exist
-    t =    11.16s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
-    t =    11.16s         Checking existence of `"tab.المزيد" Button`
-    t =    11.23s Find the "tab.المزيد" Button
-    t =    11.40s Tap "tab.المزيد" Button
-    t =    11.40s     Wait for com.sufra.mis to idle
-    t =    11.40s     Find the "tab.المزيد" Button
-    t =    11.50s     Check for interrupting elements affecting "tab.المزيد" Button
-    t =    11.62s     Synthesize event
-    t =    11.94s     Wait for com.sufra.mis to idle
-    t =    12.26s Checking existence of `"more.members" Button`
-    t =    13.80s Find the "more.members" Button
-    t =    14.75s Checking existence of `"more.members" Button`
-    t =    15.46s Find the "more.members" Button
-    t =    15.92s Tap "more.members" Button
-    t =    15.92s     Wait for com.sufra.mis to idle
-    t =    15.93s     Find the "more.members" Button
-    t =    16.38s     Check for interrupting elements affecting "more.members" Button
-    t =    16.48s     Synthesize event
-    t =    16.79s     Wait for com.sufra.mis to idle
-    t =    17.62s Checking existence of `"members.root" Any`
-    t =    19.12s Checking existence of `"members.root" Any`
-    t =    19.68s Checking existence of `"members.root" Any`
-    t =    19.87s Checking existence of `"members.root" Any`
-    t =    20.08s Checking existence of `"members.root" Any`
-    t =    20.28s Checking existence of `"members.root" Any`
-    t =    20.49s Checking existence of `"members.root" Any`
-    t =    20.72s Checking existence of `"members.root" Any`
-    t =    20.99s Checking existence of `"members.root" Any`
-    t =    21.18s Checking existence of `"members.root" Any`
-    t =    21.57s Checking existence of `"members.root" Any`
-    t =    23.84s Checking existence of `"members.noAdmins" Any`
-    t =    24.39s Swipe up Target Application 'com.sufra.mis'
-    t =    24.39s     Wait for com.sufra.mis to idle
-    t =    24.40s     Find the Target Application 'com.sufra.mis'
-    t =    24.46s     Check for interrupting elements affecting "سفرة" Application
-    t =    24.54s     Synthesize event
-    t =    24.97s     Wait for com.sufra.mis to idle
-    t =    25.98s Checking existence of `"members.noAdmins" Any`
-    t =    26.23s Swipe up Target Application 'com.sufra.mis'
-    t =    26.23s     Wait for com.sufra.mis to idle
-    t =    26.23s     Find the Target Application 'com.sufra.mis'
-    t =    26.28s     Check for interrupting elements affecting "سفرة" Application
-    t =    26.35s     Synthesize event
-    t =    26.77s     Wait for com.sufra.mis to idle
-    t =    27.79s Checking existence of `"members.noAdmins" Any`
-    t =    28.12s Swipe up Target Application 'com.sufra.mis'
-    t =    28.12s     Wait for com.sufra.mis to idle
-    t =    28.13s     Find the Target Application 'com.sufra.mis'
-    t =    28.16s     Check for interrupting elements affecting "سفرة" Application
-    t =    28.23s     Synthesize event
-    t =    28.67s     Wait for com.sufra.mis to idle
-    t =    29.67s Checking existence of `"members.noAdmins" Any`
-    t =    30.06s Swipe up Target Application 'com.sufra.mis'
-    t =    30.06s     Wait for com.sufra.mis to idle
-    t =    30.06s     Find the Target Application 'com.sufra.mis'
-    t =    30.10s     Check for interrupting elements affecting "سفرة" Application
-    t =    30.15s     Synthesize event
-    t =    30.61s     Wait for com.sufra.mis to idle
-    t =    31.62s Checking existence of `"members.noAdmins" Any`
-    t =    32.00s Swipe up Target Application 'com.sufra.mis'
-    t =    32.00s     Wait for com.sufra.mis to idle
-    t =    32.01s     Find the Target Application 'com.sufra.mis'
-    t =    32.04s     Check for interrupting elements affecting "سفرة" Application
-    t =    32.07s     Synthesize event
-    t =    32.50s     Wait for com.sufra.mis to idle
-    t =    33.51s Checking existence of `"members.noAdmins" Any`
-    t =    33.91s Swipe up Target Application 'com.sufra.mis'
-    t =    33.91s     Wait for com.sufra.mis to idle
-    t =    33.91s     Find the Target Application 'com.sufra.mis'
-    t =    33.95s     Check for interrupting elements affecting "سفرة" Application
-    t =    33.99s     Synthesize event
-    t =    34.51s     Wait for com.sufra.mis to idle
-    t =    35.52s Checking existence of `"members.noAdmins" Any`
-    t =    35.88s Swipe up Target Application 'com.sufra.mis'
-    t =    35.88s     Wait for com.sufra.mis to idle
-    t =    35.88s     Find the Target Application 'com.sufra.mis'
-    t =    35.92s     Check for interrupting elements affecting "سفرة" Application
-    t =    35.99s     Synthesize event
-    t =    36.42s     Wait for com.sufra.mis to idle
-    t =    37.43s Checking existence of `"members.noAdmins" Any`
-    t =    37.73s Swipe up Target Application 'com.sufra.mis'
-    t =    37.73s     Wait for com.sufra.mis to idle
-    t =    37.74s     Find the Target Application 'com.sufra.mis'
-    t =    37.79s     Check for interrupting elements affecting "سفرة" Application
-    t =    37.82s     Synthesize event
-    t =    38.26s     Wait for com.sufra.mis to idle
-    t =    39.26s Checking existence of `"members.noAdmins" Any`
-    t =    39.60s Swipe up Target Application 'com.sufra.mis'
-    t =    39.60s     Wait for com.sufra.mis to idle
-    t =    39.60s     Find the Target Application 'com.sufra.mis'
-    t =    39.63s     Check for interrupting elements affecting "سفرة" Application
-    t =    39.67s     Synthesize event
-    t =    40.10s     Wait for com.sufra.mis to idle
-    t =    41.12s Checking existence of `"members.noAdmins" Any`
-    t =    41.43s Swipe up Target Application 'com.sufra.mis'
-    t =    41.43s     Wait for com.sufra.mis to idle
-    t =    41.43s     Find the Target Application 'com.sufra.mis'
-    t =    41.46s     Check for interrupting elements affecting "سفرة" Application
-    t =    41.50s     Synthesize event
-    t =    41.94s     Wait for com.sufra.mis to idle
-    t =    42.96s Checking existence of `"members.noAdmins" Any`
-    t =    43.25s Checking existence of `"المسؤولون" StaticText`
-    t =    43.47s Find the "المسؤولون" StaticText
-    t =    43.69s Find the Target Application 'com.sufra.mis'
-    t =    43.91s Added attachment named 'p5-145-members-admins'
-SHOT: p5-145-members-admins
-    t =    43.91s Checking existence of `"members.noAdmins" Any`
-/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P5ScreensShots.swift:163: error: -[SufraUITests.P5MembersShots testTheAdminsSectionStaysWhenItIsEmpty] : XCTAssertTrue failed - القسم الفاضي مفيهوش سطر بيقول إنه فاضي
-    t =    44.18s Tear Down
-Test Case '-[SufraUITests.P5MembersShots testTheAdminsSectionStaysWhenItIsEmpty]' failed (44.426 seconds).
-Test Suite 'P5MembersShots' failed at 2026-12-20 03:39:47.634.
-	 Executed 1 test, with 1 failure (0 unexpected) in 44.426 (44.427) seconds
-Test Suite 'P6PlanSaveTapUITests' started at 2026-12-20 03:39:47.635.
-Test Case '-[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks]' started.
-    t =     0.00s Start Test at 2026-12-20 03:39:47.635
-    t =     0.05s Set Up
-    t =     0.05s Open com.sufra.mis
-    t =     0.05s     Launch com.sufra.mis
-    t =     0.05s         Terminate com.sufra.mis:94581
-    t =     1.72s         Setting up automation session
-    t =     3.70s         Wait for com.sufra.mis to idle
-    t =     6.31s Waiting 120.0s for "home.cash" StaticText to exist
-    t =     7.33s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
-    t =     7.33s         Checking existence of `"home.cash" StaticText`
-    t =     7.56s Waiting 30.0s for "tab.الوجبات" Button to exist
-    t =     8.60s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.الوجبات" Button`
-    t =     8.60s         Checking existence of `"tab.الوجبات" Button`
-    t =     8.65s Find the "tab.الوجبات" Button
-    t =     8.74s Tap "tab.الوجبات" Button
-    t =     8.74s     Wait for com.sufra.mis to idle
-    t =     8.74s     Find the "tab.الوجبات" Button
-    t =     8.84s     Check for interrupting elements affecting "tab.الوجبات" Button
-    t =     8.93s     Synthesize event
-    t =     9.24s     Wait for com.sufra.mis to idle
-    t =     9.76s Waiting 30.0s for "meals.more" Button to exist
-    t =    10.80s     Checking `Expect predicate `existsNoRetry == 1` for object "meals.more" Button`
-    t =    10.80s         Checking existence of `"meals.more" Button`
-    t =    10.89s Tap "meals.more" Button
-    t =    10.89s     Wait for com.sufra.mis to idle
-    t =    10.89s     Find the "meals.more" Button
-    t =    10.96s     Check for interrupting elements affecting "meals.more" Button
-    t =    11.03s     Synthesize event
-    t =    11.16s         Scroll element to visible
-    t =    11.16s         Find the "meals.more" Button
-    t =    11.35s         Computed hit point {-1, -1} after scrolling to visible
-    t =    11.35s         Failed: Failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 96541, elementOrHash.elementID: 105553169777440.175
-    t =    12.36s     Retrying `Tap "meals.more" Button` (attempt #2)
-    t =    12.36s         Wait for com.sufra.mis to idle
-    t =    12.40s         Find the "meals.more" Button
-    t =    12.49s         Check for interrupting elements affecting "meals.more" Button
-    t =    12.53s         Synthesize event
-    t =    12.64s             Scroll element to visible
-    t =    12.64s             Find the "meals.more" Button
-    t =    13.00s             Computed hit point {-1, -1} after scrolling to visible
-    t =    13.00s             Failed: Failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 96541, elementOrHash.elementID: 105553169777440.175
-    t =    14.01s     Retrying `Tap "meals.more" Button` (attempt #3)
-    t =    14.01s         Wait for com.sufra.mis to idle
-    t =    14.02s         Find the "meals.more" Button
-    t =    14.07s         Check for interrupting elements affecting "meals.more" Button
-    t =    14.11s         Synthesize event
-    t =    14.17s             Scroll element to visible
-    t =    14.18s             Find the "meals.more" Button
-    t =    14.28s             Computed hit point {-1, -1} after scrolling to visible
-    t =    14.28s             Failed: Failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 96541, elementOrHash.elementID: 105553169777440.175
-    t =    14.28s Requesting snapshot of accessibility hierarchy for app with pid 96541
-/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6PlanSaveTapUITests.swift:32: error: -[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks] : Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 96541, elementOrHash.elementID: 105553169777440.175. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 96541, elementOrHash.elementID: 105553169777440.175)
-    t =    14.40s Tear Down
-Test Case '-[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks]' failed (14.624 seconds).
-Test Suite 'P6PlanSaveTapUITests' failed at 2026-12-20 03:40:02.259.
-	 Executed 1 test, with 1 failure (0 unexpected) in 14.624 (14.624) seconds
-Test Suite 'P6TapsUITests' started at 2026-12-20 03:40:02.259.
-Test Case '-[SufraUITests.P6TapsUITests test260DischargingADeputyRemovesHimFromTheList]' started.
-    t =     0.00s Start Test at 2026-12-20 03:40:02.260
-    t =     0.04s Set Up
-    t =     0.04s Open com.sufra.mis
-    t =     0.04s     Launch com.sufra.mis
-    t =     0.05s         Terminate com.sufra.mis:96541
-    t =     1.72s         Setting up automation session
-    t =     3.43s         Wait for com.sufra.mis to idle
-    t =     6.08s Waiting 120.0s for "home.cash" StaticText to exist
-    t =     7.12s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
-    t =     7.12s         Checking existence of `"home.cash" StaticText`
-    t =     7.42s Waiting 30.0s for "tab.المزيد" Button to exist
-    t =     8.48s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
-    t =     8.49s         Checking existence of `"tab.المزيد" Button`
-    t =     8.58s Find the "tab.المزيد" Button
-    t =     8.71s Tap "tab.المزيد" Button
-    t =     8.71s     Wait for com.sufra.mis to idle
-    t =     8.71s     Find the "tab.المزيد" Button
-    t =     8.78s     Check for interrupting elements affecting "tab.المزيد" Button
-    t =     8.86s     Synthesize event
-    t =     9.16s     Wait for com.sufra.mis to idle
-    t =     9.37s Checking existence of `"more.members" Button`
-    t =     9.87s Find the "more.members" Button
-    t =    10.21s Checking existence of `"more.members" Button`
-    t =    10.40s Find the "more.members" Button
-    t =    10.60s Tap "more.members" Button
-    t =    10.60s     Wait for com.sufra.mis to idle
-    t =    10.60s     Find the "more.members" Button
-    t =    10.94s     Check for interrupting elements affecting "more.members" Button
-    t =    11.01s     Synthesize event
-    t =    11.31s     Wait for com.sufra.mis to idle
-    t =    11.66s Waiting 30.0s for "الدعوات والأعضاء" NavigationBar to exist
-    t =    12.68s     Checking `Expect predicate `existsNoRetry == 1` for object "الدعوات والأعضاء" NavigationBar`
-    t =    12.68s         Checking existence of `"الدعوات والأعضاء" NavigationBar`
-    t =    12.75s Waiting 30.0s for "نائب مسؤول الميس (نائب)" StaticText to exist
-    t =    13.77s     Checking `Expect predicate `existsNoRetry == 1` for object "نائب مسؤول الميس (نائب)" StaticText`
-    t =    13.77s         Checking existence of `"نائب مسؤول الميس (نائب)" StaticText`
-    t =    13.82s Waiting 20.0s for "فصل" Button to exist
-    t =    14.87s     Checking `Expect predicate `existsNoRetry == 1` for object "فصل" Button`
-    t =    14.88s         Checking existence of `"فصل" Button`
-    t =    15.02s Tap "فصل" Button
-    t =    15.02s     Wait for com.sufra.mis to idle
-    t =    15.03s     Find the "فصل" Button
-    t =    15.17s     Check for interrupting elements affecting "فصل" Button
-    t =    15.21s     Synthesize event
-    t =    15.51s     Wait for com.sufra.mis to idle
-    t =    15.52s Waiting 15.0s for Alert (First Match) to exist
-    t =    16.52s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    16.52s         Checking existence of `Alert (First Match)`
-    t =    16.62s         Capturing element debug description
-    t =    17.52s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    17.52s         Checking existence of `Alert (First Match)`
-    t =    17.61s         Capturing element debug description
-    t =    18.52s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    18.52s         Checking existence of `Alert (First Match)`
-    t =    18.64s         Capturing element debug description
-    t =    19.57s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    19.57s         Checking existence of `Alert (First Match)`
-    t =    19.70s         Capturing element debug description
-    t =    20.52s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    20.52s         Checking existence of `Alert (First Match)`
-    t =    20.68s         Capturing element debug description
-    t =    21.52s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    21.52s         Checking existence of `Alert (First Match)`
-    t =    21.92s         Capturing element debug description
-    t =    22.52s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    22.52s         Checking existence of `Alert (First Match)`
-    t =    22.73s         Capturing element debug description
-    t =    23.57s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    23.57s         Checking existence of `Alert (First Match)`
-    t =    23.69s         Capturing element debug description
-    t =    24.53s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    24.53s         Checking existence of `Alert (First Match)`
-    t =    24.65s         Capturing element debug description
-    t =    25.57s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    25.57s         Checking existence of `Alert (First Match)`
-    t =    25.68s         Capturing element debug description
-    t =    26.57s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    26.57s         Checking existence of `Alert (First Match)`
-    t =    26.71s         Capturing element debug description
-    t =    27.52s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    27.52s         Checking existence of `Alert (First Match)`
-    t =    27.77s         Capturing element debug description
-    t =    28.57s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    28.57s         Checking existence of `Alert (First Match)`
-    t =    28.77s         Capturing element debug description
-    t =    29.57s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    29.57s         Checking existence of `Alert (First Match)`
-    t =    29.74s         Capturing element debug description
-    t =    30.52s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    30.52s         Checking existence of `Alert (First Match)`
-    t =    30.75s         Capturing element debug description
-    t =    30.75s     Checking existence of `Alert (First Match)`
-    t =    31.10s Collecting debug information to assist test failure triage
-    t =    31.10s     Requesting snapshot of accessibility hierarchy for app with pid 97347
-/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6TapsUITests.swift:55: error: -[SufraUITests.P6TapsUITests test260DischargingADeputyRemovesHimFromTheList] : failed - the discharge question never appeared
-    t =    31.18s Tear Down
-Test Case '-[SufraUITests.P6TapsUITests test260DischargingADeputyRemovesHimFromTheList]' failed (31.421 seconds).
-Test Case '-[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList]' started.
-    t =     0.00s Start Test at 2026-12-20 03:40:33.681
-    t =     0.05s Set Up
-    t =     0.05s Open com.sufra.mis
-    t =     0.05s     Launch com.sufra.mis
-    t =     0.05s         Terminate com.sufra.mis:97347
+    t =     0.00s Start Test at 2026-12-20 04:26:25.521
+    t =     0.03s Set Up
+    t =     0.03s Open com.sufra.mis
+    t =     0.03s     Launch com.sufra.mis
+    t =     0.03s         Terminate com.sufra.mis:98700
     t =     1.53s         Setting up automation session
-    t =     3.01s         Wait for com.sufra.mis to idle
-    t =     5.28s Waiting 120.0s for "home.cash" StaticText to exist
-    t =     6.28s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
-    t =     6.28s         Checking existence of `"home.cash" StaticText`
-    t =     6.45s Waiting 30.0s for "tab.المزيد" Button to exist
-    t =     7.48s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
-    t =     7.48s         Checking existence of `"tab.المزيد" Button`
-    t =     7.56s Find the "tab.المزيد" Button
-    t =     7.67s Tap "tab.المزيد" Button
-    t =     7.67s     Wait for com.sufra.mis to idle
-    t =     7.68s     Find the "tab.المزيد" Button
-    t =     7.75s     Check for interrupting elements affecting "tab.المزيد" Button
-    t =     7.83s     Synthesize event
-    t =     8.13s     Wait for com.sufra.mis to idle
-    t =     8.27s Checking existence of `"more.payrequests" Button`
-    t =     8.76s Find the "more.payrequests" Button
-    t =     9.19s Checking existence of `"more.payrequests" Button`
-    t =     9.33s Find the "more.payrequests" Button
-    t =     9.46s Tap "more.payrequests" Button
-    t =     9.46s     Wait for com.sufra.mis to idle
-    t =     9.46s     Find the "more.payrequests" Button
-    t =     9.85s     Check for interrupting elements affecting "more.payrequests" Button
-    t =     9.95s     Synthesize event
-    t =    10.27s     Wait for com.sufra.mis to idle
-    t =    10.69s Waiting 30.0s for "طلبات السداد" NavigationBar to exist
-    t =    11.72s     Checking `Expect predicate `existsNoRetry == 1` for object "طلبات السداد" NavigationBar`
-    t =    11.72s         Checking existence of `"طلبات السداد" NavigationBar`
-    t =    11.76s Waiting 30.0s for "رفض" Button to exist
-    t =    12.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض" Button`
-    t =    12.82s         Checking existence of `"رفض" Button`
-    t =    12.96s Tap "رفض" Button
-    t =    12.96s     Wait for com.sufra.mis to idle
-    t =    12.96s     Find the "رفض" Button
-    t =    13.15s     Check for interrupting elements affecting "رفض" Button
+    t =     2.52s         Wait for com.sufra.mis to idle
+    t =     4.42s Waiting 60.0s for "home.cash" StaticText to exist
+    t =     5.45s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
+    t =     5.45s         Checking existence of `"home.cash" StaticText`
+    t =     5.58s Waiting 30.0s for "tab.المزيد" Button to exist
+    t =     6.60s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
+    t =     6.60s         Checking existence of `"tab.المزيد" Button`
+    t =     6.64s Find the "tab.المزيد" Button
+    t =     6.71s Tap "tab.المزيد" Button
+    t =     6.71s     Wait for com.sufra.mis to idle
+    t =     6.71s     Find the "tab.المزيد" Button
+    t =     6.77s     Check for interrupting elements affecting "tab.المزيد" Button
+    t =     6.82s     Synthesize event
+    t =     7.12s     Wait for com.sufra.mis to idle
+    t =     7.25s Checking existence of `"more.cashbook" Button`
+    t =     7.54s Find the "more.cashbook" Button
+    t =     7.73s Checking existence of `"more.cashbook" Button`
+    t =     7.84s Find the "more.cashbook" Button
+    t =     8.03s Tap "more.cashbook" Button
+    t =     8.03s     Wait for com.sufra.mis to idle
+    t =     8.03s     Find the "more.cashbook" Button
+    t =     8.09s     Check for interrupting elements affecting "more.cashbook" Button
+    t =     8.13s     Synthesize event
+    t =     8.41s     Wait for com.sufra.mis to idle
+    t =     8.46s Waiting 30.0s for "دفتر الخزنة" NavigationBar to exist
+    t =     9.52s     Checking `Expect predicate `existsNoRetry == 1` for object "دفتر الخزنة" NavigationBar`
+    t =     9.52s         Checking existence of `"دفتر الخزنة" NavigationBar`
+    t =     9.60s Get number of matches for: Elements matching predicate 'label BEGINSWITH "دفعة من"'
+    t =     9.64s Checking existence of `Button (Element at index 0)`
+    t =     9.66s Tap Button (Element at index 0)
+    t =     9.66s     Wait for com.sufra.mis to idle
+    t =     9.66s     Find the Button (Element at index 0)
+    t =     9.69s     Check for interrupting elements affecting "المزيد" Button
+    t =     9.74s     Synthesize event
+    t =    10.02s     Wait for com.sufra.mis to idle
+    t =    11.39s Waiting 30.0s for "tab.المزيد" Button to exist
+    t =    12.40s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
+    t =    12.40s         Checking existence of `"tab.المزيد" Button`
+    t =    12.43s Find the "tab.المزيد" Button
+    t =    12.47s Tap "tab.المزيد" Button
+    t =    12.47s     Wait for com.sufra.mis to idle
+    t =    12.47s     Find the "tab.المزيد" Button
+    t =    12.50s     Check for interrupting elements affecting "tab.المزيد" Button
+    t =    12.53s     Synthesize event
+    t =    12.82s     Wait for com.sufra.mis to idle
+    t =    12.82s Checking existence of `"more.collection" Button`
+    t =    12.89s Find the "more.collection" Button
+    t =    12.97s Checking existence of `"more.collection" Button`
+    t =    13.03s Find the "more.collection" Button
+    t =    13.10s Tap "more.collection" Button
+    t =    13.10s     Wait for com.sufra.mis to idle
+    t =    13.11s     Find the "more.collection" Button
+    t =    13.17s     Check for interrupting elements affecting "more.collection" Button
     t =    13.20s     Synthesize event
     t =    13.50s     Wait for com.sufra.mis to idle
-    t =    15.84s Waiting 15.0s for Alert (First Match) to exist
-    t =    16.84s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
-    t =    16.84s         Checking existence of `Alert (First Match)`
-    t =    17.57s Tap "رفض الطلب" Button
-    t =    17.57s     Wait for com.sufra.mis to idle
-    t =    17.58s     Find the "رفض الطلب" Button
-    t =    19.03s     Check for interrupting elements affecting "رفض الطلب" Button
-    t =    20.75s     Synthesize event
-    t =    21.39s     Wait for com.sufra.mis to idle
-    t =    21.81s Waiting 30.0s for "مفيش طلبات سداد مستنية قرارك." StaticText to exist
-    t =    22.90s     Checking `Expect predicate `existsNoRetry == 1` for object "مفيش طلبات سداد مستنية قرارك." StaticText`
-    t =    22.90s         Checking existence of `"مفيش طلبات سداد مستنية قرارك." StaticText`
-    t =    23.27s Tear Down
-Test Case '-[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList]' passed (24.048 seconds).
-Test Suite 'P6TapsUITests' failed at 2026-12-20 03:40:57.730.
-	 Executed 2 tests, with 1 failure (0 unexpected) in 55.470 (55.471) seconds
-Test Suite 'SufraUITests.xctest' failed at 2026-12-20 03:40:57.732.
-	 Executed 6 tests, with 6 failures (0 unexpected) in 294.118 (294.127) seconds
-Test Suite 'Selected tests' failed at 2026-12-20 03:40:57.733.
-	 Executed 6 tests, with 6 failures (0 unexpected) in 294.118 (294.129) seconds
-2026-12-20 03:41:52.292 xcodebuild[85424:213782] [MT] IDETestOperationsObserverDebug: 373.460 elapsed -- Testing started completed.
-2026-12-20 03:41:52.295 xcodebuild[85424:213782] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
-2026-12-20 03:41:52.295 xcodebuild[85424:213782] [MT] IDETestOperationsObserverDebug: 373.460 sec, +373.460 sec -- end
+    t =    13.96s Waiting 30.0s for "التحصيل" NavigationBar to exist
+    t =    14.98s     Checking `Expect predicate `existsNoRetry == 1` for object "التحصيل" NavigationBar`
+    t =    14.98s         Checking existence of `"التحصيل" NavigationBar`
+    t =    15.03s Get number of matches for: Elements matching predicate 'label BEGINSWITH "عليه "'
+    t =    15.06s Checking existence of `"املا الكل بالمتبقي" Button`
+    t =    15.13s Find the "املا الكل بالمتبقي" Button
+    t =    15.20s Find the "املا الكل بالمتبقي" Button
+    t =    15.28s Find the Target Application 'com.sufra.mis'
+    t =    16.20s Checking existence of `"املا الكل بالمتبقي" Button`
+    t =    16.26s Find the "املا الكل بالمتبقي" Button
+    t =    16.35s Find the "املا الكل بالمتبقي" Button
+    t =    16.42s Find the Target Application 'com.sufra.mis'
+    t =    16.44s Tap "املا الكل بالمتبقي" Button
+    t =    16.44s     Wait for com.sufra.mis to idle
+    t =    16.44s     Find the "املا الكل بالمتبقي" Button
+    t =    16.52s     Check for interrupting elements affecting "املا الكل بالمتبقي" Button
+    t =    16.54s     Synthesize event
+    t =    16.84s     Wait for com.sufra.mis to idle
+    t =    17.85s Checking existence of `"تسجيل التحصيل" Button`
+    t =    17.95s Find the "تسجيل التحصيل" Button
+    t =    18.05s Find the "تسجيل التحصيل" Button
+    t =    18.15s Find the Target Application 'com.sufra.mis'
+    t =    18.17s Swipe up Target Application 'com.sufra.mis'
+    t =    18.17s     Wait for com.sufra.mis to idle
+    t =    18.18s     Find the Target Application 'com.sufra.mis'
+    t =    18.20s     Check for interrupting elements affecting "سفرة" Application
+    t =    18.22s     Synthesize event
+    t =    18.64s     Wait for com.sufra.mis to idle
+    t =    20.23s Checking existence of `"تسجيل التحصيل" Button`
+    t =    20.34s Find the "تسجيل التحصيل" Button
+    t =    20.48s Find the "تسجيل التحصيل" Button
+    t =    20.58s Find the Target Application 'com.sufra.mis'
+    t =    21.50s Checking existence of `"تسجيل التحصيل" Button`
+    t =    21.57s Find the "تسجيل التحصيل" Button
+    t =    21.67s Find the "تسجيل التحصيل" Button
+    t =    21.76s Find the Target Application 'com.sufra.mis'
+    t =    21.78s Tap "تسجيل التحصيل" Button
+    t =    21.78s     Wait for com.sufra.mis to idle
+    t =    21.78s     Find the "تسجيل التحصيل" Button
+    t =    21.87s     Check for interrupting elements affecting "تسجيل التحصيل" Button
+    t =    21.91s     Synthesize event
+    t =    22.20s     Wait for com.sufra.mis to idle
+    t =    22.20s Tap "تسجيل التحصيل" Button
+    t =    22.20s     Wait for com.sufra.mis to idle
+    t =    22.20s     Find the "تسجيل التحصيل" Button
+    t =    22.29s     Check for interrupting elements affecting "تسجيل التحصيل" Button
+    t =    22.32s     Synthesize event
+    t =    22.62s     Wait for com.sufra.mis to idle
+    t =    22.62s Waiting 30.0s for StaticText (First Match) to exist
+    t =    23.66s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    23.66s         Checking existence of `StaticText (First Match)`
+    t =    23.74s Find the StaticText (First Match)
+    t =    23.82s Waiting 30.0s for "tab.المزيد" Button to exist
+    t =    24.85s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
+    t =    24.85s         Checking existence of `"tab.المزيد" Button`
+    t =    24.88s Find the "tab.المزيد" Button
+    t =    24.91s Tap "tab.المزيد" Button
+    t =    24.91s     Wait for com.sufra.mis to idle
+    t =    24.92s     Find the "tab.المزيد" Button
+    t =    24.94s     Check for interrupting elements affecting "tab.المزيد" Button
+    t =    24.97s     Synthesize event
+    t =    25.27s     Wait for com.sufra.mis to idle
+    t =    25.27s Checking existence of `"more.cashbook" Button`
+    t =    25.40s Swipe up Target Application 'com.sufra.mis'
+    t =    25.40s     Wait for com.sufra.mis to idle
+    t =    25.40s     Find the Target Application 'com.sufra.mis'
+    t =    25.43s     Check for interrupting elements affecting "سفرة" Application
+    t =    25.45s     Synthesize event
+    t =    25.88s     Wait for com.sufra.mis to idle
+    t =    26.37s Checking existence of `"more.cashbook" Button`
+    t =    26.48s Swipe up Target Application 'com.sufra.mis'
+    t =    26.48s     Wait for com.sufra.mis to idle
+    t =    26.48s     Find the Target Application 'com.sufra.mis'
+    t =    26.50s     Check for interrupting elements affecting "سفرة" Application
+    t =    26.54s     Synthesize event
+    t =    26.96s     Wait for com.sufra.mis to idle
+    t =    27.45s Checking existence of `"more.cashbook" Button`
+    t =    27.56s Swipe up Target Application 'com.sufra.mis'
+    t =    27.56s     Wait for com.sufra.mis to idle
+    t =    27.56s     Find the Target Application 'com.sufra.mis'
+    t =    27.58s     Check for interrupting elements affecting "سفرة" Application
+    t =    27.60s     Synthesize event
+    t =    28.03s     Wait for com.sufra.mis to idle
+    t =    28.51s Checking existence of `"more.cashbook" Button`
+    t =    28.63s Swipe up Target Application 'com.sufra.mis'
+    t =    28.63s     Wait for com.sufra.mis to idle
+    t =    28.63s     Find the Target Application 'com.sufra.mis'
+    t =    28.65s     Check for interrupting elements affecting "سفرة" Application
+    t =    28.68s     Synthesize event
+    t =    29.11s     Wait for com.sufra.mis to idle
+    t =    29.58s Checking existence of `"more.cashbook" Button`
+    t =    29.69s Swipe up Target Application 'com.sufra.mis'
+    t =    29.69s     Wait for com.sufra.mis to idle
+    t =    29.70s     Find the Target Application 'com.sufra.mis'
+    t =    29.72s     Check for interrupting elements affecting "سفرة" Application
+    t =    29.74s     Synthesize event
+    t =    30.17s     Wait for com.sufra.mis to idle
+    t =    30.65s Checking existence of `"more.cashbook" Button`
+    t =    30.82s Swipe up Target Application 'com.sufra.mis'
+    t =    30.82s     Wait for com.sufra.mis to idle
+    t =    30.82s     Find the Target Application 'com.sufra.mis'
+    t =    30.84s     Check for interrupting elements affecting "سفرة" Application
+    t =    30.88s     Synthesize event
+    t =    31.30s     Wait for com.sufra.mis to idle
+    t =    31.78s Checking existence of `"more.cashbook" Button`
+    t =    31.92s Swipe up Target Application 'com.sufra.mis'
+    t =    31.92s     Wait for com.sufra.mis to idle
+    t =    31.92s     Find the Target Application 'com.sufra.mis'
+    t =    31.94s     Check for interrupting elements affecting "سفرة" Application
+    t =    31.97s     Synthesize event
+    t =    32.39s     Wait for com.sufra.mis to idle
+    t =    32.86s Checking existence of `"more.cashbook" Button`
+    t =    32.98s Swipe up Target Application 'com.sufra.mis'
+    t =    32.98s     Wait for com.sufra.mis to idle
+    t =    32.98s     Find the Target Application 'com.sufra.mis'
+    t =    33.01s     Check for interrupting elements affecting "سفرة" Application
+    t =    33.03s     Synthesize event
+    t =    33.45s     Wait for com.sufra.mis to idle
+    t =    33.93s Checking existence of `"more.cashbook" Button`
+    t =    34.05s Swipe up Target Application 'com.sufra.mis'
+    t =    34.05s     Wait for com.sufra.mis to idle
+    t =    34.05s     Find the Target Application 'com.sufra.mis'
+    t =    34.07s     Check for interrupting elements affecting "سفرة" Application
+    t =    34.10s     Synthesize event
+    t =    34.53s     Wait for com.sufra.mis to idle
+    t =    35.00s Checking existence of `"more.cashbook" Button`
+    t =    35.13s Swipe up Target Application 'com.sufra.mis'
+    t =    35.13s     Wait for com.sufra.mis to idle
+    t =    35.13s     Find the Target Application 'com.sufra.mis'
+    t =    35.15s     Check for interrupting elements affecting "سفرة" Application
+    t =    35.18s     Synthesize event
+    t =    35.60s     Wait for com.sufra.mis to idle
+    t =    36.08s Checking existence of `"more.cashbook" Button`
+    t =    36.19s Swipe up Target Application 'com.sufra.mis'
+    t =    36.19s     Wait for com.sufra.mis to idle
+    t =    36.19s     Find the Target Application 'com.sufra.mis'
+    t =    36.21s     Check for interrupting elements affecting "سفرة" Application
+    t =    36.24s     Synthesize event
+    t =    36.65s     Wait for com.sufra.mis to idle
+    t =    37.14s Checking existence of `"more.cashbook" Button`
+    t =    37.24s Swipe up Target Application 'com.sufra.mis'
+    t =    37.24s     Wait for com.sufra.mis to idle
+    t =    37.25s     Find the Target Application 'com.sufra.mis'
+    t =    37.28s     Check for interrupting elements affecting "سفرة" Application
+    t =    37.31s     Synthesize event
+    t =    37.73s     Wait for com.sufra.mis to idle
+    t =    38.20s Checking existence of `"more.cashbook" Button`
+    t =    38.31s Swipe up Target Application 'com.sufra.mis'
+    t =    38.31s     Wait for com.sufra.mis to idle
+    t =    38.31s     Find the Target Application 'com.sufra.mis'
+    t =    38.33s     Check for interrupting elements affecting "سفرة" Application
+    t =    38.36s     Synthesize event
+    t =    38.78s     Wait for com.sufra.mis to idle
+    t =    39.29s Checking existence of `"more.cashbook" Button`
+    t =    39.40s Swipe up Target Application 'com.sufra.mis'
+    t =    39.40s     Wait for com.sufra.mis to idle
+    t =    39.40s     Find the Target Application 'com.sufra.mis'
+    t =    39.42s     Check for interrupting elements affecting "سفرة" Application
+    t =    39.44s     Synthesize event
+    t =    39.87s     Wait for com.sufra.mis to idle
+    t =    40.33s Checking existence of `"more.cashbook" Button`
+    t =    40.44s Swipe down Target Application 'com.sufra.mis'
+    t =    40.44s     Wait for com.sufra.mis to idle
+    t =    40.44s     Find the Target Application 'com.sufra.mis'
+    t =    40.47s     Check for interrupting elements affecting "سفرة" Application
+    t =    40.50s     Synthesize event
+    t =    40.92s     Wait for com.sufra.mis to idle
+    t =    41.45s Checking existence of `"more.cashbook" Button`
+    t =    41.56s Swipe down Target Application 'com.sufra.mis'
+    t =    41.56s     Wait for com.sufra.mis to idle
+    t =    41.57s     Find the Target Application 'com.sufra.mis'
+    t =    41.59s     Check for interrupting elements affecting "سفرة" Application
+    t =    41.65s     Synthesize event
+    t =    42.07s     Wait for com.sufra.mis to idle
+    t =    42.56s Checking existence of `"more.cashbook" Button`
+    t =    42.68s Swipe down Target Application 'com.sufra.mis'
+    t =    42.68s     Wait for com.sufra.mis to idle
+    t =    42.68s     Find the Target Application 'com.sufra.mis'
+    t =    42.70s     Check for interrupting elements affecting "سفرة" Application
+    t =    42.72s     Synthesize event
+    t =    43.15s     Wait for com.sufra.mis to idle
+    t =    43.65s Checking existence of `"more.cashbook" Button`
+    t =    43.76s Swipe down Target Application 'com.sufra.mis'
+    t =    43.76s     Wait for com.sufra.mis to idle
+    t =    43.77s     Find the Target Application 'com.sufra.mis'
+    t =    43.79s     Check for interrupting elements affecting "سفرة" Application
+    t =    43.83s     Synthesize event
+    t =    44.25s     Wait for com.sufra.mis to idle
+    t =    44.71s Checking existence of `"more.cashbook" Button`
+    t =    44.83s Swipe down Target Application 'com.sufra.mis'
+    t =    44.83s     Wait for com.sufra.mis to idle
+    t =    44.83s     Find the Target Application 'com.sufra.mis'
+    t =    44.85s     Check for interrupting elements affecting "سفرة" Application
+    t =    44.89s     Synthesize event
+    t =    45.32s     Wait for com.sufra.mis to idle
+    t =    45.80s Checking existence of `"more.cashbook" Button`
+    t =    45.91s Swipe down Target Application 'com.sufra.mis'
+    t =    45.92s     Wait for com.sufra.mis to idle
+    t =    45.92s     Find the Target Application 'com.sufra.mis'
+    t =    45.94s     Check for interrupting elements affecting "سفرة" Application
+    t =    45.97s     Synthesize event
+    t =    46.38s     Wait for com.sufra.mis to idle
+    t =    46.86s Checking existence of `"more.cashbook" Button`
+    t =    46.98s Swipe down Target Application 'com.sufra.mis'
+    t =    46.98s     Wait for com.sufra.mis to idle
+    t =    46.98s     Find the Target Application 'com.sufra.mis'
+    t =    47.00s     Check for interrupting elements affecting "سفرة" Application
+    t =    47.03s     Synthesize event
+    t =    47.45s     Wait for com.sufra.mis to idle
+    t =    47.95s Checking existence of `"more.cashbook" Button`
+    t =    48.05s Swipe down Target Application 'com.sufra.mis'
+    t =    48.05s     Wait for com.sufra.mis to idle
+    t =    48.05s     Find the Target Application 'com.sufra.mis'
+    t =    48.07s     Check for interrupting elements affecting "سفرة" Application
+    t =    48.10s     Synthesize event
+    t =    48.52s     Wait for com.sufra.mis to idle
+    t =    49.00s Checking existence of `"more.cashbook" Button`
+    t =    49.10s Swipe down Target Application 'com.sufra.mis'
+    t =    49.11s     Wait for com.sufra.mis to idle
+    t =    49.11s     Find the Target Application 'com.sufra.mis'
+    t =    49.13s     Check for interrupting elements affecting "سفرة" Application
+    t =    49.15s     Synthesize event
+    t =    49.57s     Wait for com.sufra.mis to idle
+    t =    50.05s Checking existence of `"more.cashbook" Button`
+    t =    50.15s Swipe down Target Application 'com.sufra.mis'
+    t =    50.15s     Wait for com.sufra.mis to idle
+    t =    50.15s     Find the Target Application 'com.sufra.mis'
+    t =    50.18s     Check for interrupting elements affecting "سفرة" Application
+    t =    50.21s     Synthesize event
+    t =    50.63s     Wait for com.sufra.mis to idle
+    t =    51.12s Checking existence of `"more.cashbook" Button`
+    t =    51.22s Swipe down Target Application 'com.sufra.mis'
+    t =    51.22s     Wait for com.sufra.mis to idle
+    t =    51.22s     Find the Target Application 'com.sufra.mis'
+    t =    51.25s     Check for interrupting elements affecting "سفرة" Application
+    t =    51.27s     Synthesize event
+    t =    51.70s     Wait for com.sufra.mis to idle
+    t =    52.18s Checking existence of `"more.cashbook" Button`
+    t =    52.30s Swipe down Target Application 'com.sufra.mis'
+    t =    52.30s     Wait for com.sufra.mis to idle
+    t =    52.30s     Find the Target Application 'com.sufra.mis'
+    t =    52.32s     Check for interrupting elements affecting "سفرة" Application
+    t =    52.36s     Synthesize event
+    t =    52.79s     Wait for com.sufra.mis to idle
+    t =    53.29s Checking existence of `"more.cashbook" Button`
+    t =    53.39s Swipe down Target Application 'com.sufra.mis'
+    t =    53.40s     Wait for com.sufra.mis to idle
+    t =    53.40s     Find the Target Application 'com.sufra.mis'
+    t =    53.43s     Check for interrupting elements affecting "سفرة" Application
+    t =    53.46s     Synthesize event
+    t =    53.88s     Wait for com.sufra.mis to idle
+    t =    54.35s Checking existence of `"more.cashbook" Button`
+    t =    54.46s Swipe down Target Application 'com.sufra.mis'
+    t =    54.46s     Wait for com.sufra.mis to idle
+    t =    54.46s     Find the Target Application 'com.sufra.mis'
+    t =    54.48s     Check for interrupting elements affecting "سفرة" Application
+    t =    54.51s     Synthesize event
+    t =    54.93s     Wait for com.sufra.mis to idle
+    t =    55.40s Checking existence of `"more.cashbook" Button`
+    t =    55.51s Checking existence of `"more.cashbook" Any`
+    t =    55.71s Swipe up Target Application 'com.sufra.mis'
+    t =    55.71s     Wait for com.sufra.mis to idle
+    t =    55.71s     Find the Target Application 'com.sufra.mis'
+    t =    55.73s     Check for interrupting elements affecting "سفرة" Application
+    t =    55.75s     Synthesize event
+    t =    56.18s     Wait for com.sufra.mis to idle
+    t =    56.69s Checking existence of `"more.cashbook" Any`
+    t =    56.89s Swipe up Target Application 'com.sufra.mis'
+    t =    56.89s     Wait for com.sufra.mis to idle
+    t =    56.90s     Find the Target Application 'com.sufra.mis'
+    t =    56.92s     Check for interrupting elements affecting "سفرة" Application
+    t =    56.94s     Synthesize event
+    t =    57.36s     Wait for com.sufra.mis to idle
+    t =    57.85s Checking existence of `"more.cashbook" Any`
+    t =    58.07s Swipe up Target Application 'com.sufra.mis'
+    t =    58.07s     Wait for com.sufra.mis to idle
+    t =    58.08s     Find the Target Application 'com.sufra.mis'
+    t =    58.10s     Check for interrupting elements affecting "سفرة" Application
+    t =    58.12s     Synthesize event
+    t =    58.55s     Wait for com.sufra.mis to idle
+    t =    59.05s Checking existence of `"more.cashbook" Any`
+    t =    59.27s Swipe up Target Application 'com.sufra.mis'
+    t =    59.27s     Wait for com.sufra.mis to idle
+    t =    59.27s     Find the Target Application 'com.sufra.mis'
+    t =    59.29s     Check for interrupting elements affecting "سفرة" Application
+    t =    59.33s     Synthesize event
+    t =    59.75s     Wait for com.sufra.mis to idle
+    t =    60.23s Checking existence of `"more.cashbook" Any`
+    t =    60.45s Swipe up Target Application 'com.sufra.mis'
+    t =    60.45s     Wait for com.sufra.mis to idle
+    t =    60.46s     Find the Target Application 'com.sufra.mis'
+    t =    60.48s     Check for interrupting elements affecting "سفرة" Application
+    t =    60.50s     Synthesize event
+    t =    60.94s     Wait for com.sufra.mis to idle
+    t =    61.43s Checking existence of `"more.cashbook" Any`
+    t =    61.67s Swipe up Target Application 'com.sufra.mis'
+    t =    61.67s     Wait for com.sufra.mis to idle
+    t =    61.67s     Find the Target Application 'com.sufra.mis'
+    t =    61.69s     Check for interrupting elements affecting "سفرة" Application
+    t =    61.72s     Synthesize event
+    t =    62.14s     Wait for com.sufra.mis to idle
+    t =    62.63s Checking existence of `"more.cashbook" Any`
+    t =    62.85s Swipe up Target Application 'com.sufra.mis'
+    t =    62.85s     Wait for com.sufra.mis to idle
+    t =    62.85s     Find the Target Application 'com.sufra.mis'
+    t =    62.88s     Check for interrupting elements affecting "سفرة" Application
+    t =    62.92s     Synthesize event
+    t =    63.37s     Wait for com.sufra.mis to idle
+    t =    63.85s Checking existence of `"more.cashbook" Any`
+    t =    64.07s Swipe up Target Application 'com.sufra.mis'
+    t =    64.07s     Wait for com.sufra.mis to idle
+    t =    64.07s     Find the Target Application 'com.sufra.mis'
+    t =    64.09s     Check for interrupting elements affecting "سفرة" Application
+    t =    64.12s     Synthesize event
+    t =    64.54s     Wait for com.sufra.mis to idle
+    t =    65.03s Checking existence of `"more.cashbook" Any`
+    t =    65.24s Swipe up Target Application 'com.sufra.mis'
+    t =    65.24s     Wait for com.sufra.mis to idle
+    t =    65.24s     Find the Target Application 'com.sufra.mis'
+    t =    65.26s     Check for interrupting elements affecting "سفرة" Application
+    t =    65.29s     Synthesize event
+    t =    65.71s     Wait for com.sufra.mis to idle
+    t =    66.19s Checking existence of `"more.cashbook" Any`
+    t =    66.39s Swipe up Target Application 'com.sufra.mis'
+    t =    66.39s     Wait for com.sufra.mis to idle
+    t =    66.39s     Find the Target Application 'com.sufra.mis'
+    t =    66.42s     Check for interrupting elements affecting "سفرة" Application
+    t =    66.44s     Synthesize event
+    t =    66.87s     Wait for com.sufra.mis to idle
+    t =    67.35s Checking existence of `"more.cashbook" Any`
+    t =    67.56s Swipe up Target Application 'com.sufra.mis'
+    t =    67.56s     Wait for com.sufra.mis to idle
+    t =    67.57s     Find the Target Application 'com.sufra.mis'
+    t =    67.59s     Check for interrupting elements affecting "سفرة" Application
+    t =    67.61s     Synthesize event
+    t =    68.05s     Wait for com.sufra.mis to idle
+    t =    68.51s Checking existence of `"more.cashbook" Any`
+    t =    68.70s Swipe up Target Application 'com.sufra.mis'
+    t =    68.70s     Wait for com.sufra.mis to idle
+    t =    68.72s     Find the Target Application 'com.sufra.mis'
+    t =    68.74s     Check for interrupting elements affecting "سفرة" Application
+    t =    68.76s     Synthesize event
+    t =    69.18s     Wait for com.sufra.mis to idle
+    t =    69.66s Checking existence of `"more.cashbook" Any`
+    t =    69.87s Swipe up Target Application 'com.sufra.mis'
+    t =    69.87s     Wait for com.sufra.mis to idle
+    t =    69.87s     Find the Target Application 'com.sufra.mis'
+    t =    69.89s     Check for interrupting elements affecting "سفرة" Application
+    t =    69.92s     Synthesize event
+    t =    70.35s     Wait for com.sufra.mis to idle
+    t =    70.83s Checking existence of `"more.cashbook" Any`
+    t =    71.05s Swipe up Target Application 'com.sufra.mis'
+    t =    71.05s     Wait for com.sufra.mis to idle
+    t =    71.05s     Find the Target Application 'com.sufra.mis'
+    t =    71.07s     Check for interrupting elements affecting "سفرة" Application
+    t =    71.10s     Synthesize event
+    t =    71.53s     Wait for com.sufra.mis to idle
+    t =    72.00s Checking existence of `"more.cashbook" Any`
+    t =    72.23s Swipe down Target Application 'com.sufra.mis'
+    t =    72.23s     Wait for com.sufra.mis to idle
+    t =    72.23s     Find the Target Application 'com.sufra.mis'
+    t =    72.25s     Check for interrupting elements affecting "سفرة" Application
+    t =    72.28s     Synthesize event
+    t =    72.70s     Wait for com.sufra.mis to idle
+    t =    73.23s Checking existence of `"more.cashbook" Any`
+    t =    73.47s Swipe down Target Application 'com.sufra.mis'
+    t =    73.47s     Wait for com.sufra.mis to idle
+    t =    73.47s     Find the Target Application 'com.sufra.mis'
+    t =    73.49s     Check for interrupting elements affecting "سفرة" Application
+    t =    73.53s     Synthesize event
+    t =    73.95s     Wait for com.sufra.mis to idle
+    t =    74.45s Checking existence of `"more.cashbook" Any`
+    t =    74.70s Swipe down Target Application 'com.sufra.mis'
+    t =    74.70s     Wait for com.sufra.mis to idle
+    t =    74.71s     Find the Target Application 'com.sufra.mis'
+    t =    74.74s     Check for interrupting elements affecting "سفرة" Application
+    t =    74.77s     Synthesize event
+    t =    75.20s     Wait for com.sufra.mis to idle
+    t =    75.70s Checking existence of `"more.cashbook" Any`
+    t =    75.95s Swipe down Target Application 'com.sufra.mis'
+    t =    75.95s     Wait for com.sufra.mis to idle
+    t =    75.95s     Find the Target Application 'com.sufra.mis'
+    t =    75.98s     Check for interrupting elements affecting "سفرة" Application
+    t =    76.01s     Synthesize event
+    t =    76.43s     Wait for com.sufra.mis to idle
+    t =    76.91s Checking existence of `"more.cashbook" Any`
+    t =    77.11s Swipe down Target Application 'com.sufra.mis'
+    t =    77.11s     Wait for com.sufra.mis to idle
+    t =    77.11s     Find the Target Application 'com.sufra.mis'
+    t =    77.14s     Check for interrupting elements affecting "سفرة" Application
+    t =    77.17s     Synthesize event
+    t =    77.58s     Wait for com.sufra.mis to idle
+    t =    78.08s Checking existence of `"more.cashbook" Any`
+    t =    78.28s Swipe down Target Application 'com.sufra.mis'
+    t =    78.28s     Wait for com.sufra.mis to idle
+    t =    78.29s     Find the Target Application 'com.sufra.mis'
+    t =    78.31s     Check for interrupting elements affecting "سفرة" Application
+    t =    78.33s     Synthesize event
+    t =    78.76s     Wait for com.sufra.mis to idle
+    t =    79.25s Checking existence of `"more.cashbook" Any`
+    t =    79.45s Swipe down Target Application 'com.sufra.mis'
+    t =    79.45s     Wait for com.sufra.mis to idle
+    t =    79.45s     Find the Target Application 'com.sufra.mis'
+    t =    79.47s     Check for interrupting elements affecting "سفرة" Application
+    t =    79.50s     Synthesize event
+    t =    79.93s     Wait for com.sufra.mis to idle
+    t =    80.40s Checking existence of `"more.cashbook" Any`
+    t =    80.60s Swipe down Target Application 'com.sufra.mis'
+    t =    80.60s     Wait for com.sufra.mis to idle
+    t =    80.60s     Find the Target Application 'com.sufra.mis'
+    t =    80.63s     Check for interrupting elements affecting "سفرة" Application
+    t =    80.66s     Synthesize event
+    t =    81.08s     Wait for com.sufra.mis to idle
+    t =    81.56s Checking existence of `"more.cashbook" Any`
+    t =    81.75s Swipe down Target Application 'com.sufra.mis'
+    t =    81.75s     Wait for com.sufra.mis to idle
+    t =    81.75s     Find the Target Application 'com.sufra.mis'
+    t =    81.78s     Check for interrupting elements affecting "سفرة" Application
+    t =    81.81s     Synthesize event
+    t =    82.23s     Wait for com.sufra.mis to idle
+    t =    82.71s Checking existence of `"more.cashbook" Any`
+    t =    82.92s Swipe down Target Application 'com.sufra.mis'
+    t =    82.92s     Wait for com.sufra.mis to idle
+    t =    82.93s     Find the Target Application 'com.sufra.mis'
+    t =    82.95s     Check for interrupting elements affecting "سفرة" Application
+    t =    82.98s     Synthesize event
+    t =    83.40s     Wait for com.sufra.mis to idle
+    t =    83.86s Checking existence of `"more.cashbook" Any`
+    t =    84.08s Swipe down Target Application 'com.sufra.mis'
+    t =    84.08s     Wait for com.sufra.mis to idle
+    t =    84.08s     Find the Target Application 'com.sufra.mis'
+    t =    84.10s     Check for interrupting elements affecting "سفرة" Application
+    t =    84.13s     Synthesize event
+    t =    84.55s     Wait for com.sufra.mis to idle
+    t =    85.02s Checking existence of `"more.cashbook" Any`
+    t =    85.23s Swipe down Target Application 'com.sufra.mis'
+    t =    85.23s     Wait for com.sufra.mis to idle
+    t =    85.23s     Find the Target Application 'com.sufra.mis'
+    t =    85.26s     Check for interrupting elements affecting "سفرة" Application
+    t =    85.29s     Synthesize event
+    t =    85.71s     Wait for com.sufra.mis to idle
+    t =    86.18s Checking existence of `"more.cashbook" Any`
+    t =    86.38s Swipe down Target Application 'com.sufra.mis'
+    t =    86.38s     Wait for com.sufra.mis to idle
+    t =    86.39s     Find the Target Application 'com.sufra.mis'
+    t =    86.41s     Check for interrupting elements affecting "سفرة" Application
+    t =    86.44s     Synthesize event
+    t =    86.87s     Wait for com.sufra.mis to idle
+    t =    87.35s Checking existence of `"more.cashbook" Any`
+    t =    87.65s Swipe down Target Application 'com.sufra.mis'
+    t =    87.65s     Wait for com.sufra.mis to idle
+    t =    87.65s     Find the Target Application 'com.sufra.mis'
+    t =    87.68s     Check for interrupting elements affecting "سفرة" Application
+    t =    87.70s     Synthesize event
+    t =    88.12s     Wait for com.sufra.mis to idle
+    t =    88.62s Checking existence of `"more.cashbook" Any`
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/Items44Batch3Tests.swift:590: error: -[SufraUITests.Items44Batch3Tests testItem30ADoubleTapOnCollectRecordsOneWrite] : failed - المزيد has no more.cashbook row, so «دفتر الخزنة» cannot be opened
+    t =    88.94s Tear Down
+Test Case '-[SufraUITests.Items44Batch3Tests testItem30ADoubleTapOnCollectRecordsOneWrite]' failed (89.172 seconds).
+Test Suite 'Items44Batch3Tests' failed at 2026-12-20 04:27:54.693.
+	 Executed 1 test, with 1 failure (0 unexpected) in 89.172 (89.173) seconds
+Test Suite 'P5MembersShots' started at 2026-12-20 04:27:54.693.
+Test Case '-[SufraUITests.P5MembersShots testTheAdminsSectionStaysWhenItIsEmpty]' started.
+    t =     0.00s Start Test at 2026-12-20 04:27:54.694
+    t =     0.05s Set Up
+    t =     0.05s Open com.sufra.mis
+    t =     0.05s     Launch com.sufra.mis
+    t =     0.05s         Terminate com.sufra.mis:1439
+    t =     1.54s         Setting up automation session
+    t =     2.56s         Wait for com.sufra.mis to idle
+    t =     4.47s Waiting 60.0s for "home.cash" StaticText to exist
+    t =     5.48s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
+    t =     5.48s         Checking existence of `"home.cash" StaticText`
+    t =     5.59s Waiting 30.0s for "tab.المزيد" Button to exist
+    t =     6.63s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
+    t =     6.63s         Checking existence of `"tab.المزيد" Button`
+    t =     6.67s Find the "tab.المزيد" Button
+    t =     6.73s Tap "tab.المزيد" Button
+    t =     6.73s     Wait for com.sufra.mis to idle
+    t =     6.73s     Find the "tab.المزيد" Button
+    t =     6.77s     Check for interrupting elements affecting "tab.المزيد" Button
+    t =     6.81s     Synthesize event
+    t =     7.10s     Wait for com.sufra.mis to idle
+    t =     7.13s Checking existence of `"more.members" Button`
+    t =     7.32s Find the "more.members" Button
+    t =     7.49s Checking existence of `"more.members" Button`
+    t =     7.57s Find the "more.members" Button
+    t =     7.69s Tap "more.members" Button
+    t =     7.69s     Wait for com.sufra.mis to idle
+    t =     7.78s     Find the "more.members" Button
+    t =     7.88s     Check for interrupting elements affecting "more.members" Button
+    t =     7.93s     Synthesize event
+    t =     8.23s     Wait for com.sufra.mis to idle
+    t =     8.67s Checking existence of `"members.root" Any`
+    t =     8.77s Checking existence of `"members.root" Any`
+    t =     8.87s Checking existence of `"members.root" Any`
+    t =     8.93s Checking existence of `"members.root" Any`
+    t =     9.00s Checking existence of `"members.root" Any`
+    t =     9.07s Checking existence of `"members.root" Any`
+    t =     9.13s Checking existence of `"members.root" Any`
+    t =     9.21s Checking existence of `"members.root" Any`
+    t =     9.28s Checking existence of `"members.root" Any`
+    t =     9.35s Checking existence of `"members.root" Any`
+    t =     9.43s Checking existence of `"members.root" Any`
+    t =    11.51s Checking existence of `"members.noAdmins" Any`
+    t =    11.67s Swipe up Target Application 'com.sufra.mis'
+    t =    11.67s     Wait for com.sufra.mis to idle
+    t =    11.68s     Find the Target Application 'com.sufra.mis'
+    t =    11.70s     Check for interrupting elements affecting "سفرة" Application
+    t =    11.73s     Synthesize event
+    t =    12.16s     Wait for com.sufra.mis to idle
+    t =    13.17s Checking existence of `"members.noAdmins" Any`
+    t =    13.33s Swipe up Target Application 'com.sufra.mis'
+    t =    13.33s     Wait for com.sufra.mis to idle
+    t =    13.33s     Find the Target Application 'com.sufra.mis'
+    t =    13.37s     Check for interrupting elements affecting "سفرة" Application
+    t =    13.40s     Synthesize event
+    t =    13.82s     Wait for com.sufra.mis to idle
+    t =    14.83s Checking existence of `"members.noAdmins" Any`
+    t =    15.00s Swipe up Target Application 'com.sufra.mis'
+    t =    15.00s     Wait for com.sufra.mis to idle
+    t =    15.00s     Find the Target Application 'com.sufra.mis'
+    t =    15.03s     Check for interrupting elements affecting "سفرة" Application
+    t =    15.06s     Synthesize event
+    t =    15.47s     Wait for com.sufra.mis to idle
+    t =    16.49s Checking existence of `"members.noAdmins" Any`
+    t =    16.66s Swipe up Target Application 'com.sufra.mis'
+    t =    16.66s     Wait for com.sufra.mis to idle
+    t =    16.66s     Find the Target Application 'com.sufra.mis'
+    t =    16.68s     Check for interrupting elements affecting "سفرة" Application
+    t =    16.71s     Synthesize event
+    t =    17.13s     Wait for com.sufra.mis to idle
+    t =    18.14s Checking existence of `"members.noAdmins" Any`
+    t =    18.29s Swipe up Target Application 'com.sufra.mis'
+    t =    18.29s     Wait for com.sufra.mis to idle
+    t =    18.29s     Find the Target Application 'com.sufra.mis'
+    t =    18.31s     Check for interrupting elements affecting "سفرة" Application
+    t =    18.33s     Synthesize event
+    t =    18.76s     Wait for com.sufra.mis to idle
+    t =    19.79s Checking existence of `"members.noAdmins" Any`
+    t =    19.94s Swipe up Target Application 'com.sufra.mis'
+    t =    19.94s     Wait for com.sufra.mis to idle
+    t =    19.94s     Find the Target Application 'com.sufra.mis'
+    t =    19.98s     Check for interrupting elements affecting "سفرة" Application
+    t =    20.00s     Synthesize event
+    t =    20.41s     Wait for com.sufra.mis to idle
+    t =    21.43s Checking existence of `"members.noAdmins" Any`
+    t =    21.60s Swipe up Target Application 'com.sufra.mis'
+    t =    21.60s     Wait for com.sufra.mis to idle
+    t =    21.60s     Find the Target Application 'com.sufra.mis'
+    t =    21.62s     Check for interrupting elements affecting "سفرة" Application
+    t =    21.64s     Synthesize event
+    t =    22.07s     Wait for com.sufra.mis to idle
+    t =    23.09s Checking existence of `"members.noAdmins" Any`
+    t =    23.23s Swipe up Target Application 'com.sufra.mis'
+    t =    23.23s     Wait for com.sufra.mis to idle
+    t =    23.24s     Find the Target Application 'com.sufra.mis'
+    t =    23.25s     Check for interrupting elements affecting "سفرة" Application
+    t =    23.27s     Synthesize event
+    t =    23.69s     Wait for com.sufra.mis to idle
+    t =    24.71s Checking existence of `"members.noAdmins" Any`
+    t =    24.90s Swipe up Target Application 'com.sufra.mis'
+    t =    24.90s     Wait for com.sufra.mis to idle
+    t =    24.90s     Find the Target Application 'com.sufra.mis'
+    t =    24.93s     Check for interrupting elements affecting "سفرة" Application
+    t =    24.95s     Synthesize event
+    t =    25.38s     Wait for com.sufra.mis to idle
+    t =    26.38s Checking existence of `"members.noAdmins" Any`
+    t =    26.54s Swipe up Target Application 'com.sufra.mis'
+    t =    26.54s     Wait for com.sufra.mis to idle
+    t =    26.55s     Find the Target Application 'com.sufra.mis'
+    t =    26.56s     Check for interrupting elements affecting "سفرة" Application
+    t =    26.60s     Synthesize event
+    t =    27.01s     Wait for com.sufra.mis to idle
+    t =    28.02s Checking existence of `"members.noAdmins" Any`
+    t =    28.18s Checking existence of `"المسؤولون" StaticText`
+    t =    28.26s Find the "المسؤولون" StaticText
+    t =    28.37s Find the Target Application 'com.sufra.mis'
+    t =    28.48s Added attachment named 'p5-145-members-admins'
+SHOT: p5-145-members-admins
+    t =    28.48s Checking existence of `"members.noAdmins" Any`
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P5ScreensShots.swift:163: error: -[SufraUITests.P5MembersShots testTheAdminsSectionStaysWhenItIsEmpty] : XCTAssertTrue failed - القسم الفاضي مفيهوش سطر بيقول إنه فاضي
+    t =    28.66s Tear Down
+Test Case '-[SufraUITests.P5MembersShots testTheAdminsSectionStaysWhenItIsEmpty]' failed (28.902 seconds).
+Test Suite 'P5MembersShots' failed at 2026-12-20 04:28:23.596.
+	 Executed 1 test, with 1 failure (0 unexpected) in 28.902 (28.902) seconds
+Test Suite 'P6PlanSaveTapUITests' started at 2026-12-20 04:28:23.596.
+Test Case '-[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks]' started.
+    t =     0.00s Start Test at 2026-12-20 04:28:23.596
+    t =     0.02s Set Up
+    t =     0.02s Open com.sufra.mis
+    t =     0.02s     Launch com.sufra.mis
+    t =     0.03s         Terminate com.sufra.mis:8241
+    t =     1.41s         Setting up automation session
+    t =     2.26s         Wait for com.sufra.mis to idle
+    t =     4.10s Waiting 120.0s for "home.cash" StaticText to exist
+    t =     5.12s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
+    t =     5.12s         Checking existence of `"home.cash" StaticText`
+    t =     5.24s Waiting 30.0s for "tab.الوجبات" Button to exist
+    t =     6.27s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.الوجبات" Button`
+    t =     6.27s         Checking existence of `"tab.الوجبات" Button`
+    t =     6.33s Find the "tab.الوجبات" Button
+    t =     6.38s Tap "tab.الوجبات" Button
+    t =     6.38s     Wait for com.sufra.mis to idle
+    t =     6.38s     Find the "tab.الوجبات" Button
+    t =     6.42s     Check for interrupting elements affecting "tab.الوجبات" Button
+    t =     6.46s     Synthesize event
+    t =     6.75s     Wait for com.sufra.mis to idle
+    t =     6.83s Waiting 30.0s for "meals.more" Button to exist
+    t =     7.84s     Checking `Expect predicate `existsNoRetry == 1` for object "meals.more" Button`
+    t =     7.84s         Checking existence of `"meals.more" Button`
+    t =     7.89s Tap "meals.more" Button
+    t =     7.89s     Wait for com.sufra.mis to idle
+    t =     7.89s     Find the "meals.more" Button
+    t =     7.93s     Check for interrupting elements affecting "meals.more" Button
+    t =     7.96s     Synthesize event
+    t =     8.00s         Scroll element to visible
+    t =     8.00s         Find the "meals.more" Button
+    t =     8.08s         Computed hit point {-1, -1} after scrolling to visible
+    t =     8.08s         Failed: Failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 9990, elementOrHash.elementID: 105553169868480.175
+    t =     9.08s     Retrying `Tap "meals.more" Button` (attempt #2)
+    t =     9.08s         Wait for com.sufra.mis to idle
+    t =     9.09s         Find the "meals.more" Button
+    t =     9.12s         Check for interrupting elements affecting "meals.more" Button
+    t =     9.16s         Synthesize event
+    t =     9.20s             Scroll element to visible
+    t =     9.21s             Find the "meals.more" Button
+    t =     9.28s             Computed hit point {-1, -1} after scrolling to visible
+    t =     9.28s             Failed: Failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 9990, elementOrHash.elementID: 105553169868480.175
+    t =    10.29s     Retrying `Tap "meals.more" Button` (attempt #3)
+    t =    10.29s         Wait for com.sufra.mis to idle
+    t =    10.30s         Find the "meals.more" Button
+    t =    10.33s         Check for interrupting elements affecting "meals.more" Button
+    t =    10.36s         Synthesize event
+    t =    10.39s             Scroll element to visible
+    t =    10.40s             Find the "meals.more" Button
+    t =    10.47s             Computed hit point {-1, -1} after scrolling to visible
+    t =    10.47s             Failed: Failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 9990, elementOrHash.elementID: 105553169868480.175
+    t =    10.47s Requesting snapshot of accessibility hierarchy for app with pid 9990
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6PlanSaveTapUITests.swift:32: error: -[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks] : Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 9990, elementOrHash.elementID: 105553169868480.175. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 9990, elementOrHash.elementID: 105553169868480.175)
+    t =    10.55s Tear Down
+Test Case '-[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks]' failed (10.782 seconds).
+Test Suite 'P6PlanSaveTapUITests' failed at 2026-12-20 04:28:34.378.
+	 Executed 1 test, with 1 failure (0 unexpected) in 10.782 (10.782) seconds
+Test Suite 'P6SilentButtonsUITests' started at 2026-12-20 04:28:34.378.
+Test Case '-[SufraUITests.P6SilentButtonsUITests test166AddingStockWaitsForAName]' started.
+    t =     0.00s Start Test at 2026-12-20 04:28:34.379
+    t =     0.02s Set Up
+    t =     0.02s Open com.sufra.mis
+    t =     0.02s     Launch com.sufra.mis
+    t =     0.02s         Terminate com.sufra.mis:9990
+    t =     1.38s         Setting up automation session
+    t =     2.26s         Wait for com.sufra.mis to idle
+    t =     3.93s Waiting 120.0s for "home.cash" StaticText to exist
+    t =     4.94s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
+    t =     4.94s         Checking existence of `"home.cash" StaticText`
+    t =     5.08s Waiting 30.0s for "tab.المزيد" Button to exist
+    t =     6.11s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
+    t =     6.11s         Checking existence of `"tab.المزيد" Button`
+    t =     6.15s Find the "tab.المزيد" Button
+    t =     6.20s Tap "tab.المزيد" Button
+    t =     6.20s     Wait for com.sufra.mis to idle
+    t =     6.20s     Find the "tab.المزيد" Button
+    t =     6.24s     Check for interrupting elements affecting "tab.المزيد" Button
+    t =     6.27s     Synthesize event
+    t =     6.56s     Wait for com.sufra.mis to idle
+    t =     6.59s Checking existence of `"more.opening" Button`
+    t =     6.81s Swipe up Target Application 'com.sufra.mis'
+    t =     6.82s     Wait for com.sufra.mis to idle
+    t =     7.26s     Find the Target Application 'com.sufra.mis'
+    t =     7.32s     Check for interrupting elements affecting "سفرة" Application
+    t =     7.35s     Synthesize event
+    t =     7.77s     Wait for com.sufra.mis to idle
+    t =     9.94s Checking existence of `"more.opening" Button`
+    t =    10.05s Find the "more.opening" Button
+    t =    10.16s Checking existence of `"more.opening" Button`
+    t =    10.25s Find the "more.opening" Button
+    t =    10.36s Tap "more.opening" Button
+    t =    10.36s     Wait for com.sufra.mis to idle
+    t =    10.36s     Find the "more.opening" Button
+    t =    10.45s     Check for interrupting elements affecting "more.opening" Button
+    t =    10.49s     Synthesize event
+    t =    10.79s     Wait for com.sufra.mis to idle
+    t =    10.79s Waiting 30.0s for "رصيد البداية" NavigationBar to exist
+    t =    11.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    11.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    11.85s         Capturing element debug description
+    t =    12.80s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    12.80s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    12.83s         Capturing element debug description
+    t =    13.85s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    13.85s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    13.90s         Capturing element debug description
+    t =    14.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    14.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    14.85s         Capturing element debug description
+    t =    15.87s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    15.87s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    15.91s         Capturing element debug description
+    t =    16.86s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    16.86s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    16.90s         Capturing element debug description
+    t =    17.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    17.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    17.86s         Capturing element debug description
+    t =    18.79s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    18.79s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    18.85s         Capturing element debug description
+    t =    19.86s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    19.86s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    19.89s         Capturing element debug description
+    t =    20.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    20.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    20.84s         Capturing element debug description
+    t =    21.88s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    21.88s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    21.92s         Capturing element debug description
+    t =    22.85s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    22.86s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    22.89s         Capturing element debug description
+    t =    23.80s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    23.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    23.84s         Capturing element debug description
+    t =    24.85s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    24.86s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    24.89s         Capturing element debug description
+    t =    25.80s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    25.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    25.84s         Capturing element debug description
+    t =    26.87s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    26.88s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    26.91s         Capturing element debug description
+    t =    27.80s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    27.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    27.84s         Capturing element debug description
+    t =    28.85s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    28.86s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    28.89s         Capturing element debug description
+    t =    29.84s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    29.84s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    29.89s         Capturing element debug description
+    t =    30.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    30.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    30.86s         Capturing element debug description
+    t =    31.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    31.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    31.84s         Capturing element debug description
+    t =    32.86s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    32.86s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    32.90s         Capturing element debug description
+    t =    33.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    33.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    33.86s         Capturing element debug description
+    t =    34.80s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    34.80s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    34.86s         Capturing element debug description
+    t =    35.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    35.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    35.85s         Capturing element debug description
+    t =    36.80s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    36.80s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    36.84s         Capturing element debug description
+    t =    37.86s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    37.86s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    37.90s         Capturing element debug description
+    t =    38.81s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    38.81s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    38.84s         Capturing element debug description
+    t =    39.87s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    39.87s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    39.91s         Capturing element debug description
+    t =    40.80s     Checking `Expect predicate `existsNoRetry == 1` for object "رصيد البداية" NavigationBar`
+    t =    40.80s         Checking existence of `"رصيد البداية" NavigationBar`
+    t =    40.84s         Capturing element debug description
+    t =    40.84s     Checking existence of `"رصيد البداية" NavigationBar`
+    t =    40.88s Collecting debug information to assist test failure triage
+    t =    40.88s     Requesting snapshot of accessibility hierarchy for app with pid 10448
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6SilentButtonsUITests.swift:28: error: -[SufraUITests.P6SilentButtonsUITests test166AddingStockWaitsForAName] : failed - more.opening was tapped but «رصيد البداية» did not open
+    t =    40.95s Tear Down
+Test Case '-[SufraUITests.P6SilentButtonsUITests test166AddingStockWaitsForAName]' failed (41.193 seconds).
+Test Suite 'P6SilentButtonsUITests' failed at 2026-12-20 04:29:15.571.
+	 Executed 1 test, with 1 failure (0 unexpected) in 41.193 (41.193) seconds
+Test Suite 'P6TapsUITests' started at 2026-12-20 04:29:15.572.
+Test Case '-[SufraUITests.P6TapsUITests test260DischargingADeputyRemovesHimFromTheList]' started.
+    t =     0.00s Start Test at 2026-12-20 04:29:15.573
+    t =     0.03s Set Up
+    t =     0.03s Open com.sufra.mis
+    t =     0.03s     Launch com.sufra.mis
+    t =     0.03s         Terminate com.sufra.mis:10448
+    t =     1.40s         Setting up automation session
+    t =     2.26s         Wait for com.sufra.mis to idle
+    t =     4.03s Waiting 120.0s for "home.cash" StaticText to exist
+    t =     5.08s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
+    t =     5.08s         Checking existence of `"home.cash" StaticText`
+    t =     5.19s Waiting 30.0s for "tab.المزيد" Button to exist
+    t =     6.22s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
+    t =     6.22s         Checking existence of `"tab.المزيد" Button`
+    t =     6.28s Find the "tab.المزيد" Button
+    t =     6.33s Tap "tab.المزيد" Button
+    t =     6.33s     Wait for com.sufra.mis to idle
+    t =     6.33s     Find the "tab.المزيد" Button
+    t =     6.37s     Check for interrupting elements affecting "tab.المزيد" Button
+    t =     6.41s     Synthesize event
+    t =     6.70s     Wait for com.sufra.mis to idle
+    t =     6.71s Checking existence of `"more.members" Button`
+    t =     6.87s Find the "more.members" Button
+    t =     7.00s Checking existence of `"more.members" Button`
+    t =     7.10s Find the "more.members" Button
+    t =     7.20s Tap "more.members" Button
+    t =     7.20s     Wait for com.sufra.mis to idle
+    t =     7.36s     Find the "more.members" Button
+    t =     7.46s     Check for interrupting elements affecting "more.members" Button
+    t =     7.51s     Synthesize event
+    t =     7.80s     Wait for com.sufra.mis to idle
+    t =     8.23s Waiting 30.0s for "الدعوات والأعضاء" NavigationBar to exist
+    t =     9.28s     Checking `Expect predicate `existsNoRetry == 1` for object "الدعوات والأعضاء" NavigationBar`
+    t =     9.28s         Checking existence of `"الدعوات والأعضاء" NavigationBar`
+    t =     9.32s Waiting 30.0s for "نائب مسؤول الميس (نائب)" StaticText to exist
+    t =    10.33s     Checking `Expect predicate `existsNoRetry == 1` for object "نائب مسؤول الميس (نائب)" StaticText`
+    t =    10.33s         Checking existence of `"نائب مسؤول الميس (نائب)" StaticText`
+    t =    10.35s Waiting 20.0s for "فصل" Button to exist
+    t =    11.39s     Checking `Expect predicate `existsNoRetry == 1` for object "فصل" Button`
+    t =    11.39s         Checking existence of `"فصل" Button`
+    t =    11.47s Tap "فصل" Button
+    t =    11.47s     Wait for com.sufra.mis to idle
+    t =    11.47s     Find the "فصل" Button
+    t =    11.55s     Check for interrupting elements affecting "فصل" Button
+    t =    11.57s     Synthesize event
+    t =    11.86s     Wait for com.sufra.mis to idle
+    t =    11.87s Waiting 15.0s for Alert (First Match) to exist
+    t =    12.93s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    12.93s         Checking existence of `Alert (First Match)`
+    t =    13.03s         Capturing element debug description
+    t =    13.89s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    13.89s         Checking existence of `Alert (First Match)`
+    t =    13.96s         Capturing element debug description
+    t =    14.88s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    14.88s         Checking existence of `Alert (First Match)`
+    t =    14.97s         Capturing element debug description
+    t =    15.90s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    15.90s         Checking existence of `Alert (First Match)`
+    t =    15.98s         Capturing element debug description
+    t =    16.93s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    16.93s         Checking existence of `Alert (First Match)`
+    t =    17.02s         Capturing element debug description
+    t =    17.88s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    17.88s         Checking existence of `Alert (First Match)`
+    t =    17.95s         Capturing element debug description
+    t =    18.88s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    18.88s         Checking existence of `Alert (First Match)`
+    t =    18.97s         Capturing element debug description
+    t =    19.93s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    19.93s         Checking existence of `Alert (First Match)`
+    t =    20.02s         Capturing element debug description
+    t =    20.95s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    20.95s         Checking existence of `Alert (First Match)`
+    t =    21.02s         Capturing element debug description
+    t =    21.93s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    21.93s         Checking existence of `Alert (First Match)`
+    t =    22.01s         Capturing element debug description
+    t =    22.93s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    22.93s         Checking existence of `Alert (First Match)`
+    t =    22.99s         Capturing element debug description
+    t =    23.93s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    23.93s         Checking existence of `Alert (First Match)`
+    t =    24.01s         Capturing element debug description
+    t =    24.93s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    24.93s         Checking existence of `Alert (First Match)`
+    t =    25.00s         Capturing element debug description
+    t =    25.93s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    25.93s         Checking existence of `Alert (First Match)`
+    t =    26.00s         Capturing element debug description
+    t =    26.88s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    26.88s         Checking existence of `Alert (First Match)`
+    t =    26.98s         Capturing element debug description
+    t =    26.98s     Checking existence of `Alert (First Match)`
+    t =    27.05s Collecting debug information to assist test failure triage
+    t =    27.05s     Requesting snapshot of accessibility hierarchy for app with pid 13769
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6TapsUITests.swift:55: error: -[SufraUITests.P6TapsUITests test260DischargingADeputyRemovesHimFromTheList] : failed - the discharge question never appeared
+    t =    27.09s Tear Down
+Test Case '-[SufraUITests.P6TapsUITests test260DischargingADeputyRemovesHimFromTheList]' failed (27.309 seconds).
+Test Case '-[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList]' started.
+    t =     0.00s Start Test at 2026-12-20 04:29:42.882
+    t =     0.03s Set Up
+    t =     0.03s Open com.sufra.mis
+    t =     0.03s     Launch com.sufra.mis
+    t =     0.03s         Terminate com.sufra.mis:13769
+    t =     1.40s         Setting up automation session
+    t =     2.20s         Wait for com.sufra.mis to idle
+    t =     3.88s Waiting 120.0s for "home.cash" StaticText to exist
+    t =     4.91s     Checking `Expect predicate `existsNoRetry == 1` for object "home.cash" StaticText`
+    t =     4.91s         Checking existence of `"home.cash" StaticText`
+    t =     5.02s Waiting 30.0s for "tab.المزيد" Button to exist
+    t =     6.04s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.المزيد" Button`
+    t =     6.04s         Checking existence of `"tab.المزيد" Button`
+    t =     6.10s Find the "tab.المزيد" Button
+    t =     6.14s Tap "tab.المزيد" Button
+    t =     6.14s     Wait for com.sufra.mis to idle
+    t =     6.15s     Find the "tab.المزيد" Button
+    t =     6.19s     Check for interrupting elements affecting "tab.المزيد" Button
+    t =     6.23s     Synthesize event
+    t =     6.51s     Wait for com.sufra.mis to idle
+    t =     6.53s Checking existence of `"more.payrequests" Button`
+    t =     6.76s Find the "more.payrequests" Button
+    t =     6.89s Checking existence of `"more.payrequests" Button`
+    t =     6.99s Find the "more.payrequests" Button
+    t =     7.11s Tap "more.payrequests" Button
+    t =     7.11s     Wait for com.sufra.mis to idle
+    t =     7.19s     Find the "more.payrequests" Button
+    t =     7.30s     Check for interrupting elements affecting "more.payrequests" Button
+    t =     7.35s     Synthesize event
+    t =     7.64s     Wait for com.sufra.mis to idle
+    t =     8.01s Waiting 30.0s for "طلبات السداد" NavigationBar to exist
+    t =     9.03s     Checking `Expect predicate `existsNoRetry == 1` for object "طلبات السداد" NavigationBar`
+    t =     9.04s         Checking existence of `"طلبات السداد" NavigationBar`
+    t =     9.06s Waiting 30.0s for "رفض" Button to exist
+    t =    10.10s     Checking `Expect predicate `existsNoRetry == 1` for object "رفض" Button`
+    t =    10.10s         Checking existence of `"رفض" Button`
+    t =    10.16s Tap "رفض" Button
+    t =    10.16s     Wait for com.sufra.mis to idle
+    t =    10.16s     Find the "رفض" Button
+    t =    10.22s     Check for interrupting elements affecting "رفض" Button
+    t =    10.24s     Synthesize event
+    t =    10.54s     Wait for com.sufra.mis to idle
+    t =    11.13s Waiting 15.0s for Alert (First Match) to exist
+    t =    12.17s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    12.17s         Checking existence of `Alert (First Match)`
+    t =    12.21s Tap "رفض الطلب" Button
+    t =    12.21s     Wait for com.sufra.mis to idle
+    t =    12.21s     Find the "رفض الطلب" Button
+    t =    13.25s         Find the "رفض الطلب" Button (retry 1)
+    t =    14.29s         Find the "رفض الطلب" Button (retry 2)
+    t =    14.31s Requesting snapshot of accessibility hierarchy for app with pid 15315
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6TapsUITests.swift:86: error: -[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList] : Failed to tap "رفض الطلب" Button: No matches found for Elements matching predicate '"رفض الطلب" IN identifiers' from input {(
+    Button, label: 'إلغاء',
+    Button, label: 'تأكيد'
+)}
+Possibly caused by runtime issues:
+Automation type mismatch: computed Alert from legacy attributes vs Sheet from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 3;
+    "XC_kAXXCAttributeElementBaseType" = "_UIAlertControllerPhoneTVMacView";
+    "XC_kAXXCAttributeElementType" = "_UIAlertControllerPhoneTVMacView";
+    "XC_kAXXCAttributeTraits" = 72057602627862528;
+}
+See test report attachments for more detail.
+    t =    14.40s Tear Down
+Test Case '-[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList]' failed (14.615 seconds).
+Test Suite 'P6TapsUITests' failed at 2026-12-20 04:29:57.497.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 41.924 (41.925) seconds
+Test Suite 'SufraUITests.xctest' failed at 2026-12-20 04:29:57.497.
+	 Executed 7 tests, with 8 failures (0 unexpected) in 248.720 (248.725) seconds
+Test Suite 'Selected tests' failed at 2026-12-20 04:29:57.498.
+	 Executed 7 tests, with 8 failures (0 unexpected) in 248.720 (248.727) seconds
+2026-12-20 04:30:15.554 xcodebuild[97876:238897] [MT] IDETestOperationsObserverDebug: 274.888 elapsed -- Testing started completed.
+2026-12-20 04:30:15.554 xcodebuild[97876:238897] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-20 04:30:15.554 xcodebuild[97876:238897] [MT] IDETestOperationsObserverDebug: 274.888 sec, +274.888 sec -- end
 
 Test session results, code coverage, and logs:
 	/Users/runner/work/Sufre-test/Sufre-test/UI-rerun.xcresult
@@ -1658,7 +1805,9 @@ Failing tests:
 	Items44Batch3Tests.testItem30ADoubleTapOnCollectRecordsOneWrite()
 	P5MembersShots.testTheAdminsSectionStaysWhenItIsEmpty()
 	P6PlanSaveTapUITests.test166SavingAPlanSlotSticks()
+	P6SilentButtonsUITests.test166AddingStockWaitsForAName()
 	P6TapsUITests.test260DischargingADeputyRemovesHimFromTheList()
+	P6TapsUITests.test261RejectingARequestTakesItOutOfTheWaitingList()
 
 ** TEST FAILED **
 
