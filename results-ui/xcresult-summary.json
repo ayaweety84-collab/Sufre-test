@@ -11,8 +11,8 @@
         "platform" : "iOS Simulator"
       },
       "expectedFailures" : 0,
-      "failedTests" : 15,
-      "passedTests" : 29,
+      "failedTests" : 13,
+      "passedTests" : 31,
       "skippedTests" : 3,
       "testPlanConfiguration" : {
         "configurationId" : "1",
@@ -22,18 +22,18 @@
   ],
   "environmentDescription" : "Sufra · Built with macOS 15.8.3",
   "expectedFailures" : 0,
-  "failedTests" : 15,
-  "finishTime" : 1797724001.124,
-  "passedTests" : 29,
+  "failedTests" : 13,
+  "finishTime" : 1797727157.844,
+  "passedTests" : 31,
   "result" : "Failed",
   "skippedTests" : 3,
-  "startTime" : 1797721782.039,
+  "startTime" : 1797725193.839,
   "statistics" : [
 
   ],
   "testFailures" : [
     {
-      "failureText" : "XCTAssertTrue failed - the walk claims one picture of every screen المزيد can push, and 1 were not taken: more.statements did not open [row: على القايمة وقابل للضغط | bars: [المزيد] | buttons: [tab.الرئيسية,tab.المشتريات,tab.الوجبات,tab.المخزون,tab.المزيد,more.officers,more.accounts,more.handovers,more.collection,more.misc,more.people,more.custodyhandover,more.cashbook,more.spend]]",
+      "failureText" : "XCTAssertTrue failed - the walk claims one picture of every screen المزيد can push, and 2 were not taken: more.statements did not open [row: على القايمة وقابل للضغط | bars: [المزيد] | buttons: [tab.الرئيسية,tab.المشتريات,tab.الوجبات,tab.المخزون,tab.المزيد,more.officers,more.accounts,more.handovers,more.collection,more.misc,more.people,more.custodyhandover,more.cashbook,more.spend]] | more.complaints did not open [row: على القايمة وقابل للضغط | bars: [المزيد] | buttons: [tab.الرئيسية,tab.المشتريات,tab.الوجبات,tab.المخزون,tab.المزيد,more.cashbook,more.spend,more.payrequests,more.members,more.statements,more.issues,more.suppliers,more.tasks,more.archive]]",
       "targetName" : "SufraUITests",
       "testIdentifier" : 42,
       "testIdentifierString" : "SufraShotsCoverageTests/test01_EveryMoreScreen()",
@@ -41,28 +41,20 @@
       "testName" : "test01_EveryMoreScreen()"
     },
     {
-      "failureText" : "failed - «سجّل عجز الجرد» is not on التقفيل in this build",
+      "failureText" : "failed - more.opening was tapped but «رصيد البداية» did not open",
       "targetName" : "SufraUITests",
-      "testIdentifier" : 37,
-      "testIdentifierString" : "P6SilentButtonsUITests/test166RecordingAShortageWaitsForTheCount()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6SilentButtonsUITests/test166RecordingAShortageWaitsForTheCount",
-      "testName" : "test166RecordingAShortageWaitsForTheCount()"
+      "testIdentifier" : 36,
+      "testIdentifierString" : "P6SilentButtonsUITests/test166AddingStockWaitsForAName()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6SilentButtonsUITests/test166AddingStockWaitsForAName",
+      "testName" : "test166AddingStockWaitsForAName()"
     },
     {
-      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 46969, elementOrHash.elementID: 105553169862560.176. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 46969, elementOrHash.elementID: 105553169862560.176)",
+      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 49672, elementOrHash.elementID: 105553169853056.176. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 49672, elementOrHash.elementID: 105553169853056.176)",
       "targetName" : "SufraUITests",
       "testIdentifier" : 33,
       "testIdentifierString" : "P6PlanSaveTapUITests/test166SavingAPlanSlotSticks()",
       "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6PlanSaveTapUITests/test166SavingAPlanSlotSticks",
       "testName" : "test166SavingAPlanSlotSticks()"
-    },
-    {
-      "failureText" : "XCTAssertTrue failed - «سدّد» سكتت بدل ما تقول إنها مستنية مبلغ",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 38,
-      "testIdentifierString" : "P6SilentButtonsUITests/test166SettleInPeopleWaitsForAnAmount()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6SilentButtonsUITests/test166SettleInPeopleWaitsForAnAmount",
-      "testName" : "test166SettleInPeopleWaitsForAnAmount()"
     },
     {
       "failureText" : "XCTAssertTrue failed - الدوسة على الصورة مافتحتش الفاتورة",
@@ -105,7 +97,7 @@
       "testName" : "test262TheDayCloseTileOpensWithoutScrollingFirst()"
     },
     {
-      "failureText" : "failed - day.close never became tappable",
+      "failureText" : "Failed to tap \"day.cash\" Any: No matches found for first query match sequence: `Descendants matching type Any` -> `Elements matching predicate '\"day.cash\" IN identifiers'`, given input App element pid: 25680",
       "targetName" : "SufraUITests",
       "testIdentifier" : 14,
       "testIdentifierString" : "Items44Batch3Tests/testItem03TheDayCloseTakesTheShortageOutOnce()",
@@ -113,7 +105,7 @@
       "testName" : "testItem03TheDayCloseTakesTheShortageOutOnce()"
     },
     {
-      "failureText" : "failed - no count field prints a balance, so «one unit short» cannot be counted",
+      "failureText" : "XCTAssertLessThan failed: (\"3768.0\") is not less than (\"3768.0\") - the store is worth less by what was counted missing",
       "targetName" : "SufraUITests",
       "testIdentifier" : 16,
       "testIdentifierString" : "Items44Batch3Tests/testItem12AStocktakeAdjustmentRecordsItsMoney()",
@@ -127,14 +119,6 @@
       "testIdentifierString" : "Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite()",
       "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite",
       "testName" : "testItem30ADoubleTapOnCollectRecordsOneWrite()"
-    },
-    {
-      "failureText" : "Asynchronous wait failed: Exceeded timeout of 30 seconds, with unfulfilled expectations: \"Expect predicate `count == 0` for object <XCUIElementQuery: 0x600002170c80>\".",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 21,
-      "testIdentifierString" : "Items44Batch3Tests/testItem40ASupplierPaymentIsDeletedByIdentity()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem40ASupplierPaymentIsDeletedByIdentity",
-      "testName" : "testItem40ASupplierPaymentIsDeletedByIdentity()"
     },
     {
       "failureText" : "XCTAssertTrue failed - القسم الفاضي مفيهوش سطر بيقول إنه فاضي",
@@ -157,8 +141,8 @@
   "topInsights" : [
     {
       "category" : "Longest Test Runs",
-      "impact" : "35% of duration",
-      "text" : "2 longest test runs with outlier durations exceeding 258.31s (three standard deviations)"
+      "impact" : "40% of duration",
+      "text" : "2 longest test runs with outlier durations exceeding 256.16s (three standard deviations)"
     }
   ],
   "totalTestCount" : 47
