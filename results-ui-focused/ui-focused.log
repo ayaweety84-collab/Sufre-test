@@ -46,19 +46,19 @@ ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/X
 
 ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --version --output-format xml1
 
-Build description signature: 1ce9a10b041c0dcf07302781d55515e1
-Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/XCBuildData/1ce9a10b041c0dcf07302781d55515e1.xcbuilddata
+Build description signature: b6b8786b5ab5acc44aa2d271e9ed1826
+Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/XCBuildData/b6b8786b5ab5acc44aa2d271e9ed1826.xcbuilddata
 ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
     cd /Users/runner/work/Sufre-test/Sufre-test/Sufra.xcodeproj
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -o /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
 
-CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex
-    cd /Users/runner/work/Sufre-test/Sufre-test/Sufra.xcodeproj
-    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex
-
 CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products
     cd /Users/runner/work/Sufre-test/Sufre-test/Sufra.xcodeproj
     builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex
+    cd /Users/runner/work/Sufre-test/Sufre-test/Sufra.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex
 
 WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra-7bb3be8c6b1cc57dbb757c015822948d-VFS-iphonesimulator/all-product-headers.yaml
     cd /Users/runner/work/Sufre-test/Sufre-test/Sufra.xcodeproj
@@ -272,10 +272,6 @@ MkDir /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetag
     cd /Users/runner/work/Sufre-test/Sufre-test
     /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app
 
-Ld /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/__preview.dylib normal (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -install_name @rpath/Sufra.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra_dependency_info.dat -o /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/__preview.dylib
-
 MkDir /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_output/unthinned (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_output/unthinned
@@ -292,6 +288,10 @@ GenerateAssetSymbols /Users/runner/work/Sufre-test/Sufre-test/Sufra/Assets.xcass
 /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/GeneratedAssetSymbols.h
 /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/GeneratedAssetSymbols.swift
 
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/__preview.dylib normal (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -install_name @rpath/Sufra.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra_dependency_info.dat -o /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/__preview.dylib
 
 Copy /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
@@ -348,92 +348,100 @@ EmitSwiftModule normal arm64 (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 Compiling\ StocktakeEngine.swift,\ StocktakeView.swift,\ SufraApp.swift,\ SuggestView.swift,\ SupplierAccount.swift,\ SupplierDetailView.swift,\ SupplierEngine.swift,\ SuppliersView.swift,\ TabRouter.swift,\ TapGate.swift,\ TasksView.swift,\ TemplateEngine.swift,\ Theme.swift,\ ThemeChoice.swift,\ Tour.swift,\ TourView.swift,\ TrashView.swift,\ UndoStack.swift,\ UploadNote.swift,\ VoiceInput.swift,\ WriteGate.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/StocktakeEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/StocktakeView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SufraApp.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SuggestView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierAccount.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierDetailView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SuppliersView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TabRouter.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TapGate.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TasksView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TemplateEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Theme.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ThemeChoice.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Tour.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TourView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TrashView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/UndoStack.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/UploadNote.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/VoiceInput.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/WriteGate.swift /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Sufra' from project 'Sufra')
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/StocktakeEngine.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 Compiling\ NoteTone.swift,\ NotificationCentre.swift,\ NotificationScheduler.swift,\ NumberField.swift,\ NumberInput.swift,\ NumberText.swift,\ OfficerEngine.swift,\ OfficerPayView.swift,\ OfficerView.swift,\ OfficersView.swift,\ OpenBooksView.swift,\ OpeningBalanceView.swift,\ OpeningDraft.swift,\ OpeningEngine.swift,\ OpeningRules.swift,\ PayStatusSeen.swift,\ PaymentProof.swift,\ PaymentRequestsView.swift,\ PaymentSendGate.swift,\ PaymentsEngine.swift,\ PendingDecision.swift,\ PeopleEngine.swift,\ PeopleView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/NoteTone.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/NotificationCentre.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/NotificationScheduler.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/NumberField.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/NumberInput.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/NumberText.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/OfficerEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/OfficerPayView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/OfficerView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/OfficersView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpenBooksView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpeningBalanceView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpeningDraft.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpeningEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpeningRules.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/PayStatusSeen.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/PaymentProof.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/PaymentRequestsView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/PaymentSendGate.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/PaymentsEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/PendingDecision.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/PeopleEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/PeopleView.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/NoteTone.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/StocktakeView.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/NotificationCentre.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/SufraApp.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/NotificationScheduler.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/SuggestView.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/NumberField.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierAccount.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/NumberInput.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierDetailView.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/NumberText.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierEngine.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/OfficerEngine.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/SuppliersView.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/OfficerPayView.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/TabRouter.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/OfficerView.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/TapGate.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/OfficersView.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/TasksView.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpenBooksView.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/TemplateEngine.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpeningBalanceView.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/Theme.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpeningDraft.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/ThemeChoice.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpeningEngine.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/Tour.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/OpeningRules.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/TourView.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/PayStatusSeen.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/TrashView.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/PaymentProof.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/UndoStack.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/PaymentRequestsView.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/UploadNote.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/PaymentSendGate.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/VoiceInput.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/PaymentsEngine.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/WriteGate.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/PendingDecision.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftCompile normal arm64 /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/PeopleEngine.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+/Users/runner/work/Sufre-test/Sufre-test/Sufra/PeopleEngine.swift:56:13: warning: variable 'officerNames' was never mutated; consider changing to 'let' constant
+        var officerNames = Set(doc.officers.map { $0.name })
+        ~~~ ^
+        let
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/PeopleView.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
@@ -525,6 +533,115 @@ SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/StockDe
 SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/StockEngine.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
+
+SwiftCompile normal arm64 Compiling\ Components.swift,\ Config.swift,\ CountRecord.swift,\ DailyCloseEngine.swift,\ DailyCloseView.swift,\ DayField.swift,\ DayPick.swift,\ DeficitSplit.swift,\ DemoData.swift,\ DemoSamples.swift,\ DepartedView.swift,\ DesignedTabBar.swift,\ DeviceCheckFigures.swift,\ DeviceCheckView.swift,\ DocPrune.swift,\ DocRead.swift,\ DocSchema.swift,\ DocumentLoad.swift,\ EmailChange.swift,\ FinanceEngine.swift,\ FindingDoor.swift,\ FractionDecision.swift,\ GasEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Components.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Config.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/CountRecord.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DailyCloseEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DailyCloseView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DayField.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DayPick.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DeficitSplit.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DemoData.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DemoSamples.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DepartedView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DesignedTabBar.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DeviceCheckFigures.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DeviceCheckView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DocPrune.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DocRead.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DocSchema.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/DocumentLoad.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/EmailChange.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/FinanceEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/FindingDoor.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/FractionDecision.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasEngine.swift (in target 'Sufra' from project 'Sufra')
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/Components.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/Config.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/CountRecord.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DailyCloseEngine.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DailyCloseView.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DayField.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DayPick.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DeficitSplit.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DemoData.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DemoSamples.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DepartedView.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DesignedTabBar.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DeviceCheckFigures.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DeviceCheckView.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DocPrune.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DocRead.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DocSchema.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/DocumentLoad.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/EmailChange.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/FinanceEngine.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/FindingDoor.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/FractionDecision.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasEngine.swift (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Sufra (in target 'Sufra' from project 'Sufra')
+
+SwiftDriver\ Compilation\ Requirements Sufra normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Sufra -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -F /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-Swift.h -working-directory /Users/runner/work/Sufre-test/Sufre-test -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Components.swift, Config.swift, CountRecord.swift, DailyCloseEngine.swift, DailyCloseView.swift, DayField.swift, DayPick.swift, DeficitSplit.swift, DemoData.swift, DemoSamples.swift, DepartedView.swift, DesignedTabBar.swift, DeviceCheckFigures.swift, DeviceCheckView.swift, DocPrune.swift, DocRead.swift, DocSchema.swift, DocumentLoad.swift, EmailChange.swift, FinanceEngine.swift, FindingDoor.swift, FractionDecision.swift, GasEngine.swift (in target 'Sufra' from project 'Sufra')
+
+LinkAssetCatalog /Users/runner/work/Sufre-test/Sufre-test/Sufra/Assets.xcassets (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    builtin-linkAssetCatalog --thinned /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app --plist-output /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Assets.car (in target 'Sufra' from project 'Sufra')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/AppIcon76x76@2x~ipad.png (in target 'Sufra' from project 'Sufra')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/AppIcon60x60@2x.png (in target 'Sufra' from project 'Sufra')
 
 SwiftCompile normal arm64 Compiling\ ArchivedMealsView.swift,\ AuditEngine.swift,\ AuditView.swift,\ Authority.swift,\ BalanceEngine.swift,\ BiometricGate.swift,\ BooksEngine.swift,\ BooksTime.swift,\ BuyDetailView.swift,\ CameraAccess.swift,\ CameraPicker.swift,\ CarriedFigure.swift,\ CashBookView.swift,\ CashCount.swift,\ ChatEngine.swift,\ ChatLive.swift,\ ChatReply.swift,\ ChatView.swift,\ ChefEngine.swift,\ Clipboard.swift,\ ClosingView.swift,\ CodeAttempts.swift,\ CollectionView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ArchivedMealsView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AuditEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AuditView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Authority.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/BalanceEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/BiometricGate.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/BooksEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/BooksTime.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/BuyDetailView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/CameraAccess.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/CameraPicker.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/CarriedFigure.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/CashBookView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/CashCount.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ChatEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ChatLive.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ChatReply.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ChatView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ChefEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Clipboard.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ClosingView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/CodeAttempts.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/CollectionView.swift (in target 'Sufra' from project 'Sufra')
 
@@ -620,13 +737,31 @@ SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/Collect
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftDriverJobDiscovery normal arm64 Emitting module for Sufra (in target 'Sufra' from project 'Sufra')
-
-SwiftDriver\ Compilation\ Requirements Sufra normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Sufra' from project 'Sufra')
+SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/Sufra-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-Swift.h (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
-    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Sufra -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -F /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-Swift.h -working-directory /Users/runner/work/Sufre-test/Sufre-test -experimental-emit-module-separately -disable-cmo
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/Sufra-Swift.h
 
-SwiftDriverJobDiscovery normal arm64 Compiling StocktakeEngine.swift, StocktakeView.swift, SufraApp.swift, SuggestView.swift, SupplierAccount.swift, SupplierDetailView.swift, SupplierEngine.swift, SuppliersView.swift, TabRouter.swift, TapGate.swift, TasksView.swift, TemplateEngine.swift, Theme.swift, ThemeChoice.swift, Tour.swift, TourView.swift, TrashView.swift, UndoStack.swift, UploadNote.swift, VoiceInput.swift, WriteGate.swift, GeneratedAssetSymbols.swift (in target 'Sufra' from project 'Sufra')
+SwiftDriverJobDiscovery normal arm64 Compiling NoteTone.swift, NotificationCentre.swift, NotificationScheduler.swift, NumberField.swift, NumberInput.swift, NumberText.swift, OfficerEngine.swift, OfficerPayView.swift, OfficerView.swift, OfficersView.swift, OpenBooksView.swift, OpeningBalanceView.swift, OpeningDraft.swift, OpeningEngine.swift, OpeningRules.swift, PayStatusSeen.swift, PaymentProof.swift, PaymentRequestsView.swift, PaymentSendGate.swift, PaymentsEngine.swift, PendingDecision.swift, PeopleEngine.swift, PeopleView.swift (in target 'Sufra' from project 'Sufra')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftmodule (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftdoc (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.abi.json (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftsourceinfo (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Info.plist /Users/runner/work/Sufre-test/Sufre-test/SufraInfo.plist (in target 'Sufra' from project 'Sufra')
+    cd /Users/runner/work/Sufre-test/Sufre-test
+    builtin-infoPlistUtility /Users/runner/work/Sufre-test/Sufre-test/SufraInfo.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_generated_info.plist -o /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Info.plist
 
 SwiftCompile normal arm64 Compiling\ GasGuard.swift,\ GasReminderEngine.swift,\ GasSource.swift,\ GasView.swift,\ GuideView.swift,\ Handover.swift,\ HandoverEngine.swift,\ HandoverRules.swift,\ HandoversView.swift,\ HomeEngine.swift,\ HomeView.swift,\ InlineDayPicker.swift,\ InventoryView.swift,\ InvitesEngine.swift,\ IssueEngine.swift,\ IssuesView.swift,\ ItemNames.swift,\ JoinBattalionView.swift,\ JoinDate.swift,\ Keychain.swift,\ Layout.swift,\ ListCut.swift,\ ListState.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasGuard.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasReminderEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasSource.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GuideView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Handover.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HandoverEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HandoverRules.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HandoversView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HomeEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HomeView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/InlineDayPicker.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/InventoryView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/InvitesEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/IssueEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/IssuesView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ItemNames.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/JoinBattalionView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/JoinDate.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Keychain.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ListCut.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ListState.swift (in target 'Sufra' from project 'Sufra')
 Failed frontend command:
@@ -715,18 +850,9 @@ SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/Keychai
 SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
     
-/Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift:28:9: error: 'contentMargins(_:_:for:)' is only available in iOS 17.0 or newer
-        contentMargins(.bottom, Layout.tabBarClearance, for: .scrollContent)
-        ^
-/Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift:28:9: note: add 'if #available' version check
-        contentMargins(.bottom, Layout.tabBarClearance, for: .scrollContent)
-        ^
-/Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift:27:10: note: add @available attribute to enclosing instance method
-    func tabBarClearance() -> some View {
-         ^
-/Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift:18:1: note: add @available attribute to enclosing extension
-extension View {
-^
+/Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift:32:13: error: branches have mismatching types 'some View' (result of 'Self.contentMargins(_:_:for:)') and 'some View' (result of 'Self.safeAreaInset(edge:alignment:spacing:content:)')
+            contentMargins(.bottom, Layout.tabBarClearance, for: .scrollContent)
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/ListCut.swift (in target 'Sufra' from project 'Sufra')
     cd /Users/runner/work/Sufre-test/Sufre-test
@@ -736,128 +862,8 @@ SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/ListSta
     cd /Users/runner/work/Sufre-test/Sufre-test
     
 
-SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/Sufra-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-Swift.h (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/Sufra-Swift.h
-
-SwiftDriverJobDiscovery normal arm64 Compiling ArchivedMealsView.swift, AuditEngine.swift, AuditView.swift, Authority.swift, BalanceEngine.swift, BiometricGate.swift, BooksEngine.swift, BooksTime.swift, BuyDetailView.swift, CameraAccess.swift, CameraPicker.swift, CarriedFigure.swift, CashBookView.swift, CashCount.swift, ChatEngine.swift, ChatLive.swift, ChatReply.swift, ChatView.swift, ChefEngine.swift, Clipboard.swift, ClosingView.swift, CodeAttempts.swift, CollectionView.swift (in target 'Sufra' from project 'Sufra')
-
-Copy /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftmodule (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.swiftmodule
-
-Copy /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftdoc (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.swiftdoc
-
-Copy /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.abi.json (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/arm64-apple-ios-simulator.abi.json
-
-Copy /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftsourceinfo (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
-
-SwiftCompile normal arm64 Compiling\ AccountColumns.swift,\ AccountDeletion.swift,\ AccountView.swift,\ AccountsView.swift,\ ActionReply.swift,\ AppLock.swift,\ AppMode.swift,\ AppModel.swift,\ AppModelAccounts.swift,\ AppModelChat.swift,\ AppModelDoc.swift,\ AppModelExport.swift,\ AppModelGas.swift,\ AppModelInvites.swift,\ AppModelIssues.swift,\ AppModelMeals.swift,\ AppModelMonitor.swift,\ AppModelOfficers.swift,\ AppModelPayments.swift,\ AppModelPurchases.swift,\ AppVersion.swift,\ ArabicText.swift,\ ArchiveView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AccountColumns.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AccountDeletion.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AccountView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AccountsView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ActionReply.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppLock.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppMode.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModel.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelAccounts.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelChat.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelDoc.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelExport.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelGas.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelInvites.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelIssues.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelMeals.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelMonitor.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelOfficers.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelPayments.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelPurchases.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppVersion.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ArabicText.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ArchiveView.swift (in target 'Sufra' from project 'Sufra')
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AccountColumns.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AccountDeletion.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AccountView.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AccountsView.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/ActionReply.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppLock.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppMode.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModel.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelAccounts.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelChat.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelDoc.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelExport.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelGas.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelInvites.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelIssues.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelMeals.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelMonitor.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelOfficers.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelPayments.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppModelPurchases.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/AppVersion.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/ArabicText.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/ArchiveView.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-LinkAssetCatalog /Users/runner/work/Sufre-test/Sufre-test/Sufra/Assets.xcassets (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    builtin-linkAssetCatalog --thinned /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app --plist-output /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/assetcatalog_generated_info.plist
-note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/AppIcon60x60@2x.png (in target 'Sufra' from project 'Sufra')
-note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/AppIcon76x76@2x~ipad.png (in target 'Sufra' from project 'Sufra')
-note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/Sufra.app/Assets.car (in target 'Sufra' from project 'Sufra')
+SwiftCompile normal arm64 Compiling\ StocktakeEngine.swift,\ StocktakeView.swift,\ SufraApp.swift,\ SuggestView.swift,\ SupplierAccount.swift,\ SupplierDetailView.swift,\ SupplierEngine.swift,\ SuppliersView.swift,\ TabRouter.swift,\ TapGate.swift,\ TasksView.swift,\ TemplateEngine.swift,\ Theme.swift,\ ThemeChoice.swift,\ Tour.swift,\ TourView.swift,\ TrashView.swift,\ UndoStack.swift,\ UploadNote.swift,\ VoiceInput.swift,\ WriteGate.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/StocktakeEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/StocktakeView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SufraApp.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SuggestView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierAccount.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierDetailView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SuppliersView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TabRouter.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TapGate.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TasksView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TemplateEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Theme.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ThemeChoice.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Tour.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TourView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TrashView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/UndoStack.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/UploadNote.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/VoiceInput.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/WriteGate.swift /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Sufra' from project 'Sufra')
+Command SwiftCompile failed with a nonzero exit code
 
 note: Run script build phase 'Stamp build number from git' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Sufra' from project 'Sufra')
 
@@ -865,7 +871,8 @@ Test session results, code coverage, and logs:
 	/Users/runner/work/Sufre-test/Sufre-test/UI-focused.xcresult
 
 Testing failed:
-	'contentMargins(_:_:for:)' is only available in iOS 17.0 or newer
+	Branches have mismatching types 'some View' (result of 'Self.contentMargins(_:_:for:)') and 'some View' (result of 'Self.safeAreaInset(edge:alignment:spacing:content:)')
+	Command SwiftCompile failed with a nonzero exit code
 	Testing cancelled because the build failed.
 
 ** TEST FAILED **
@@ -874,5 +881,6 @@ Testing failed:
 The following build commands failed:
 	SwiftCompile normal arm64 Compiling\ GasGuard.swift,\ GasReminderEngine.swift,\ GasSource.swift,\ GasView.swift,\ GuideView.swift,\ Handover.swift,\ HandoverEngine.swift,\ HandoverRules.swift,\ HandoversView.swift,\ HomeEngine.swift,\ HomeView.swift,\ InlineDayPicker.swift,\ InventoryView.swift,\ InvitesEngine.swift,\ IssueEngine.swift,\ IssuesView.swift,\ ItemNames.swift,\ JoinBattalionView.swift,\ JoinDate.swift,\ Keychain.swift,\ Layout.swift,\ ListCut.swift,\ ListState.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasGuard.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasReminderEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasSource.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GuideView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Handover.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HandoverEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HandoverRules.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HandoversView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HomeEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HomeView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/InlineDayPicker.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/InventoryView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/InvitesEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/IssueEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/IssuesView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ItemNames.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/JoinBattalionView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/JoinDate.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Keychain.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ListCut.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ListState.swift (in target 'Sufra' from project 'Sufra')
 	SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift (in target 'Sufra' from project 'Sufra')
+	SwiftCompile normal arm64 Compiling\ StocktakeEngine.swift,\ StocktakeView.swift,\ SufraApp.swift,\ SuggestView.swift,\ SupplierAccount.swift,\ SupplierDetailView.swift,\ SupplierEngine.swift,\ SuppliersView.swift,\ TabRouter.swift,\ TapGate.swift,\ TasksView.swift,\ TemplateEngine.swift,\ Theme.swift,\ ThemeChoice.swift,\ Tour.swift,\ TourView.swift,\ TrashView.swift,\ UndoStack.swift,\ UploadNote.swift,\ VoiceInput.swift,\ WriteGate.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/StocktakeEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/StocktakeView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SufraApp.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SuggestView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierAccount.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierDetailView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SupplierEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/SuppliersView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TabRouter.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TapGate.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TasksView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TemplateEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Theme.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ThemeChoice.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Tour.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TourView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/TrashView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/UndoStack.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/UploadNote.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/VoiceInput.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/WriteGate.swift /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Sufra' from project 'Sufra')
 	Testing project Sufra with scheme Sufra
-(3 failures)
+(4 failures)
