@@ -74,15 +74,30 @@ final class P6TapsUITests: XCTestCase {
         }
         try open("more.payrequests", title: "طلبات السداد", in: app)
 
+        // let the screen finish its load rebuild before tapping: the row is rebuilt when
+        // load() lands, and a tap synthesized against the pre-rebuild snapshot can miss it
+        let pendingHeader = app.staticTexts.matching(
+            NSPredicate(format: "label BEGINSWITH %@", "مستني قرارك")).firstMatch
+        guard pendingHeader.waitForExistence(timeout: 30) else {
+            XCTFail("the pending section never appeared"); return
+        }
         let reject = app.buttons["رفض"].firstMatch
         guard reject.waitForExistence(timeout: 30) else {
             throw XCTSkip("the demo battalion has no pending request to reject")
         }
+        let hittable = expectation(for: NSPredicate(format: "isHittable == true"),
+                                   evaluatedWith: reject, handler: nil)
+        wait(for: [hittable], timeout: 15)
         reject.tap()
         // wait for the reject alert's own button, not any alert: a wrong alert presenting
         // (confirm's تأكيد/إلغاء) must fail here by name, not slip past as "an alert appeared"
         let rejectButton = app.buttons["رفض الطلب"]
         guard rejectButton.waitForExistence(timeout: 15) else {
+            print("HIERARCHY-BEGIN\n" + app.debugDescription + "\nHIERARCHY-END")
+            let shot = XCTAttachment(string: app.debugDescription)
+            shot.name = "hierarchy-at-reject-failure"
+            shot.lifetime = .keepAlways
+            add(shot)
             XCTFail("the rejection question never appeared"); return
         }
         rejectButton.tap()

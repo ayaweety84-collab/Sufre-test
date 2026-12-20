@@ -94,6 +94,9 @@ struct OfficerView: View {
         .task { if page != nil { unread = await model.chatUnreadCount() } }
         .navigationTitle("حسابي")
         .navigationBarTitleDisplayMode(.inline)
+        // contain, so officer.root is a real element a test can find: an identifier on a bare
+        // container is not exposed to accessibility at all
+        .accessibilityElement(children: .contain)
         .accessibilityIdentifier("officer.root")
     }
 
