@@ -13,16 +13,8 @@ struct PaymentRequestsView: View {
     /// the request a decision is about. Held across the moment the alert closes: it used to be a
     /// plain optional the alert cleared on dismissal, so «رفض الطلب» ran against nil and nothing
     /// happened at all (٢٦١)، و«تأكيد» كان بيقرا نفس الحالة الفاضية.
-    ///
-    /// One state for both decisions, presented by one alert: two chained .alert modifiers
-    /// presented the confirm alert after a «رفض» tap, and a section-hosted reject alert was
-    /// dropped when the list rebuilt under it (٢٦١).
-    private struct DecisionAsk: Identifiable {
-        let id = UUID()
-        let request: PaymentRequest
-        let approving: Bool
-    }
-    @State private var decisionAsk: DecisionAsk?
+    @State private var confirming = PendingDecision<PaymentRequest>()
+    @State private var rejecting = PendingDecision<PaymentRequest>()
     @State private var amountText = ""
     @State private var rejectNote = ""
     @State private var proof: String?
@@ -65,21 +57,24 @@ struct PaymentRequestsView: View {
                                     .foregroundColor(Theme.terra)
                                 Button("تأكيد") {
                                     amountText = Theme.number(request.amount)
-                                    decisionAsk = DecisionAsk(request: request, approving: true)
+                                    confirming.ask(request)
                                 }
                                 .font(.system(size: 12, weight: .semibold))
                                 .foregroundColor(Theme.green)
+                                .accessibilityIdentifier("payreq.confirm")
                                 Button("رفض") {
                                     rejectNote = ""
-                                    decisionAsk = DecisionAsk(request: request, approving: false)
+                                    rejecting.ask(request)
                                 }
                                 .font(.system(size: 12, weight: .semibold))
                                 .foregroundColor(Theme.red)
+                                .accessibilityIdentifier("payreq.reject")
                                 Spacer()
                             }
                             .disabled(busy)
                         }
                         .listRowBackground(Theme.card)
+                        .accessibilityIdentifier("preq.row.\(request.id)")
                     }
                 }
 
@@ -126,23 +121,32 @@ struct PaymentRequestsView: View {
         .task { await load() }
         .navigationTitle("طلبات السداد")
         .navigationBarTitleDisplayMode(.inline)
-        .alert("قرار على طلب السداد", isPresented: Binding(
-            get: { decisionAsk != nil },
-            set: { if !$0 { decisionAsk = nil } }
-        ), presenting: decisionAsk) { ask in
-            if ask.approving {
+        // قرار واحد في المرة: تنبيهين على نفس الشاشة بيتنافسوا على نفس المكان، واللي بيتعرض
+        // بيلغي التاني — فقرار كان بيقفل الشاشة بدل ما يسأل (٢٦١)
+        .alert(confirming.isAsking ? "المبلغ المؤكد (جنيه)" : "سبب الرفض (اختياري)",
+               isPresented: Binding(
+                get: { confirming.isAsking || rejecting.isAsking },
+                set: { if !$0 { confirming.cancel(); rejecting.cancel() } }
+               )) {
+            if confirming.isAsking {
                 TextField("المبلغ", text: $amountText).keyboardType(.decimalPad)
-                Button("تأكيد") { Task { await confirm(ask.request) } }
+                Button("تأكيد") {
+                    if let request = confirming.take() { Task { await confirm(request) } }
+                }
+                Button("إلغاء", role: .cancel) { confirming.cancel() }
             } else {
                 TextField("السبب", text: $rejectNote)
-                // the request rides in the presented item, so the decision cannot run against
-                // nil when the alert closes (٢٦١)
-                Button("رفض الطلب", role: .destructive) { Task { await reject(ask.request) } }
+                // the request is taken before the alert closes, otherwise the decision ran against
+                // nil and «رفض الطلب» did nothing (٢٦١)
+                Button("رفض الطلب", role: .destructive) {
+                    if let request = rejecting.take() { Task { await reject(request) } }
+                }
+                Button("إلغاء", role: .cancel) { rejecting.cancel() }
             }
-            Button("إلغاء", role: .cancel) { decisionAsk = nil }
-        } message: { ask in
-            Text(ask.approving ? confirmLine(ask.request)
-                               : "الرفض مش بيسجّل أي مبلغ، وبيوصل للضابط على حالته.")
+        } message: {
+            Text(confirming.isAsking
+                 ? confirmLine
+                 : "الرفض مش بيسجّل أي مبلغ، وبيوصل للضابط على حالته.")
         }
         .sheet(item: Binding(
             get: { proof.map { ProofBox(id: $0) } },
@@ -175,8 +179,9 @@ struct PaymentRequestsView: View {
     }
 
     /// The confirmation alert's line, worked out before the body so the body carries no lookups.
-    private func confirmLine(_ request: PaymentRequest) -> String {
-        "الطلب من " + name(request) + " بـ " + Theme.number(request.amount)
+    private var confirmLine: String {
+        guard let request = confirming.row else { return "" }
+        return "الطلب من " + name(request) + " بـ " + Theme.number(request.amount)
             + " جنيه. اكتب المبلغ اللي اتأكد فعلًا."
     }
 
@@ -215,7 +220,7 @@ struct PaymentRequestsView: View {
         let taken = NumberField.read(amountText).take("المبلغ المؤكد", .figure)
         guard let amount = taken.figure else {
             model.error = taken.sentence
-            decisionAsk = nil
+            confirming.cancel()
             return
         }
         busy = true

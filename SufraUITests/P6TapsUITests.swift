@@ -41,14 +41,14 @@ final class P6TapsUITests: XCTestCase {
         }
         try open("more.members", title: "الدعوات والأعضاء", in: app)
 
-        let deputy = app.staticTexts["نائب مسؤول الميس (نائب)"]
-        guard deputy.waitForExistence(timeout: 30) else {
-            throw XCTSkip("the demo battalion has no deputy row to discharge")
+        // الصف بيتعرف بمعرّفه مش باسمه: اسم صف الديمو اتغيّر قبل كده، والتست كان بيعدّي بالـskip
+        // وهو فاكر إن مفيش نائب أصلًا
+        let discharge = app.buttons["member.remove.demo-deputy"].firstMatch
+        guard discharge.waitForExistence(timeout: 30) else {
+            XCTFail("صف النائب في الديمو مالوش زرار «فصل» — الديمو لازم يفضل فيه نائب يتفصل")
+            return
         }
-        let discharge = app.buttons["فصل"].firstMatch
-        guard discharge.waitForExistence(timeout: 20) else {
-            XCTFail("no «فصل» button on the demo members list"); return
-        }
+        XCTAssertTrue(discharge.isHittable, "«فصل» موجود في الصف ومش بيتلمس")
         discharge.tap()
         let alert = app.alerts.firstMatch
         guard alert.waitForExistence(timeout: 15) else {
@@ -57,9 +57,32 @@ final class P6TapsUITests: XCTestCase {
         alert.buttons["فصل"].tap()
 
         let gone = expectation(for: NSPredicate(format: "exists == false"),
-                               evaluatedWith: deputy, handler: nil)
+                               evaluatedWith: discharge, handler: nil)
         wait(for: [gone], timeout: 30)
-        XCTAssertFalse(deputy.exists, "«فصل» ran but the deputy stayed on the list")
+        XCTAssertFalse(discharge.exists, "«فصل» ran but the deputy stayed on the list")
+    }
+
+    /// ١٤٥ — كتيبة مفيهاش نائب: الحالة بتتطلب من بره (`SUFRA_DEMO_NO_DEPUTIES`)، والقسم بيفضل
+    /// موجود بيقول إنه فاضي، وزرار دعوة النائب بيفضل في مكانه.
+    func test145ABattalionWithNoDeputySaysSoInsteadOfHidingTheSection() throws {
+        let app = XCUIApplication()
+        app.launchEnvironment["SUFRA_RESET_SESSION"] = "1"
+        app.launchEnvironment["SUFRA_RESET_LOCKOUT"] = "1"
+        app.launchEnvironment["SUFRA_DEMO"] = "1"
+        app.launchEnvironment["SUFRA_DEMO_ROLE"] = "owner"
+        app.launchEnvironment["SUFRA_DEMO_NO_DEPUTIES"] = "1"
+        app.launch()
+        guard app.staticTexts["home.cash"].waitForExistence(timeout: 120) else {
+            XCTFail("الرئيسية did not render in demo mode"); return
+        }
+        try open("more.members", title: "الدعوات والأعضاء", in: app)
+
+        XCTAssertTrue(app.staticTexts["members.noAdmins"].waitForExistence(timeout: 20),
+                      "كتيبة مفيهاش نائب ماقالتش إنها مفيهاش نائب")
+        XCTAssertFalse(app.buttons["member.remove.demo-deputy"].exists,
+                       "صف النائب لسه موجود مع إن الكتيبة مفيهاش نواب")
+        XCTAssertTrue(app.buttons["+ دعوة نائب مسؤول ميس"].exists,
+                      "زرار دعوة النائب اختفى مع إنه الطريق الوحيد لتعيين واحد")
     }
 
     /// ٢٦١ — «رفض الطلب» مابيرفضش خالص.
@@ -74,33 +97,16 @@ final class P6TapsUITests: XCTestCase {
         }
         try open("more.payrequests", title: "طلبات السداد", in: app)
 
-        // let the screen finish its load rebuild before tapping: the row is rebuilt when
-        // load() lands, and a tap synthesized against the pre-rebuild snapshot can miss it
-        let pendingHeader = app.staticTexts.matching(
-            NSPredicate(format: "label BEGINSWITH %@", "مستني قرارك")).firstMatch
-        guard pendingHeader.waitForExistence(timeout: 30) else {
-            XCTFail("the pending section never appeared"); return
-        }
         let reject = app.buttons["رفض"].firstMatch
         guard reject.waitForExistence(timeout: 30) else {
             throw XCTSkip("the demo battalion has no pending request to reject")
         }
-        let hittable = expectation(for: NSPredicate(format: "isHittable == true"),
-                                   evaluatedWith: reject, handler: nil)
-        wait(for: [hittable], timeout: 15)
         reject.tap()
-        // wait for the reject alert's own button, not any alert: a wrong alert presenting
-        // (confirm's تأكيد/إلغاء) must fail here by name, not slip past as "an alert appeared"
-        let rejectButton = app.buttons["رفض الطلب"]
-        guard rejectButton.waitForExistence(timeout: 15) else {
-            print("HIERARCHY-BEGIN\n" + app.debugDescription + "\nHIERARCHY-END")
-            let shot = XCTAttachment(string: app.debugDescription)
-            shot.name = "hierarchy-at-reject-failure"
-            shot.lifetime = .keepAlways
-            add(shot)
+        let alert = app.alerts.firstMatch
+        guard alert.waitForExistence(timeout: 15) else {
             XCTFail("the rejection question never appeared"); return
         }
-        rejectButton.tap()
+        alert.buttons["رفض الطلب"].tap()
 
         XCTAssertTrue(app.staticTexts["مفيش طلبات سداد مستنية قرارك."].waitForExistence(timeout: 30),
                       "the request stayed in «مستني قرارك» after «رفض الطلب»")

@@ -7,8 +7,8 @@ struct DesignedTabBar: View {
     @Binding var selection: RootTab
     /// the simple layout drops المخزون, the same way the tabs do
     let simple: Bool
-    /// tapping the open tab again: its stack returns to the root list
-    var onReselect: (RootTab) -> Void = { _ in }
+    /// الدوسة على التاب اللي هو مفتوح: الشاشة اللي جواه ترجع لأولها، مش تفضل زي ما هي
+    var onRetap: (RootTab) -> Void = { _ in }
 
     private struct Item: Identifiable {
         let tab: RootTab
@@ -51,7 +51,11 @@ struct DesignedTabBar: View {
     private func tab(_ item: Item) -> some View {
         let open = selection == item.tab
         return Button {
-            if open { onReselect(item.tab) } else { selection = item.tab }
+            if selection == item.tab {
+                onRetap(item.tab)
+            } else {
+                selection = item.tab
+            }
         } label: {
             VStack(spacing: 3) {
                 Image(systemName: item.icon)

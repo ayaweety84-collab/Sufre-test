@@ -182,6 +182,33 @@ enum InvitesEngine {
         return nil
     }
 
+    /// دعوة النائب مربوطة برقم ضابط من قايمة الضباط، زي دعوة الضابط بالظبط: مفيش دعوة نائب بلا
+    /// رقم، والرقم لازم يكون في سجل الضباط. الداتابيز بترفض دعوة نائب بلا رقم، فالشاشة ماتبعتش
+    /// واحدة وهي عارفة إنها هترفض.
+    static func deputyLinkProblem(_ ref: String, officerIDs: [String]) -> String? {
+        let trimmed = ref.trimmingCharacters(in: .whitespacesAndNewlines)
+        if trimmed.isEmpty { return "اختار الضابط اللي النائب هيتربط بيه." }
+        if !officerIDs.contains(trimmed) { return "الرقم ده مش في قايمة الضباط." }
+        return nil
+    }
+
+    /// سطر العضو: هو مربوط بأنهي ضابط. الرقم مابيتعرضش، الاسم بس. ولو الرقم مش في القايمة،
+    /// السطر بيقول كده — الربط المكسور باين أحسن من سطر فاضي.
+    static func linkedOfficerLabel(_ officerName: String?, hasRef: Bool) -> String? {
+        if !hasRef { return nil }
+        guard let name = officerName, !name.isEmpty else {
+            return "مربوط برقم مش في قايمة الضباط"
+        }
+        return "مربوط بضابط: " + name
+    }
+
+    /// سطر دعوة النائب: مين الضابط اللي هيتربط بيه. الدعوة القديمة اللي بلا رقم بتقول كده
+    /// بصراحة بدل ما تسيب سطر فاضي.
+    static func deputyLinkLabel(_ officerName: String?) -> String {
+        guard let name = officerName, !name.isEmpty else { return "مش مربوطة بضابط — تتلغي وتتعمل من جديد" }
+        return "مربوطة بضابط: " + name
+    }
+
     static func normaliseName(_ name: String) -> String {
         name.trimmingCharacters(in: .whitespacesAndNewlines)
             .split(whereSeparator: { $0.isWhitespace })
@@ -228,6 +255,7 @@ enum InvitesEngine {
         if text.contains("not_manager") { return "ده للمسؤول بس." }
         if text.contains("already") { return "الكود ده اتستخدم قبل كده." }
         if text.contains("expired") { return "الكود ده انتهت صلاحيته. اطلب كود جديد." }
+        if let line = officerLinkProblem(text) { return line }
         if let line = stillAttached(text) { return line }
         if text.contains("owner") {
             return dischargeProblem(actor: Authority.owner, role: "owner",
@@ -235,6 +263,45 @@ enum InvitesEngine {
                 ?? plainServerMessage(text)
         }
         return plainServerMessage(text)
+    }
+
+    /// رفضات الربط برقم الضابط: السيرفر بيبعت المفتاح وراه اسم أو نوع، والتطبيق بيقول السبب
+    /// بالعربي بدل ما يطبع المفتاح. الرسايل دي بتظهر للضابط اللي بيحاول ينضم وللمسؤول اللي بيصدر
+    /// دعوة، والاتنين محتاجين يعرفوا يعملوا إيه، مش اسم الخطأ.
+    static func officerLinkProblem(_ text: String) -> String? {
+        if let name = value(after: "officer_taken:", in: text) {
+            return "الرقم اللي في الدعوة متاخد على حساب تاني شغّال في الكتيبة"
+                + (name.isEmpty ? "" : " (" + name + ")")
+                + ". لازم الحساب القديم يتفصل الأول، وبعدها انضم بالكود."
+        }
+        if text.contains("officer_link_missing") {
+            return "الدعوة دي مش مربوطة برقم ضابط، ومش هتشتغل. اطلب من المسؤول كود جديد مربوط برقم."
+        }
+        if text.contains("officer_not_in_battalion") {
+            return "الرقم اللي في الدعوة مش في قايمة ضباط الكتيبة. اطلب من المسؤول كود جديد."
+        }
+        if text.contains("invite_needs_officer_ref") {
+            return "دعوة النائب لازم تكون مربوطة برقم ضابط من القايمة. اختار الضابط وأعد الإرسال."
+        }
+        if text.contains("battalion_invite_has_officer_ref") {
+            return "دعوة الكتيبة مش بتربط برقم ضابط. شيل الرقم وأعد الإرسال."
+        }
+        if text.contains("deputy_has_officer_ref") {
+            return "دعوة النائب مش بتربط برقم في النسخة القديمة. اطلب من المسؤول كود جديد."
+        }
+        if text.contains("officer_ref_duplicates") {
+            return "فيه رقم ضابط على أكتر من حساب في الكتيبة. المسؤول لازم يفصل الحساب الزيادة الأول."
+        }
+        return nil
+    }
+
+    /// القيمة اللي بعد مفتاح في رسالة السيرفر، لحد علامة اقتباس أو آخر النص.
+    static func value(after key: String, in text: String) -> String? {
+        guard let range = text.range(of: key) else { return nil }
+        let rest = text[range.upperBound...]
+        let body = rest.split(separator: "\"", maxSplits: 1, omittingEmptySubsequences: false).first
+            .map(String.init) ?? String(rest)
+        return body.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     /// `still_attached:<battalion>:<manager>:<phone>` — the caller is already an active member of a

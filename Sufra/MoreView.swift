@@ -25,7 +25,6 @@ enum MoreRoute: Hashable {
 
 struct MoreView: View {
     @EnvironmentObject var model: AppModel
-    @EnvironmentObject var router: TabRouter
 
     /// طريقة العرض: the simple layout keeps three rows here, the full one keeps them all.
     @AppStorage(AppMode.storeKey) private var simple = false
@@ -62,8 +61,6 @@ struct MoreView: View {
             .toolbarBackground(Theme.bg, for: .navigationBar)
             .toolbarBackground(.visible, for: .navigationBar)
         }
-        // re-tapping المزيد returns its stack to the root list
-        .onChange(of: router.morePop) { _ in path = [] }
     }
 
     /// The screen a route names. One place, so a row cannot open something the switch does not
@@ -289,7 +286,9 @@ struct MoreView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .contentShape(Rectangle())
         }
-        .buttonStyle(.plain)
+        // borderless: الكارت الواحد بيشيل صف فيه عشر زرار. صف واحد بأكتر من زرار plain بيخلي
+        // الصف ياخد اللمسة، و٤ صفوف من ٣١ كانت بتتداس ومابتنفتحش (ران #127)
+        .buttonStyle(.borderless)
         .accessibilityIdentifier(id)
     }
 

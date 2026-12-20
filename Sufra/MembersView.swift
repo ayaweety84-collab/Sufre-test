@@ -11,6 +11,9 @@ struct MembersView: View {
     @State private var loading = false
     @State private var busy = false
     @State private var deputyName = ""
+    /// الضابط اللي دعوة النائب هتتربط برقمه: الرقم بيتختار من القايمة وقت الإرسال، والداتابيز
+    /// بترفض دعوة نائب بلا رقم
+    @State private var deputyOfficerRef = ""
     /// the manager row a discharge is about. It is the row that was on screen, not a fresh
     /// lookup in `members`: a list that reloaded between the drawing and the tap used to turn
     /// the tap into nothing (١٨٦), and the alert used to clear this before the work read it (٢٦٠).
@@ -40,9 +43,9 @@ struct MembersView: View {
 
     private var officers: [Officer] { model.doc.officers }
     private var admins: [BattalionMember] { members.filter { $0.role != "officer" } }
-    /// deputies only: the empty note below is about having no deputy, and the owner himself is
-    /// always in `admins`, so counting him made the empty state unreachable (١٤٥)
-    private var deputies: [BattalionMember] { members.filter { $0.role == Authority.deputy } }
+    /// النواب لوحدهم. `admins` فيها المالك كمان، فبيفضل عندها صف على طول والفراغ اللي بيتكلم عنه
+    /// البند (كتيبة لسه مفيهاش نائب) ماكانش بيظهر خالص (١٤٥)
+    private var deputies: [BattalionMember] { members.filter { $0.role == "deputy" } }
     private var deputyInvites: [Invite] { invites.filter { $0.kind == "deputy" } }
 
     /// One row per officer on the roll, with the two lookups done once here so the row body stays
@@ -69,10 +72,15 @@ struct MembersView: View {
             let why = InvitesEngine.dischargeProblem(actor: myRole, role: member.role,
                                                      linkedOfficer: !member.officerRef.isEmpty,
                                                      found: true)
+            // الرقم اللي العضو مربوط بيه، بالاسم مش بالرقم. ده اللي بيخلي المسؤول شايف الربط
+            // بدل ما يخمّن، وبيبان لو الرقم مش في القايمة
+            let linkedName = officers.first { $0.id == member.officerRef }?.name
             return AdminMemberRow(id: member.userID,
                                   name: member.displayName,
                                   title: member.displayName + " ("
                                       + InvitesEngine.roleLabel(member.role) + ")",
+                                  linkedTo: InvitesEngine.linkedOfficerLabel(linkedName,
+                                                                             hasRef: !member.officerRef.isEmpty),
                                   removable: why == nil,
                                   why: why)
         }
@@ -104,6 +112,8 @@ struct MembersView: View {
                                          onInvite: { Task { await invite(row) } },
                                          onCopy: { copyCode(row) },
                                          onRevoke: { revoke(row.code) })
+                    // إصدار دعوة في الديمو مابيروحش لسيرفر، فالزرار بيسكت بدل ما يوعد بحاجة
+                    .disabled(isDemo)
                     .listRowBackground(Theme.card)
                 }
                 Text(InvitesEngine.expiryNote)
@@ -111,7 +121,6 @@ struct MembersView: View {
                     .foregroundColor(Theme.muted)
                     .listRowBackground(Theme.card)
             }
-            .disabled(isDemo)
 
 
             // ١٤٥ — القسم كان بيتشال بالكامل لما مفيش مسؤولين، فزرار «+ دعوة نائب مسؤول ميس»
@@ -133,6 +142,10 @@ struct MembersView: View {
                         VStack(alignment: .leading, spacing: 4) {
                             Text("دعوة نائب: " + invite.displayName)
                                 .font(.system(size: 13)).foregroundColor(Theme.label)
+                            // النائب مربوط بضابط: الاسم بيتقال هنا، والرقم مابيتعرضش على الشاشة
+                            Text(InvitesEngine.deputyLinkLabel(officers.first { $0.id == invite.officerRef }?.name))
+                                .font(.system(size: 11)).foregroundColor(Theme.muted)
+                                .accessibilityIdentifier("members.deputyLink")
                             HStack(spacing: 12) {
                                 Text(InvitesEngine.display(invite.code))
                                     .font(.system(size: 12)).foregroundColor(Theme.muted)
@@ -140,23 +153,31 @@ struct MembersView: View {
                                 Button("انسخ") { copy(InvitesEngine.normalise(invite.code)) }
                                     .font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.terra)
                                 Button("إلغاء") { revoke(invite.code) }
+                                    .accessibilityIdentifier("members.revoke")
                                     .font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.red)
                             }
                         }
                         .listRowBackground(Theme.card)
                     }
                     if isOwner {
-                        Group {
-                            FieldRow(label: "اسم النائب", text: $deputyName)
-                                .listRowBackground(Theme.card)
-                            Button("+ دعوة نائب مسؤول ميس") {
-                                Task { await inviteDeputy() }
+                        Picker("النائب مربوط بضابط", selection: $deputyOfficerRef) {
+                            Text("اختار ضابط").tag("")
+                            ForEach(officers, id: \.id) { o in
+                                Text(o.name).tag(o.id)
                             }
-                            .font(.system(size: 13, weight: .semibold)).foregroundColor(Theme.terra)
-                            .disabled(busy || deputyName.trimmingCharacters(in: .whitespaces).isEmpty)
-                            .listRowBackground(Theme.card)
                         }
-                        .disabled(isDemo)
+                        .accessibilityIdentifier("members.deputyOfficer")
+                        .listRowBackground(Theme.card)
+                        FieldRow(label: "اسم النائب", text: $deputyName)
+                            .listRowBackground(Theme.card)
+                        Button("+ دعوة نائب مسؤول ميس") {
+                            Task { await inviteDeputy() }
+                        }
+                        .font(.system(size: 13, weight: .semibold)).foregroundColor(Theme.terra)
+                        .disabled(isDemo || busy
+                                  || deputyName.trimmingCharacters(in: .whitespaces).isEmpty
+                                  || deputyOfficerRef.isEmpty)
+                        .listRowBackground(Theme.card)
                     }
                 }
 
@@ -171,7 +192,7 @@ struct MembersView: View {
                     }
                     Button("اصدر كود استرجاع") { Task { await issueRecovery() } }
                         .font(.system(size: 13, weight: .semibold)).foregroundColor(Theme.terra)
-                        .disabled(busy || recoveryFor.isEmpty)
+                        .disabled(isDemo || busy || recoveryFor.isEmpty)
                     if !recoveryNote.isEmpty {
                         Text(recoveryNote).font(.system(size: 12)).foregroundColor(Theme.terra)
                     }
@@ -189,7 +210,6 @@ struct MembersView: View {
                     }
                 }
                 .listRowBackground(Theme.card)
-                .disabled(isDemo)
             }
 
             if !note.isEmpty {
@@ -213,12 +233,11 @@ struct MembersView: View {
 
             if admin {
                 adminSection
-                    .disabled(isDemo)
             }
         }
-        // demo: the invite-issuing controls stay inert (they send to a server that is not there),
-        // but the member rows stay live — discharging in the demo only edits the demo's own list
-        // (AppModelInvites.demoDischarged), so «فصل» has to work here or it looks dead (٢٦٠)
+        // الديمو مابيبعتش دعوات ولا أكواد استرجاع، لكن الصفوف بتعمل شغلها: «فصل» بيفصل فعلاً من
+        // قايمة الديمو، وإلغاء الدعوة بيشيلها. الشاشة كلها كانت مقفولة، فالصف اللي بيتداس وكان
+        // المفروض يتغير ماكانش بيتغير خالص — والزرار الشغال والزرار الميت كانوا بيبانوا زي بعض (٢٦٠)
         .refreshable { await load() }
         .task { await load() }
         .navigationTitle("الدعوات والأعضاء")
@@ -360,10 +379,18 @@ struct MembersView: View {
             note = problem
             return
         }
-        if let problem = await model.createInvite(kind: "deputy", officerRef: nil, name: name) {
+        // الرقم اللي النائب هيتنسب له: لازم يكون في قايمة الضباط، ومفيش إرسال بلا رقم
+        if let problem = InvitesEngine.deputyLinkProblem(deputyOfficerRef,
+                                                         officerIDs: officers.map(\.id)) {
+            note = problem
+            return
+        }
+        if let problem = await model.createInvite(kind: "deputy", officerRef: deputyOfficerRef,
+                                                  name: name) {
             note = problem
         } else {
             deputyName = ""
+            deputyOfficerRef = ""
         }
         await load()
     }
@@ -493,6 +520,8 @@ struct AdminMemberRow: Identifiable {
     let id: String
     let name: String
     let title: String
+    /// الضابط اللي العضو مربوط بيه، بالاسم. `nil` معناه مفيش رقم أصلًا
+    let linkedTo: String?
     let removable: Bool
     let why: String?
 }
@@ -503,13 +532,22 @@ struct AdminMemberRowView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 3) {
+            if let linked = row.linkedTo {
+                Text(linked)
+                    .font(.system(size: 11))
+                    .foregroundColor(Theme.muted)
+                    .accessibilityIdentifier("members.linkedOfficer")
+            }
             HStack {
                 Text(row.title).font(.system(size: 13)).foregroundColor(Theme.label)
                 Spacer()
-                if row.removable {
+                // صف عنده سبب (صاحب الكتيبة، أو حساب مربوط) مابيعرضش زرار خالص: زر شكله شغال
+                // ومابيعملش حاجة أسوأ من مفيش زر
+                if row.removable && row.why == nil {
                     Button("فصل", action: onRemove)
                         .font(.system(size: 12, weight: .semibold))
                         .foregroundColor(Theme.red)
+                        .accessibilityIdentifier("member.remove.\(row.id)")
                 }
             }
             if let why = row.why {

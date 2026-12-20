@@ -129,6 +129,65 @@ final class InvitesEngineTests: XCTestCase {
         XCTAssertEqual(InvitesEngine.adminState(usedAt: nil, expiresAt: "مش تاريخ", now: now), "متاح")
     }
 
+    /// رفضات الربط برقم الضابط: المفتاح مابيوصلش للشاشة، والجملة بتقول يعمل إيه.
+    func testTheOfficerLinkRefusalsAreSaidInArabic() {
+        let taken = InvitesEngine.teamMessage("{\"message\":\"officer_taken:محمود\"}")
+        XCTAssertFalse(taken.contains("officer_taken"), "مفتاح السيرفر مابيتطبعش على الشاشة")
+        XCTAssertTrue(taken.contains("محمود"), "الاسم اللي السيرفر بعته بيتقال في الجملة")
+        XCTAssertTrue(taken.contains("يتفصل"), "الجملة بتقول يعمل إيه: يفصل الحساب القديم الأول")
+
+        // كل كود، والكلمة اللي لازم تكون في الجملة اللي بتظهر مكانه
+        let cases: [(String, String)] = [
+            ("officer_link_missing:officer", "مربوطة"),
+            ("officer_not_in_battalion:o9", "قايمة ضباط"),
+            ("invite_needs_officer_ref:deputy", "دعوة النائب"),
+            ("battalion_invite_has_officer_ref", "دعوة الكتيبة"),
+            ("deputy_has_officer_ref", "دعوة النائب"),
+            ("officer_ref_duplicates:2", "أكتر من حساب"),
+        ]
+        for (key, mustSay) in cases {
+            let line = InvitesEngine.teamMessage("{\"message\":\"" + key + "\"}")
+            let raw = key.split(separator: ":").first.map(String.init) ?? key
+            XCTAssertFalse(line.contains(raw), "المفتاح فضل في الجملة: " + line)
+            XCTAssertTrue(line.contains(mustSay),
+                          "الجملة مابتقولش «" + mustSay + "»: " + line)
+        }
+    }
+
+    /// دعوة النائب مربوطة برقم ضابط من القايمة: مفيش إرسال بلا رقم، والرقم لازم يكون موجود.
+    /// الداتابيز بترفض دعوة نائب بلا رقم، فالرفض هنا بيقول السبب قبل ما الطلب يروح.
+    func testADeputyInviteNeedsAnOfficerFromTheRoll() {
+        let ids = ["o1", "o2"]
+        XCTAssertNil(InvitesEngine.deputyLinkProblem("o2", officerIDs: ids))
+        XCTAssertEqual(InvitesEngine.deputyLinkProblem("", officerIDs: ids),
+                       "اختار الضابط اللي النائب هيتربط بيه.")
+        XCTAssertEqual(InvitesEngine.deputyLinkProblem("   ", officerIDs: ids),
+                       "اختار الضابط اللي النائب هيتربط بيه.")
+        XCTAssertEqual(InvitesEngine.deputyLinkProblem("o9", officerIDs: ids),
+                       "الرقم ده مش في قايمة الضباط.")
+        XCTAssertEqual(InvitesEngine.deputyLinkProblem("o1", officerIDs: []),
+                       "الرقم ده مش في قايمة الضباط.",
+                       "كتيبة مفيهاش ضباط: مفيش رقم يتربط بيه النائب")
+    }
+
+    /// سطر العضو: مربوط بأنهي ضابط، والرقم المكسور بيبان، واللي بلا رقم مالوش سطر.
+    func testTheMemberRowNamesItsOfficerOrSaysTheLinkIsBroken() {
+        XCTAssertEqual(InvitesEngine.linkedOfficerLabel("محمود", hasRef: true), "مربوط بضابط: محمود")
+        XCTAssertEqual(InvitesEngine.linkedOfficerLabel(nil, hasRef: true),
+                       "مربوط برقم مش في قايمة الضباط")
+        XCTAssertNil(InvitesEngine.linkedOfficerLabel(nil, hasRef: false),
+                     "عضو بلا رقم مالوش سطر — مش سطر فاضي")
+    }
+
+    /// سطر الدعوة بيقول الضابط، والدعوة القديمة اللي بلا رقم بتقول إنها بلا رقم.
+    func testTheDeputyRowNamesItsOfficer() {
+        XCTAssertEqual(InvitesEngine.deputyLinkLabel("محمود"), "مربوطة بضابط: محمود")
+        XCTAssertEqual(InvitesEngine.deputyLinkLabel(nil),
+                       "مش مربوطة بضابط — تتلغي وتتعمل من جديد")
+        XCTAssertEqual(InvitesEngine.deputyLinkLabel(""),
+                       "مش مربوطة بضابط — تتلغي وتتعمل من جديد")
+    }
+
     func testTheRolesAreNamedTheWebAppsWay() {
         XCTAssertEqual(InvitesEngine.roleLabel("owner"), "مالك")
         XCTAssertEqual(InvitesEngine.roleLabel("deputy"), "نائب")

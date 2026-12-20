@@ -11,7 +11,6 @@ enum HomeRoute: Hashable {
 
 struct HomeView: View {
     @EnvironmentObject var model: AppModel
-    @EnvironmentObject var router: TabRouter
 
     @State private var mealType = "l"
 
@@ -59,8 +58,6 @@ struct HomeView: View {
         NavigationStack(path: $path) {
             content(snap)
         }
-        // re-tapping الرئيسية returns its stack to the root list
-        .onChange(of: router.homePop) { _ in path = [] }
     }
 
     /// Everything الرئيسية draws, inside the stack the shortcut tiles push onto.
@@ -404,7 +401,8 @@ struct HomeView: View {
             // the tile's label line opening nothing while a tap 16 points higher opened the screen
             .contentShape(Capsule())
         }
-        .buttonStyle(.plain)
+        // نفس سبب المربعات التانية: صف واحد، أكتر من زرار، borderless
+        .buttonStyle(.borderless)
     }
 
     /// A tile that opens a screen: white, maroon text, the same circle. The tap writes one route
@@ -428,7 +426,9 @@ struct HomeView: View {
             .overlay(Capsule().stroke(Theme.hairline, lineWidth: 1))
             .contentShape(Capsule())
         }
-        .buttonStyle(.plain)
+        // borderless مش plain: صف واحد فيه أكتر من زرار plain بيخلي الصف نفسه ياخد اللمسة،
+        // فالزرار يبان hittable ومابيعملش حاجة (٢٥٩/٢٦٢)
+        .buttonStyle(.borderless)
         .accessibilityIdentifier(id)
     }
 
@@ -446,7 +446,10 @@ struct HomeView: View {
         case .trash: TrashView()
         case .tour: TourView()
         case .monitor: MonitorView()
-        case .priceHistory: PriceHistoryView()
+        // The list itself, not the sheet's wrapper: `PriceHistoryView` brings its own
+        // `NavigationStack` for the sheet, and a push that carries a second stack loses the back
+        // button. `PriceHistoryList` is the screen; the wrapper is only for showing it in a sheet.
+        case .priceHistory: PriceHistoryList()
         }
     }
 

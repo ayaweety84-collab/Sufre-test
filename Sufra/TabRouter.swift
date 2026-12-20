@@ -6,17 +6,16 @@ import SwiftUI
 final class TabRouter: ObservableObject {
     @Published var tab: RootTab = .home
 
-    /// Re-tap pop-to-root counters for the path-owned stacks (الرئيسية/المزيد). Tapping the open
-    /// tab again returns its stack to the root list (decision 2026-12-20); the counter is the
-    /// signal, because assigning the same tab value publishes nothing.
-    @Published var homePop = 0
-    @Published var morePop = 0
+    /// تاب بيتداس وهو مفتوح معناه «رجّعني لأول الشاشة»، مش «ما تعملش حاجة»: الرقم بتاع التاب
+    /// بيتزوّد، والشاشة اللي شايلاه بتتبني من الجذر تاني (`RootView`). الشريط المرسوم بيقول
+    /// للتاب إنه مفتوح، فالسكوت على الدوسة التانية كان بيقرا كإن الزرار بايظ.
+    @Published private(set) var resets: [RootTab: Int] = [:]
 
-    func reselect(_ tab: RootTab) {
-        switch tab {
-        case .home: homePop += 1
-        case .more: morePop += 1
-        default: break
-        }
+    func retap(_ tab: RootTab) {
+        resets[tab, default: 0] += 1
     }
+
+    /// اللي الشاشة بتقراه عشان تبني نفسها من الجذر: بيبدأ من صفر وبيزيد مع كل دوسة على تاب مفتوح.
+    func resetCount(_ tab: RootTab) -> Int { resets[tab] ?? 0 }
 }
+

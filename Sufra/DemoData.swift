@@ -1,5 +1,7 @@
 import Foundation
+#if canImport(UIKit)
 import UIKit
+#endif
 
 /// Sample battalion used only for screenshots and for anyone opening the app in
 /// demo mode. It never talks to the server: every write is ignored.
@@ -43,7 +45,7 @@ enum DemoData {
         {"id":"b3","item":"صابون","unit":"قطعه","qty":5,"total":100,"paid":100,"k":"m","cu":"محمود","p":3,"d":"2026-12-02","by":"طاهر","ph":["phdemo1"]},
         {"id":"b4","item":"خضار","unit":"كيلو","qty":12,"total":340,"paid":340,"who":"تاجر الخضار","p":3,"d":"2026-12-14","by":"طاهر"}
       ],
-      "sp": [{"id":"sp1","who":"مورد الأرز","a":200,"d":"2026-12-15","p":3,"at":1797331200000}],
+      "sp": [{"who":"مورد الأرز","a":200,"d":"2026-12-15","p":3,"at":1797331200000}],
       "cl": [{"k":"adv","who":"محمود","a":120,"d":"2026-12-15","p":3,"by":"طاهر","note":"عهدة مشتريات","at":1797314700000},
              {"k":"ret","who":"سيد","a":60,"d":"2026-12-15","p":3,"at":1797336600000},
              {"k":"tr","who":"محمود","to":"سيد","a":30,"d":"2026-12-14","p":3}],
@@ -82,6 +84,29 @@ enum DemoData {
     }
     """
 
+    /// The invite the members screen shows: an empty section is not a tested section. Decoded from
+    /// the same shape the server sends; nothing is sent, and a demo session never leaves the device.
+    ///
+    /// Every name says «ديمو» on purpose: a row that looked like a real man would be read as one on
+    /// a screenshot.
+    static let invites = """
+    [{"code":"DEMO-DEPUTY-1","kind":"deputy","officer_ref":"","display_name":"نائب ديمو"}]
+    """
+
+    static var memberRows: [BattalionMember] { members }
+    static var paymentRequestRows: [PaymentRequest] { paymentRequests }
+    static var inviteRows: [Invite] { hidesDeputies ? [] : decoded(invites) }
+
+    /// كتيبة مفيهاش نائب: الحالة دي بند (١٤٥)، وبتتطلب من بره في بناء الاختبار بدل ما تتفلتر
+    /// من غير ما حد يشوفها. في بناء حقيقي المتغيّر مش موجود، فالديمو زي ما هو.
+    static var hidesDeputies: Bool {
+        ProcessInfo.processInfo.environment["SUFRA_DEMO_NO_DEPUTIES"] == "1"
+    }
+
+    private static func decoded<T: Decodable>(_ json: String) -> [T] {
+        (try? JSONDecoder().decode([T].self, from: Data(json.utf8))) ?? []
+    }
+
     static func doc() -> BattalionData {
         (try? JSONDecoder().decode(BattalionData.self, from: Data(document.utf8))) ?? BattalionData()
     }
@@ -110,19 +135,28 @@ enum DemoData {
     /// row «فصل» acts on, so the demo has something real to remove — a list that never changes makes
     /// a working button and a dead one look exactly alike (٢٦٠).
     static let membersJSON = """
-    [{"user_id":"demo-user","role":"owner","display_name":"طاهر","officer_ref":""},
-     {"user_id":"demo-deputy","role":"deputy","display_name":"نائب مسؤول الميس","officer_ref":""}]
+    [{"user_id":"demo-owner","role":"owner","display_name":"مدير ديمو","officer_ref":""},
+     {"user_id":"demo-deputy","role":"deputy","display_name":"نائب ديمو","officer_ref":""},
+     {"user_id":"demo-officer","role":"officer","display_name":"ضابط ديمو","officer_ref":"o1"}]
     """
 
     static var members: [BattalionMember] {
-        (try? JSONDecoder().decode([BattalionMember].self, from: Data(membersJSON.utf8))) ?? []
+        let all = (try? JSONDecoder().decode([BattalionMember].self,
+                                              from: Data(membersJSON.utf8))) ?? []
+        return hidesDeputies ? all.filter { $0.role != "deputy" } : all
     }
 
     /// One request waiting on the manager's decision, so «رفض الطلب» has a row to act on and the
     /// screen can show it leaving «مستني قرارك» (٢٦١).
     static let paymentRequestsJSON = """
-    [{"id":9001,"user_id":"demo-officer","officer_ref":"o2","officer_name":"سيد","amount":250,
-      "note":"تحويل من البنك","status":"pending","created_at":"2026-12-15T09:00:00Z"}]
+    [{"id":9001,"user_id":"demo-officer","officer_ref":"o1","officer_name":"ضابط ديمو",
+      "amount":100,"note":"طلب ديمو مستني قرارك","status":"pending",
+      "created_at":"2026-12-14T09:00:00Z","decided_at":null,"decided_by":null,
+      "confirmed_amount":null,"decision_note":""},
+     {"id":9002,"user_id":"demo-officer","officer_ref":"o1","officer_name":"ضابط ديمو",
+      "amount":60,"note":"طلب ديمو اتأكد","status":"confirmed",
+      "created_at":"2026-12-10T09:00:00Z","decided_at":"2026-12-10T10:00:00Z",
+      "decided_by":"مدير ديمو","confirmed_amount":60,"decision_note":""}]
     """
 
     static var paymentRequests: [PaymentRequest] {
@@ -135,6 +169,7 @@ enum DemoData {
         return try? JSONDecoder().decode(Member.self, from: Data(json.utf8))
     }
 
+    #if canImport(UIKit)
     /// A small receipt picture, drawn at runtime so the screenshots show a real
     /// photo instead of an empty box. Stored where the app keeps its receipts.
     static func seedReceipt(id: String) {
@@ -158,4 +193,5 @@ enum DemoData {
             PhotoStore.cache(jpeg, id: id)
         }
     }
+    #endif
 }

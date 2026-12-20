@@ -24,16 +24,9 @@ final class HandoverUITests: XCTestCase {
     /// ١) بعد التسليم: شاشة الضابط، ومفيش تاب الرئيسية، والجملة اللي بتقول اللي حصل ظاهرة.
     func testTheOwnerWhoHandsOverLandsOnTheOfficersScreens() {
         let app = launch(handedOver: true)
-        let officerShown = app.otherElements["officer.root"].waitForExistence(timeout: 25)
-            || app.buttons["officer.signout"].waitForExistence(timeout: 5)
-        if !officerShown {
-            print("HIERARCHY-BEGIN\n" + app.debugDescription + "\nHIERARCHY-END")
-            let shot = XCTAttachment(string: app.debugDescription)
-            shot.name = "hierarchy-at-handover-failure"
-            shot.lifetime = .keepAlways
-            add(shot)
-        }
-        XCTAssertTrue(officerShown, "شاشة الضابط مش ظاهرة بعد التسليم")
+        XCTAssertTrue(app.otherElements["officer.root"].waitForExistence(timeout: 25)
+                      || app.buttons["officer.signout"].waitForExistence(timeout: 5),
+                      "شاشة الضابط مش ظاهرة بعد التسليم")
         XCTAssertFalse(app.staticTexts["الرئيسية"].exists,
                        "اللي سلّم لسه شايف تاب الرئيسية — دي شاشة مدير")
         XCTAssertTrue(app.staticTexts[HandoverDoneText.notice].waitForExistence(timeout: 10)
@@ -51,5 +44,5 @@ final class HandoverUITests: XCTestCase {
 
 /// نفس جملة `Handover.doneNotice`، مكتوبة هنا لأن ملفات التطبيق مش متاحة للتست بتاع الشاشة.
 enum HandoverDoneText {
-    static let notice = "الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي ضابط."
+    static let notice = "الميس اتسلّم، والمسؤولية بقت على اللي استلم. انت دلوقتي ضابط عادي، والنواب زي ما هما."
 }

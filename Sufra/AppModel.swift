@@ -1,15 +1,6 @@
 import Foundation
 import Combine
 
-struct Session: Codable {
-    var access: String
-    var refresh: String
-    var uid: String
-    var email: String
-    var exp: Date
-
-    var needsRefresh: Bool { exp.timeIntervalSinceNow < 60 }
-}
 
 @MainActor
 final class AppModel: ObservableObject {
@@ -34,6 +25,8 @@ final class AppModel: ObservableObject {
     /// screens' own lists change after a discharge or a decision — a demo where the row stays put
     /// cannot tell a working button from a dead one (٢٦٠، ٢٦١).
     @Published var demoDischarged: Set<String> = []
+    /// الدعوات اللي اتلغت في الديمو: القايمة اللي الشاشة بتقراها هي اللي لازم تتغير
+    @Published var demoRevokedInvites: Set<String> = []
     @Published var demoDecided: [Int: String] = [:]
 
     @Published var member: Member?
@@ -73,10 +66,9 @@ final class AppModel: ObservableObject {
             // a deleted account lands in. It goes through the same `memberGone()` the real path
             // calls, so a UI test can prove the join screen carries none of the old figures.
             if demoEnv["SUFRA_DEMO_ABSENT"] == "1" { memberGone() }
-            // The owner has just handed the Mays over: the row comes back as a normal officer
-            // (decision 117), the way the server's own answer leaves it. It goes through the same
-            // `handOver` the screen calls, so a UI test can prove the gate moves him off the
-            // manager's screens with no relaunch.
+            // The owner has just handed the Mays over: the row comes back as deputy, the way the
+            // server's own answer leaves it. It goes through the same `handOver` the screen calls,
+            // so a UI test can prove the gate moves him off the manager's screens with no relaunch.
             if demoEnv["SUFRA_DEMO_HANDOVER"] == "1" {
                 _ = await handOver(rawDoc, to: session?.uid ?? "demo-user")
             }
@@ -134,6 +126,11 @@ final class AppModel: ObservableObject {
                           email: "demo@sufra.app",
                           exp: Date().addingTimeInterval(86_400))
         member = DemoData.member(role: role, discharged: discharged)
+        // حساب ضابط مش مربوط بصف في الكتيبة: الحالة اللي ليها فرع تاني في صفحته (١١٧)
+        if ProcessInfo.processInfo.environment["SUFRA_DEMO_UNLINKED"] == "1", let m = member {
+            member = Member(role: m.role, displayName: m.displayName, battalionID: m.battalionID,
+                            battalionName: m.battalionName, officerRef: nil, status: m.status)
+        }
         memberState = .loaded
         battalionID = DemoData.battalionID
         doc = DemoData.doc()
@@ -141,6 +138,7 @@ final class AppModel: ObservableObject {
         stock = StockEngine.compute(doc)
         today = DemoData.today
         demoDischarged = []
+        demoRevokedInvites = []
         demoDecided = [:]
         version = 1
         error = nil
@@ -1149,29 +1147,3 @@ final class AppModel: ObservableObject {
     }
 }
 
-#if DEBUG
-/// The opening the demo writes, kept apart from the writing so a test can hold it against the
-/// arithmetic the opening screen does for the same figures.
-///
-/// The three figures come from the same engines the screen's card reads — the drawer, the stock and
-/// the gas — and the equity is that card's own difference for them. Demo only.
-enum DemoBooks {
-    static func opening(_ doc: BattalionData) -> [String: Any] {
-        let cashValue = rd(FinanceEngine.cash(doc))
-        let stockValue = rd(StockEngine.compute(doc).totalValue)
-        let gasValue = rd(BalanceEngine.gasBalance(doc))
-        let equity = rd(OpeningMath.gap(exists: cashValue + stockValue + gasValue,
-                                        onPeople: 0, lost: 0,
-                                        intoMays: rd(FinanceEngine.depositsCash(doc)),
-                                        supplierDebt: 0))
-        return ["open": true,
-                "cash": cashValue,
-                "stock": stockValue,
-                "gas": gasValue,
-                "equity": equity,
-                "openedAt": Date().timeIntervalSince1970 * 1000]
-    }
-
-    static func rd(_ x: Double) -> Double { (x * 100).rounded() / 100 }
-}
-#endif

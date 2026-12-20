@@ -48,10 +48,7 @@ final class P6SilentButtonsUITests: XCTestCase {
             throw XCTSkip("the demo battalion has nobody to settle")
         }
         first.tap()
-        // the gate sentence names the box and shows the shape («اكتب المبلغ الأول، زي ١٢٣٤.٥»);
-        // the assertion is that the screen says what it waits for, not the sentence's tail
-        let waiting = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "اكتب المبلغ الأول")).firstMatch
-        XCTAssertTrue(waiting.waitForExistence(timeout: 15),
+        XCTAssertTrue(app.staticTexts["اكتب المبلغ الأول."].waitForExistence(timeout: 15),
                       "«سدّد» سكتت بدل ما تقول إنها مستنية مبلغ")
     }
 
@@ -83,11 +80,13 @@ final class P6SilentButtonsUITests: XCTestCase {
         let app = try launch()
         try open("more.closing", title: "التقفيل", in: app)
         let record = app.buttons["سجّل عجز الجرد لو في فرق"]
-        // the button sits deep in a long list; rows realise as they scroll into view, so
-        // bring it on screen before deciding it is not there
-        for _ in 0..<8 where !record.exists { app.swipeUp() }
+        // الزرار تحت الطية في ليستة تقفيل اليوم: الليستة بترسم اللي بيبان بس، فلازم نسكرول
+        // قبل ما نقول إنه مش موجود
+        for _ in 0..<8 where !(record.exists && record.isHittable) {
+            app.swipeUp()
+        }
         guard record.waitForExistence(timeout: 30) else {
-            XCTFail("«سجّل عجز الجرد» is not on التقفيل in this build"); return
+            XCTFail("«سجّل عجز الجرد» is not on التقفيل even after scrolling"); return
         }
         XCTAssertTrue(app.staticTexts["اكتب العدّ الأول."].waitForExistence(timeout: 15),
                       "«سجّل عجز الجرد» سكت بدل ما يقول إنه مستني العدّ")

@@ -47,12 +47,7 @@ extension AppModel {
     func battalionMembers() async -> [BattalionMember]? {
         guard let s = session else { return [] }
         if s.access == "demo" {
-            // SUFRA_DEMO_NO_DEPUTIES=1: a battalion with no deputy yet, so the empty «المسؤولون»
-            // state can be exercised (١٤٥); the default demo keeps its deputy for «فصل» (٢٦٠)
-            let noDeputies = ProcessInfo.processInfo.environment["SUFRA_DEMO_NO_DEPUTIES"] == "1"
-            return DemoData.members.filter {
-                !demoDischarged.contains($0.userID) && !(noDeputies && $0.role == Authority.deputy)
-            }
+            return DemoData.members.filter { !demoDischarged.contains($0.userID) }
         }
         guard let data = try? await sendTeam(
             path: "/rest/v1/members?select=user_id,role,display_name,officer_ref,status",
@@ -62,7 +57,11 @@ extension AppModel {
 
     /// The invites that are still open: unused and not expired, which is what the web app shows.
     func openInvites() async -> [Invite] {
-        guard let s = session, s.access != "demo" else { return [] }
+        guard let s = session else { return [] }
+        // The demo's own invite: an empty section is not a section he can look at.
+        if s.access == "demo" {
+            return DemoData.inviteRows.filter { !demoRevokedInvites.contains($0.code) }
+        }
         let now = ISO8601DateFormatter().string(from: Date())
         let path = "/rest/v1/invites?select=code,kind,officer_ref,display_name"
             + "&used_at=is.null&expires_at=gt." + now
@@ -91,7 +90,11 @@ extension AppModel {
     func revokeInvite(_ code: String) async -> Bool {
         guard let s = session else { return false }
         error = nil
-        if s.access == "demo" { return true }
+        if s.access == "demo" {
+            // الدعوة لازم تمشي من القايمة اللي الشاشة بتقراها، وإلا الزرار بيسيب الصف زي ما هو (٢٦٠)
+            demoRevokedInvites.insert(InvitesEngine.normalise(code))
+            return true
+        }
         do {
             _ = try await sendTeam(path: "/rest/v1/rpc/revoke_invite", method: "POST",
                                    body: ["p_code": code], token: s.access)

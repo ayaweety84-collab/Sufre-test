@@ -1,3 +1,10 @@
+Sufra/DemoData.swift
+Sufra/StatementEngine.swift
+Sufra/DemoBooks.swift
+Sufra/Session.swift
+Sufra/PurchaseDeleteGuard.swift
+Sufra/SuggestRules.swift
+Sufra/SpendEngine.swift
 Sufra/AccountColumns.swift
 Sufra/AccountDeletion.swift
 Sufra/ActionReply.swift
@@ -22,6 +29,7 @@ Sufra/Config.swift
 Sufra/CountRecord.swift
 Sufra/DailyCloseEngine.swift
 Sufra/DayPick.swift
+Sufra/DayText.swift
 Sufra/DeficitSplit.swift
 Sufra/DemoSamples.swift
 Sufra/DeviceCheckFigures.swift
@@ -37,6 +45,7 @@ Sufra/GasEngine.swift
 Sufra/GasGuard.swift
 Sufra/GasReminderEngine.swift
 Sufra/GasSource.swift
+Sufra/Handover.swift
 Sufra/HandoverEngine.swift
 Sufra/HandoverRules.swift
 Sufra/HomeEngine.swift
@@ -83,6 +92,7 @@ Sufra/SaveRefusal.swift
 Sufra/SentenceParser.swift
 Sufra/SessionVerdict.swift
 Sufra/SettingsEdit.swift
+Sufra/SettleEngine.swift
 Sufra/SettleRecord.swift
 Sufra/Severity.swift
 Sufra/SignInRules.swift
@@ -143,6 +153,7 @@ SufraTests/GasGuardTests.swift
 SufraTests/GasReminderTests.swift
 SufraTests/GasSourceTests.swift
 SufraTests/HandoverRulesTests.swift
+SufraTests/HandoverTests.swift
 SufraTests/HomeEngineTests.swift
 SufraTests/InvitesEngineTests.swift
 SufraTests/IssueEditTests.swift
@@ -246,5 +257,6 @@ SufraTests/TemplateEngineTests.swift
 SufraTests/TourTests.swift
 SufraTests/UnitsListTests.swift
 SufraTests/WriteGateTests.swift
-Sufra/Handover.swift
-SufraTests/HandoverTests.swift
+
+Sufra/OpeningCorrection.swift
+SufraTests/OpeningCorrectionTests.swift
