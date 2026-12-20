@@ -11,8 +11,8 @@
         "platform" : "iOS Simulator"
       },
       "expectedFailures" : 0,
-      "failedTests" : 7,
-      "passedTests" : 37,
+      "failedTests" : 2,
+      "passedTests" : 42,
       "skippedTests" : 3,
       "testPlanConfiguration" : {
         "configurationId" : "1",
@@ -22,63 +22,23 @@
   ],
   "environmentDescription" : "Sufra · Built with macOS 15.8.3",
   "expectedFailures" : 0,
-  "failedTests" : 7,
-  "finishTime" : 1797740723.883,
-  "passedTests" : 37,
+  "failedTests" : 2,
+  "finishTime" : 1797742551.741,
+  "passedTests" : 42,
   "result" : "Failed",
   "skippedTests" : 3,
-  "startTime" : 1797739168.024,
+  "startTime" : 1797741109.325,
   "statistics" : [
 
   ],
   "testFailures" : [
     {
-      "failureText" : "failed - more.opening was tapped but «رصيد البداية» did not open",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 36,
-      "testIdentifierString" : "P6SilentButtonsUITests/test166AddingStockWaitsForAName()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6SilentButtonsUITests/test166AddingStockWaitsForAName",
-      "testName" : "test166AddingStockWaitsForAName()"
-    },
-    {
-      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 52047, elementOrHash.elementID: 105553169875744.175. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 52047, elementOrHash.elementID: 105553169875744.175)",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 33,
-      "testIdentifierString" : "P6PlanSaveTapUITests/test166SavingAPlanSlotSticks()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6PlanSaveTapUITests/test166SavingAPlanSlotSticks",
-      "testName" : "test166SavingAPlanSlotSticks()"
-    },
-    {
-      "failureText" : "failed - the discharge question never appeared",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 39,
-      "testIdentifierString" : "P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList",
-      "testName" : "test260DischargingADeputyRemovesHimFromTheList()"
-    },
-    {
-      "failureText" : "Failed to tap \"رفض الطلب\" Button: No matches found for Elements matching predicate '\"رفض الطلب\" IN identifiers' from input {(\n    Button, label: 'إلغاء',\n    Button, label: 'تأكيد'\n)}\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Alert from legacy attributes vs Sheet from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 3;\n    \"XC_kAXXCAttributeElementBaseType\" = \"_UIAlertControllerPhoneTVMacView\";\n    \"XC_kAXXCAttributeElementType\" = \"_UIAlertControllerPhoneTVMacView\";\n    \"XC_kAXXCAttributeTraits\" = 72057602627862528;\n}\nSee test report attachments for more detail.",
+      "failureText" : "failed - the rejection question never appeared",
       "targetName" : "SufraUITests",
       "testIdentifier" : 40,
       "testIdentifierString" : "P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList()",
       "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList",
       "testName" : "test261RejectingARequestTakesItOutOfTheWaitingList()"
-    },
-    {
-      "failureText" : "failed - المزيد has no more.cashbook row, so «دفتر الخزنة» cannot be opened",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 20,
-      "testIdentifierString" : "Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite",
-      "testName" : "testItem30ADoubleTapOnCollectRecordsOneWrite()"
-    },
-    {
-      "failureText" : "XCTAssertTrue failed - القسم الفاضي مفيهوش سطر بيقول إنه فاضي",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 28,
-      "testIdentifierString" : "P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty",
-      "testName" : "testTheAdminsSectionStaysWhenItIsEmpty()"
     },
     {
       "failureText" : "XCTAssertTrue failed - شاشة الضابط مش ظاهرة بعد التسليم",
@@ -93,8 +53,8 @@
   "topInsights" : [
     {
       "category" : "Longest Test Runs",
-      "impact" : "22% of duration",
-      "text" : "1 longest test run with outlier durations exceeding 173.63s (three standard deviations)"
+      "impact" : "24% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 165.20s (three standard deviations)"
     }
   ],
   "totalTestCount" : 47
