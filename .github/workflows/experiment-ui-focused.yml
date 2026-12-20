@@ -1,17 +1,24 @@
 name: experiment-ui-focused
 
-# Controlled experiment 3: re-run only the five tap-absorption failures from
-# experiment 2 run 7, plus the DayCloseHitTests measurement, after the
-# tabBarClearance fix. Demo mode only, zero network, no secrets.
-# Results are published to the experiment-results branch (results-ui-focused/).
+# Controlled experiment 4: the six remaining UI failures from run 11.
+# Modes: baseline56 (tests 166+261 unmodified, 3 iterations each — evidence),
+# all6 (all six tests; 166+261 three iterations each). Demo mode only,
+# zero network, no secrets. Results publish to experiment-results
+# (results-ui-focused/).
 
 on:
   push:
     branches: [main]
     paths:
-      - "Sufra/Layout.swift"
+      - "Sufra/**"
+      - "SufraUITests/**"
       - ".github/workflows/experiment-ui-focused.yml"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "baseline56 or all6"
+        required: true
+        default: "all6"
 
 permissions:
   contents: write
@@ -23,7 +30,7 @@ concurrency:
 jobs:
   ui-focused:
     runs-on: macos-15
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -59,31 +66,46 @@ jobs:
           xcrun simctl boot "$UDID" || true
           xcrun simctl bootstatus "$UDID" -b || true
 
-      - name: Focused UI tests (5 tap-absorption failures + measurement)
+      - name: Focused UI tests
         id: ui
+        env:
+          MODE: ${{ github.event.inputs.mode || 'all6' }}
         run: |
-          set -o pipefail
-          rm -rf UI-focused.xcresult
-          xcodebuild test \
-            -project Sufra.xcodeproj \
-            -scheme Sufra \
-            -destination "platform=iOS Simulator,id=$SIM_UDID" \
-            -only-testing:SufraUITests/DayCloseHitTests/test01_WhoTakesTheTapAtTheDayCloseTile \
-            -only-testing:SufraUITests/P6HomeTileTapUITests/test259TheDayCloseTileOpensWithOneTapAndNoScroll \
-            -only-testing:SufraUITests/P6TapsUITests/test262TheDayCloseTileOpensWithoutScrollingFirst \
-            -only-testing:SufraUITests/P6ReceiptTapUITests/test180TappingTheReceiptThumbnailOpensTheGallery \
-            -only-testing:SufraUITests/SufraShotsCoverageTests/test01_EveryMoreScreen \
-            -only-testing:SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite \
-            -test-timeouts-enabled YES \
-            -default-test-execution-time-allowance 600 \
-            -maximum-test-execution-time-allowance 900 \
-            -resultBundlePath UI-focused.xcresult \
-            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
-            > ui-focused.log 2>&1; code=$?
-          grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" ui-focused.log | tail -5 || true
-          grep -E "Test Case .* (passed|failed)" ui-focused.log || true
-          grep -E "MEASURE|evidence:" ui-focused.log | head -60 || true
-          exit $code
+          echo "mode=$MODE"
+          run_tests() {
+            name="$1"; shift
+            rm -rf "UI-$name.xcresult"
+            xcodebuild test \
+              -project Sufra.xcodeproj \
+              -scheme Sufra \
+              -destination "platform=iOS Simulator,id=$SIM_UDID" \
+              "$@" \
+              -test-timeouts-enabled YES \
+              -default-test-execution-time-allowance 600 \
+              -maximum-test-execution-time-allowance 900 \
+              -resultBundlePath "UI-$name.xcresult" \
+              CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+              > "ui-$name.log" 2>&1; code=$?
+            echo "=== $name exit=$code"
+            grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" "ui-$name.log" | tail -3 || true
+            grep -E "Test Case .* (passed|failed)" "ui-$name.log" || true
+            return $code
+          }
+          overall=0
+          if [ "$MODE" = "all6" ]; then
+            run_tests main4 \
+              -only-testing:SufraUITests/HandoverUITests/testTheOwnerWhoHandsOverLandsOnTheOfficersScreens \
+              -only-testing:SufraUITests/HandoverUITests/testTheSameBuildWithoutTheHandoverStaysOnTheManagersScreens \
+              -only-testing:SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite \
+              -only-testing:SufraUITests/P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList \
+              -only-testing:SufraUITests/P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty || overall=1
+          fi
+          for i in 1 2 3; do
+            run_tests "flaky$i" \
+              -only-testing:SufraUITests/P6PlanSaveTapUITests/test166SavingAPlanSlotSticks \
+              -only-testing:SufraUITests/P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList || overall=1
+          done
+          exit $overall
 
       - name: Publish focused results to experiment-results branch
         if: always()
@@ -94,34 +116,33 @@ jobs:
           COMMIT_SHA: ${{ github.sha }}
           GEN_OUTCOME: ${{ steps.gen.outcome }}
           UI_OUTCOME: ${{ steps.ui.outcome }}
+          MODE: ${{ github.event.inputs.mode || 'all6' }}
         run: |
           mkdir -p results-ui-focused
           {
-            echo "# Experiment 3 focused UI-test run results"
+            echo "# Experiment 4 focused UI-test run results"
             echo "- run_number: $RUN_NUMBER"
             echo "- run_id: $RUN_ID"
             echo "- run_url: $RUN_URL"
             echo "- commit: $COMMIT_SHA"
+            echo "- mode: $MODE"
             echo "- generate: $GEN_OUTCOME"
             echo "- ui_focused: $UI_OUTCOME"
-            echo ""
-            echo "## Summary lines"
-            grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" ui-focused.log 2>/dev/null | tail -10 || echo "(no log)"
-            echo ""
-            echo "## Per-test outcomes"
-            grep -E "Test Case .* (passed|failed)" ui-focused.log 2>/dev/null | sort -u || echo "(none)"
-            echo ""
-            echo "## Failure details"
-            grep -m 60 -E "error: -\[|XCTAssert|failed -" ui-focused.log 2>/dev/null || echo "(none)"
-            echo ""
-            echo "## Measurement evidence"
-            grep -E "MEASURE|UNDER|evidence:" ui-focused.log 2>/dev/null | head -120 || echo "(none)"
-            echo ""
-            echo "## Log tail"
-            tail -n 60 ui-focused.log 2>/dev/null || echo "(no log)"
+            for f in ui-main4.log ui-flaky1.log ui-flaky2.log ui-flaky3.log; do
+              if [ -f "$f" ]; then
+                echo ""
+                echo "## $f summary"
+                grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" "$f" | tail -5 || true
+                echo "## $f per-test outcomes"
+                grep -E "Test Case .* (passed|failed)" "$f" || true
+                echo "## $f failure details"
+                grep -m 40 -E "error: -\[|XCTAssert|failed -" "$f" || echo "(none)"
+              fi
+            done
           } > results-ui-focused/focused-summary.md
-          cp ui-focused.log results-ui-focused/ui-focused.log 2>/dev/null || true
-          xcrun xcresulttool get test-results summary --path UI-focused.xcresult > results-ui-focused/xcresult-summary.json 2>/dev/null || true
+          for f in ui-main4.log ui-flaky1.log ui-flaky2.log ui-flaky3.log; do
+            cp "$f" "results-ui-focused/$f" 2>/dev/null || true
+          done
           git config user.name "sufra-experiment"
           git config user.email "experiment@localhost"
           cp -r results-ui-focused /tmp/results-focused-backup
