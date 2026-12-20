@@ -11,8 +11,8 @@
         "platform" : "iOS Simulator"
       },
       "expectedFailures" : 0,
-      "failedTests" : 13,
-      "passedTests" : 31,
+      "failedTests" : 11,
+      "passedTests" : 33,
       "skippedTests" : 3,
       "testPlanConfiguration" : {
         "configurationId" : "1",
@@ -22,12 +22,12 @@
   ],
   "environmentDescription" : "Sufra · Built with macOS 15.8.3",
   "expectedFailures" : 0,
-  "failedTests" : 13,
-  "finishTime" : 1797727157.844,
-  "passedTests" : 31,
+  "failedTests" : 11,
+  "finishTime" : 1797730244.102,
+  "passedTests" : 33,
   "result" : "Failed",
   "skippedTests" : 3,
-  "startTime" : 1797725193.839,
+  "startTime" : 1797728186.298,
   "statistics" : [
 
   ],
@@ -41,15 +41,7 @@
       "testName" : "test01_EveryMoreScreen()"
     },
     {
-      "failureText" : "failed - more.opening was tapped but «رصيد البداية» did not open",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 36,
-      "testIdentifierString" : "P6SilentButtonsUITests/test166AddingStockWaitsForAName()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6SilentButtonsUITests/test166AddingStockWaitsForAName",
-      "testName" : "test166AddingStockWaitsForAName()"
-    },
-    {
-      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 49672, elementOrHash.elementID: 105553169853056.176. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 49672, elementOrHash.elementID: 105553169853056.176)",
+      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 54600, elementOrHash.elementID: 105553169818208.176. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 54600, elementOrHash.elementID: 105553169818208.176)",
       "targetName" : "SufraUITests",
       "testIdentifier" : 33,
       "testIdentifierString" : "P6PlanSaveTapUITests/test166SavingAPlanSlotSticks()",
@@ -97,20 +89,12 @@
       "testName" : "test262TheDayCloseTileOpensWithoutScrollingFirst()"
     },
     {
-      "failureText" : "Failed to tap \"day.cash\" Any: No matches found for first query match sequence: `Descendants matching type Any` -> `Elements matching predicate '\"day.cash\" IN identifiers'`, given input App element pid: 25680",
+      "failureText" : "failed - day.cash could not be read after the close",
       "targetName" : "SufraUITests",
       "testIdentifier" : 14,
       "testIdentifierString" : "Items44Batch3Tests/testItem03TheDayCloseTakesTheShortageOutOnce()",
       "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem03TheDayCloseTakesTheShortageOutOnce",
       "testName" : "testItem03TheDayCloseTakesTheShortageOutOnce()"
-    },
-    {
-      "failureText" : "XCTAssertLessThan failed: (\"3768.0\") is not less than (\"3768.0\") - the store is worth less by what was counted missing",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 16,
-      "testIdentifierString" : "Items44Batch3Tests/testItem12AStocktakeAdjustmentRecordsItsMoney()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem12AStocktakeAdjustmentRecordsItsMoney",
-      "testName" : "testItem12AStocktakeAdjustmentRecordsItsMoney()"
     },
     {
       "failureText" : "failed - المزيد has no more.cashbook row, so «دفتر الخزنة» cannot be opened",
@@ -141,8 +125,8 @@
   "topInsights" : [
     {
       "category" : "Longest Test Runs",
-      "impact" : "40% of duration",
-      "text" : "2 longest test runs with outlier durations exceeding 256.16s (three standard deviations)"
+      "impact" : "39% of duration",
+      "text" : "2 longest test runs with outlier durations exceeding 265.95s (three standard deviations)"
     }
   ],
   "totalTestCount" : 47
