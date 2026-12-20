@@ -195,6 +195,11 @@ final class Items44Batch3Tests: XCTestCase {
         XCTAssertTrue(summary.label.contains("عجز 40"),
                       "the close must record the 40 it counted short — it says: \(summary.label)")
 
+        // the cash card sits at the top of the screen; after the close the list is scrolled
+        // down at the close section and the card is not realised until it scrolls back
+        let cashCard = app.descendants(matching: .any).matching(identifier: "day.cash").firstMatch
+        for _ in 0..<8 where !cashCard.exists { app.swipeDown() }
+
         guard let after = figure("day.cash", in: app) else {
             XCTFail("day.cash could not be read after the close"); return
         }
