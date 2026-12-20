@@ -11,9 +11,9 @@
         "platform" : "iOS Simulator"
       },
       "expectedFailures" : 0,
-      "failedTests" : 0,
-      "passedTests" : 44,
-      "skippedTests" : 3,
+      "failedTests" : 15,
+      "passedTests" : 40,
+      "skippedTests" : 6,
       "testPlanConfiguration" : {
         "configurationId" : "1",
         "configurationName" : "Test Scheme Action"
@@ -22,25 +22,144 @@
   ],
   "environmentDescription" : "Sufra · Built with macOS 15.8.3",
   "expectedFailures" : 0,
-  "failedTests" : 0,
-  "finishTime" : 1797744181.034,
-  "passedTests" : 44,
-  "result" : "Passed",
-  "skippedTests" : 3,
-  "startTime" : 1797742773.966,
+  "failedTests" : 15,
+  "finishTime" : 1797753048.541,
+  "passedTests" : 40,
+  "result" : "Failed",
+  "skippedTests" : 6,
+  "startTime" : 1797750822.525,
   "statistics" : [
 
   ],
   "testFailures" : [
-
+    {
+      "failureText" : "XCTAssertGreaterThanOrEqual failed: (\"103.0\") is less than (\"140.0\") - التايل جوه مساحة الشريط العايم: tile frame=(14.0, 707.0, 178.66666666666666, 42.0) window=(0.0, 0.0, 393.0, 852.0) clear=103.0 hittable=true",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 2,
+      "testIdentifierString" : "DayCloseHitTests/test02_TheDayCloseTileClearsTheBarAndTheOpenTabReturnsToRoot()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/DayCloseHitTests/test02_TheDayCloseTileClearsTheBarAndTheOpenTabReturnsToRoot",
+      "testName" : "test02_TheDayCloseTileClearsTheBarAndTheOpenTabReturnsToRoot()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - صفحة الضابط مش حاوية باسم officer.root — الشاشة كلها عنصر واحد",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 24,
+      "testIdentifierString" : "OfficerRootUITests/test117TheOfficerPageIsAContainerAndCarriesAnExit()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/OfficerRootUITests/test117TheOfficerPageIsAContainerAndCarriesAnExit",
+      "testName" : "test117TheOfficerPageIsAContainerAndCarriesAnExit()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - صفحة الضابط مافتحتش",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 25,
+      "testIdentifierString" : "OfficerRootUITests/test117TheOfficerPageShowsHisOwnAccount()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/OfficerRootUITests/test117TheOfficerPageShowsHisOwnAccount",
+      "testName" : "test117TheOfficerPageShowsHisOwnAccount()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - الخروج مارجّعش لشاشة الدخول",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 26,
+      "testIdentifierString" : "OfficerRootUITests/test117TheUnlinkedAccountCanStillGetOut()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/OfficerRootUITests/test117TheUnlinkedAccountCanStillGetOut",
+      "testName" : "test117TheUnlinkedAccountCanStillGetOut()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - قايمة «المزيد» في شريط الوجبات ظاهرة ومش بتتلمس",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 37,
+      "testIdentifierString" : "P6PlanSaveTapUITests/test166SavingAPlanSlotSticks()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6PlanSaveTapUITests/test166SavingAPlanSlotSticks",
+      "testName" : "test166SavingAPlanSlotSticks()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - «سدّد» سكتت بدل ما تقول إنها مستنية مبلغ",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 47,
+      "testIdentifierString" : "P6SilentButtonsUITests/test166SettleInPeopleWaitsForAnAmount()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6SilentButtonsUITests/test166SettleInPeopleWaitsForAnAmount",
+      "testName" : "test166SettleInPeopleWaitsForAnAmount()"
+    },
+    {
+      "failureText" : "failed - the discharge question never appeared",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 49,
+      "testIdentifierString" : "P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList",
+      "testName" : "test260DischargingADeputyRemovesHimFromTheList()"
+    },
+    {
+      "failureText" : "Failed to tap \"رفض الطلب\" Button: No matches found for Elements matching predicate '\"رفض الطلب\" IN identifiers' from input {(\n    Button, label: 'إلغاء',\n    Button, label: 'تأكيد'\n)}\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Alert from legacy attributes vs Sheet from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 3;\n    \"XC_kAXXCAttributeElementBaseType\" = \"_UIAlertControllerPhoneTVMacView\";\n    \"XC_kAXXCAttributeElementType\" = \"_UIAlertControllerPhoneTVMacView\";\n    \"XC_kAXXCAttributeTraits\" = 72057602627862528;\n}\nSee test report attachments for more detail.",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 50,
+      "testIdentifierString" : "P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList",
+      "testName" : "test261RejectingARequestTakesItOutOfTheWaitingList()"
+    },
+    {
+      "failureText" : "failed - day.close never became tappable",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 15,
+      "testIdentifierString" : "Items44Batch3Tests/testItem03TheDayCloseTakesTheShortageOutOnce()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem03TheDayCloseTakesTheShortageOutOnce",
+      "testName" : "testItem03TheDayCloseTakesTheShortageOutOnce()"
+    },
+    {
+      "failureText" : "failed - no count field prints a balance, so «one unit short» cannot be counted",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 17,
+      "testIdentifierString" : "Items44Batch3Tests/testItem12AStocktakeAdjustmentRecordsItsMoney()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem12AStocktakeAdjustmentRecordsItsMoney",
+      "testName" : "testItem12AStocktakeAdjustmentRecordsItsMoney()"
+    },
+    {
+      "failureText" : "Failed to application com.sufra.mis is not running",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 21,
+      "testIdentifierString" : "Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite",
+      "testName" : "testItem30ADoubleTapOnCollectRecordsOneWrite()"
+    },
+    {
+      "failureText" : "failed - the demo battalion shows no spend row, so nothing can be deleted",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 22,
+      "testIdentifierString" : "Items44Batch3Tests/testItem40ASupplierPaymentIsDeletedByIdentity()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem40ASupplierPaymentIsDeletedByIdentity",
+      "testName" : "testItem40ASupplierPaymentIsDeletedByIdentity()"
+    },
+    {
+      "failureText" : "Asynchronous wait failed: Exceeded timeout of 30 seconds, with unfulfilled expectations: \"Expect predicate `count == 0` for object <XCUIElementQuery: 0x600002168140>\".",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 42,
+      "testIdentifierString" : "P6RowEffectsUITests/testRevokingAnInviteTakesTheCodeAway()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6RowEffectsUITests/testRevokingAnInviteTakesTheCodeAway",
+      "testName" : "testRevokingAnInviteTakesTheCodeAway()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - القسم الفاضي مفيهوش سطر بيقول إنه فاضي",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 32,
+      "testIdentifierString" : "P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty",
+      "testName" : "testTheAdminsSectionStaysWhenItIsEmpty()"
+    },
+    {
+      "failureText" : "failed - «تاريخ الأسعار» was not on الرئيسية",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 52,
+      "testIdentifierString" : "PriceHistoryPushUITests/testTheHomeTilePushesTheListWithABackButton()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/PriceHistoryPushUITests/testTheHomeTilePushesTheListWithABackButton",
+      "testName" : "testTheHomeTilePushesTheListWithABackButton()"
+    }
   ],
   "title" : "Test - Sufra",
   "topInsights" : [
     {
       "category" : "Longest Test Runs",
-      "impact" : "27% of duration",
-      "text" : "1 longest test run with outlier durations exceeding 182.18s (three standard deviations)"
+      "impact" : "16% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 174.10s (three standard deviations)"
     }
   ],
-  "totalTestCount" : 47
+  "totalTestCount" : 61
 }
