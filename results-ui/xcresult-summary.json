@@ -1,24 +1,93 @@
 {
   "devicesAndConfigurations" : [
-
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "124A5207-8557-4449-A3CD-D20DDB70528D",
+        "deviceName" : "iPhone 16",
+        "modelName" : "iPhone 16",
+        "osBuildNumber" : "22F77",
+        "osVersion" : "18.5",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 6,
+      "passedTests" : 38,
+      "skippedTests" : 3,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
   ],
   "environmentDescription" : "Sufra · Built with macOS 15.8.3",
   "expectedFailures" : 0,
-  "failedTests" : 0,
-  "finishTime" : 1797735921.408,
-  "passedTests" : 0,
-  "result" : "unknown",
-  "skippedTests" : 0,
-  "startTime" : 1797735824.886,
+  "failedTests" : 6,
+  "finishTime" : 1797737698.19,
+  "passedTests" : 38,
+  "result" : "Failed",
+  "skippedTests" : 3,
+  "startTime" : 1797736019.993,
   "statistics" : [
 
   ],
   "testFailures" : [
-
+    {
+      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 45375, elementOrHash.elementID: 105553169875744.175. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 45375, elementOrHash.elementID: 105553169875744.175)",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 33,
+      "testIdentifierString" : "P6PlanSaveTapUITests/test166SavingAPlanSlotSticks()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6PlanSaveTapUITests/test166SavingAPlanSlotSticks",
+      "testName" : "test166SavingAPlanSlotSticks()"
+    },
+    {
+      "failureText" : "failed - the discharge question never appeared",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 39,
+      "testIdentifierString" : "P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList",
+      "testName" : "test260DischargingADeputyRemovesHimFromTheList()"
+    },
+    {
+      "failureText" : "Failed to tap \"رفض الطلب\" Button: No matches found for Elements matching predicate '\"رفض الطلب\" IN identifiers' from input {(\n    Button, label: 'إلغاء',\n    Button, label: 'تأكيد'\n)}\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Alert from legacy attributes vs Sheet from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 3;\n    \"XC_kAXXCAttributeElementBaseType\" = \"_UIAlertControllerPhoneTVMacView\";\n    \"XC_kAXXCAttributeElementType\" = \"_UIAlertControllerPhoneTVMacView\";\n    \"XC_kAXXCAttributeTraits\" = 72057602627862528;\n}\nSee test report attachments for more detail.",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 40,
+      "testIdentifierString" : "P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList",
+      "testName" : "test261RejectingARequestTakesItOutOfTheWaitingList()"
+    },
+    {
+      "failureText" : "failed - المزيد has no more.cashbook row, so «دفتر الخزنة» cannot be opened",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 20,
+      "testIdentifierString" : "Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite",
+      "testName" : "testItem30ADoubleTapOnCollectRecordsOneWrite()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - القسم الفاضي مفيهوش سطر بيقول إنه فاضي",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 28,
+      "testIdentifierString" : "P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty",
+      "testName" : "testTheAdminsSectionStaysWhenItIsEmpty()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - شاشة الضابط مش ظاهرة بعد التسليم",
+      "targetName" : "SufraUITests",
+      "testIdentifier" : 11,
+      "testIdentifierString" : "HandoverUITests/testTheOwnerWhoHandsOverLandsOnTheOfficersScreens()",
+      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/HandoverUITests/testTheOwnerWhoHandsOverLandsOnTheOfficersScreens",
+      "testName" : "testTheOwnerWhoHandsOverLandsOnTheOfficersScreens()"
+    }
   ],
   "title" : "Test - Sufra",
   "topInsights" : [
-
+    {
+      "category" : "Longest Test Runs",
+      "impact" : "22% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 186.80s (three standard deviations)"
+    }
   ],
-  "totalTestCount" : 0
+  "totalTestCount" : 47
 }

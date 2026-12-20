@@ -1,83 +1,114 @@
 # Experiment UI-test run results
-- run_number: 10
-- run_id: 50572971555
-- run_url: https://github.com/ayaweety84-collab/Sufre-test/actions/runs/50572971555
-- commit: 6ca611ddf6916c35813b7ddbefb897d1f78736ca
+- run_number: 11
+- run_id: 50573394064
+- run_url: https://github.com/ayaweety84-collab/Sufre-test/actions/runs/50573394064
+- commit: 8aa928e1be2019615c877ffce31c95f7a3eb9fe4
 - generate: success
 - ui_tests: failure
 - rerun: success
 - blocked (needs server, excluded by name): SufraUITests.testA_SignInAndScreens, SufraUITests.testB_LockoutAfterFiveWrongPasswords
 
 ## UI test summary lines
+	 Executed 9 tests, with 3 tests skipped and 1 failure (0 unexpected) in 251.274 (251.279) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 104.851 (104.854) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 75.847 (75.849) seconds
+	 Executed 3 tests, with 2 failures (0 unexpected) in 58.395 (58.397) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 457.728 (457.730) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 115.880 (115.881) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+	 Executed 47 tests, with 3 tests skipped and 7 failures (0 unexpected) in 1479.042 (1479.086) seconds
+	 Executed 47 tests, with 3 tests skipped and 7 failures (0 unexpected) in 1479.042 (1479.088) seconds
 ** TEST FAILED **
 
 ## Failing tests (first run)
+Test Case '-[SufraUITests.HandoverUITests testTheOwnerWhoHandsOverLandsOnTheOfficersScreens]' failed (38.693 seconds).
+Test Case '-[SufraUITests.Items44Batch3Tests testItem30ADoubleTapOnCollectRecordsOneWrite]' failed (106.157 seconds).
+Test Case '-[SufraUITests.P5MembersShots testTheAdminsSectionStaysWhenItIsEmpty]' failed (32.912 seconds).
+Test Case '-[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks]' failed (11.641 seconds).
+Test Case '-[SufraUITests.P6TapsUITests test260DischargingADeputyRemovesHimFromTheList]' failed (29.669 seconds).
+Test Case '-[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList]' failed (18.460 seconds).
 
 ## Failure details (first 120 assertion lines)
-(none)
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/HandoverUITests.swift:27: error: -[SufraUITests.HandoverUITests testTheOwnerWhoHandsOverLandsOnTheOfficersScreens] : XCTAssertTrue failed - شاشة الضابط مش ظاهرة بعد التسليم
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/HandoverUITests.swift:30: error: -[SufraUITests.HandoverUITests testTheOwnerWhoHandsOverLandsOnTheOfficersScreens] : XCTAssertFalse failed - اللي سلّم لسه شايف تاب الرئيسية — دي شاشة مدير
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/Items44Batch3Tests.swift:590: error: -[SufraUITests.Items44Batch3Tests testItem30ADoubleTapOnCollectRecordsOneWrite] : failed - المزيد has no more.cashbook row, so «دفتر الخزنة» cannot be opened
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P5ScreensShots.swift:163: error: -[SufraUITests.P5MembersShots testTheAdminsSectionStaysWhenItIsEmpty] : XCTAssertTrue failed - القسم الفاضي مفيهوش سطر بيقول إنه فاضي
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6PlanSaveTapUITests.swift:32: error: -[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks] : Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 45375, elementOrHash.elementID: 105553169875744.175. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 45375, elementOrHash.elementID: 105553169875744.175)
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6TapsUITests.swift:55: error: -[SufraUITests.P6TapsUITests test260DischargingADeputyRemovesHimFromTheList] : failed - the discharge question never appeared
+/Users/runner/work/Sufre-test/Sufre-test/SufraUITests/P6TapsUITests.swift:86: error: -[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList] : Failed to tap "رفض الطلب" Button: No matches found for Elements matching predicate '"رفض الطلب" IN identifiers' from input {(
 
 ## Re-run summary lines
+	 Executed 2 tests, with 1 failure (0 unexpected) in 55.470 (55.471) seconds
+	 Executed 6 tests, with 6 failures (0 unexpected) in 294.118 (294.127) seconds
+	 Executed 6 tests, with 6 failures (0 unexpected) in 294.118 (294.129) seconds
+** TEST FAILED **
 
 ## Re-run per-test outcomes
+Test Case '-[SufraUITests.HandoverUITests testTheOwnerWhoHandsOverLandsOnTheOfficersScreens]' failed (44.309 seconds).
+Test Case '-[SufraUITests.Items44Batch3Tests testItem30ADoubleTapOnCollectRecordsOneWrite]' failed (135.289 seconds).
+Test Case '-[SufraUITests.P5MembersShots testTheAdminsSectionStaysWhenItIsEmpty]' failed (44.426 seconds).
+Test Case '-[SufraUITests.P6PlanSaveTapUITests test166SavingAPlanSlotSticks]' failed (14.624 seconds).
+Test Case '-[SufraUITests.P6TapsUITests test260DischargingADeputyRemovesHimFromTheList]' failed (31.421 seconds).
+Test Case '-[SufraUITests.P6TapsUITests test261RejectingARequestTakesItOutOfTheWaitingList]' passed (24.048 seconds).
 
 ## UI log tail
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/RootGate.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/RootTab.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/RootView.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/RosterEngine.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/RouteSlot.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/SaveRefusal.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/ScreenKit.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/SecurityKey.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/SecurityQuestionView.swift (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    
-
-SwiftDriverJobDiscovery normal arm64 Emitting module for Sufra (in target 'Sufra' from project 'Sufra')
-
-SwiftDriver\ Compilation\ Requirements Sufra normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Sufra' from project 'Sufra')
-    cd /Users/runner/work/Sufre-test/Sufre-test
-    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Sufra -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -F /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Sufra-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/Sufra-dhenpmuqzpzeapetagnqbukcqupq/Build/Intermediates.noindex/Sufra.build/Debug-iphonesimulator/Sufra.build/Objects-normal/arm64/Sufra-Swift.h -working-directory /Users/runner/work/Sufre-test/Sufre-test -experimental-emit-module-separately -disable-cmo
-
-note: Run script build phase 'Stamp build number from git' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Sufra' from project 'Sufra')
+    t =     0.06s     Launch com.sufra.mis
+    t =     0.06s         Terminate com.sufra.mis:76706
+    t =     2.28s         Setting up automation session
+    t =     3.86s         Wait for com.sufra.mis to idle
+    t =     5.80s Waiting 60.0s for "officer.balance" StaticText to exist
+    t =     6.84s     Checking `Expect predicate `existsNoRetry == 1` for object "officer.balance" StaticText`
+    t =     6.84s         Checking existence of `"officer.balance" StaticText`
+    t =     7.03s Find the Target Application 'com.sufra.mis'
+    t =     7.26s Added attachment named '14-officer-account'
+SHOT: 14-officer-account
+    t =     7.26s Checking existence of `"كشفي" Button`
+    t =     7.29s Tap "كشفي" Button
+    t =     7.30s     Wait for com.sufra.mis to idle
+    t =     7.30s     Find the "كشفي" Button
+    t =     7.34s     Check for interrupting elements affecting "officer.tabs" Button
+    t =     7.38s     Synthesize event
+    t =     7.78s     Wait for com.sufra.mis to idle
+    t =     8.79s Find the Target Application 'com.sufra.mis'
+    t =     8.93s Added attachment named '15-officer-statement'
+SHOT: 15-officer-statement
+    t =     8.93s Checking existence of `"سداد" Button`
+    t =     8.98s Tap "سداد" Button
+    t =     8.98s     Wait for com.sufra.mis to idle
+    t =     8.98s     Find the "سداد" Button
+    t =     9.02s     Check for interrupting elements affecting "officer.tabs" Button
+    t =     9.08s     Synthesize event
+    t =     9.45s     Wait for com.sufra.mis to idle
+    t =    10.55s Find the Target Application 'com.sufra.mis'
+    t =    10.74s Added attachment named '16-officer-payments'
+SHOT: 16-officer-payments
+    t =    10.74s Tear Down
+Test Case '-[SufraUITests.SufraShotsTests test03_OfficerPage]' passed (10.963 seconds).
+Test Suite 'SufraShotsTests' passed at 2026-12-20 03:34:21.084.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 115.880 (115.881) seconds
+Test Suite 'SufraUITests' started at 2026-12-20 03:34:21.085.
+Test Suite 'SufraUITests' passed at 2026-12-20 03:34:21.085.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'SufraUITests.xctest' failed at 2026-12-20 03:34:21.086.
+	 Executed 47 tests, with 3 tests skipped and 7 failures (0 unexpected) in 1479.042 (1479.086) seconds
+Test Suite 'Selected tests' failed at 2026-12-20 03:34:21.088.
+	 Executed 47 tests, with 3 tests skipped and 7 failures (0 unexpected) in 1479.042 (1479.088) seconds
+2026-12-20 03:34:57.984 xcodebuild[2751:12110] [MT] IDETestOperationsObserverDebug: 1535.727 elapsed -- Testing started completed.
+2026-12-20 03:34:57.985 xcodebuild[2751:12110] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-20 03:34:57.985 xcodebuild[2751:12110] [MT] IDETestOperationsObserverDebug: 1535.727 sec, +1535.727 sec -- end
 
 Test session results, code coverage, and logs:
 	/Users/runner/work/Sufre-test/Sufre-test/UI.xcresult
 
-Testing failed:
-	Branches have mismatching types 'some View' (result of 'Self.contentMargins(_:_:for:)') and 'some View' (result of 'Self.safeAreaInset(edge:alignment:spacing:content:)')
-	Testing cancelled because the build failed.
+Failing tests:
+	HandoverUITests.testTheOwnerWhoHandsOverLandsOnTheOfficersScreens()
+	HandoverUITests.testTheOwnerWhoHandsOverLandsOnTheOfficersScreens()
+	Items44Batch3Tests.testItem30ADoubleTapOnCollectRecordsOneWrite()
+	P5MembersShots.testTheAdminsSectionStaysWhenItIsEmpty()
+	P6PlanSaveTapUITests.test166SavingAPlanSlotSticks()
+	P6TapsUITests.test260DischargingADeputyRemovesHimFromTheList()
+	P6TapsUITests.test261RejectingARequestTakesItOutOfTheWaitingList()
 
 ** TEST FAILED **
 
-
-The following build commands failed:
-	SwiftCompile normal arm64 /Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift (in target 'Sufra' from project 'Sufra')
-	SwiftCompile normal arm64 Compiling\ GasGuard.swift,\ GasReminderEngine.swift,\ GasSource.swift,\ GasView.swift,\ GuideView.swift,\ Handover.swift,\ HandoverEngine.swift,\ HandoverRules.swift,\ HandoversView.swift,\ HomeEngine.swift,\ HomeView.swift,\ InlineDayPicker.swift,\ InventoryView.swift,\ InvitesEngine.swift,\ IssueEngine.swift,\ IssuesView.swift,\ ItemNames.swift,\ JoinBattalionView.swift,\ JoinDate.swift,\ Keychain.swift,\ Layout.swift,\ ListCut.swift,\ ListState.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasGuard.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasReminderEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasSource.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GasView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/GuideView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Handover.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HandoverEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HandoverRules.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HandoversView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HomeEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/HomeView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/InlineDayPicker.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/InventoryView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/InvitesEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/IssueEngine.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/IssuesView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ItemNames.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/JoinBattalionView.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/JoinDate.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Keychain.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/Layout.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ListCut.swift /Users/runner/work/Sufre-test/Sufre-test/Sufra/ListState.swift (in target 'Sufra' from project 'Sufra')
-	Testing project Sufra with scheme Sufra
-(3 failures)
+Testing started
