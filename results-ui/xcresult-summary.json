@@ -1,125 +1,24 @@
 {
   "devicesAndConfigurations" : [
-    {
-      "device" : {
-        "architecture" : "arm64",
-        "deviceId" : "124A5207-8557-4449-A3CD-D20DDB70528D",
-        "deviceName" : "iPhone 16",
-        "modelName" : "iPhone 16",
-        "osBuildNumber" : "22F77",
-        "osVersion" : "18.5",
-        "platform" : "iOS Simulator"
-      },
-      "expectedFailures" : 0,
-      "failedTests" : 10,
-      "passedTests" : 34,
-      "skippedTests" : 3,
-      "testPlanConfiguration" : {
-        "configurationId" : "1",
-        "configurationName" : "Test Scheme Action"
-      }
-    }
+
   ],
   "environmentDescription" : "Sufra · Built with macOS 15.8.3",
   "expectedFailures" : 0,
-  "failedTests" : 10,
-  "finishTime" : 1797733447.625,
-  "passedTests" : 34,
-  "result" : "Failed",
-  "skippedTests" : 3,
-  "startTime" : 1797731366.954,
+  "failedTests" : 0,
+  "finishTime" : 1797735385.539,
+  "passedTests" : 0,
+  "result" : "unknown",
+  "skippedTests" : 0,
+  "startTime" : 1797735204.817,
   "statistics" : [
 
   ],
   "testFailures" : [
-    {
-      "failureText" : "XCTAssertTrue failed - the walk claims one picture of every screen المزيد can push, and 1 were not taken: more.statements did not open [row: على القايمة وقابل للضغط | bars: [المزيد] | buttons: [tab.الرئيسية,tab.المشتريات,tab.الوجبات,tab.المخزون,tab.المزيد,more.officers,more.accounts,more.handovers,more.collection,more.misc,more.people,more.custodyhandover,more.cashbook,more.spend]]",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 42,
-      "testIdentifierString" : "SufraShotsCoverageTests/test01_EveryMoreScreen()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/SufraShotsCoverageTests/test01_EveryMoreScreen",
-      "testName" : "test01_EveryMoreScreen()"
-    },
-    {
-      "failureText" : "Failed to failed to scroll to visible (by AX action) Button, {{16.0, 58.7}, {34.0, 34.0}}, identifier: 'meals.more', label: 'المزيد', error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 57062, elementOrHash.elementID: 105553169873280.176. (Underlying Error: Error kAXErrorCannotComplete performing AXAction kAXScrollToVisibleAction on element AX element pid: 57062, elementOrHash.elementID: 105553169873280.176)",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 33,
-      "testIdentifierString" : "P6PlanSaveTapUITests/test166SavingAPlanSlotSticks()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6PlanSaveTapUITests/test166SavingAPlanSlotSticks",
-      "testName" : "test166SavingAPlanSlotSticks()"
-    },
-    {
-      "failureText" : "XCTAssertTrue failed - الدوسة على الصورة مافتحتش الفاتورة",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 34,
-      "testIdentifierString" : "P6ReceiptTapUITests/test180TappingTheReceiptThumbnailOpensTheGallery()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6ReceiptTapUITests/test180TappingTheReceiptThumbnailOpensTheGallery",
-      "testName" : "test180TappingTheReceiptThumbnailOpensTheGallery()"
-    },
-    {
-      "failureText" : "XCTAssertTrue failed - دوسة واحدة من غير سكرول مافتحتش شاشة تقفيل اليوم — home.dayclose hittable=true frame=(14.0, 707.0, 178.66666666666666, 42.0) homeTabFrame=(303.3333333333333, 752.6666666666666, 68.66666666666669, 55.33333333333337) window=(0.0, 0.0, 393.0, 852.0)",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 32,
-      "testIdentifierString" : "P6HomeTileTapUITests/test259TheDayCloseTileOpensWithOneTapAndNoScroll()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6HomeTileTapUITests/test259TheDayCloseTileOpensWithOneTapAndNoScroll",
-      "testName" : "test259TheDayCloseTileOpensWithOneTapAndNoScroll()"
-    },
-    {
-      "failureText" : "failed - the discharge question never appeared",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 39,
-      "testIdentifierString" : "P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test260DischargingADeputyRemovesHimFromTheList",
-      "testName" : "test260DischargingADeputyRemovesHimFromTheList()"
-    },
-    {
-      "failureText" : "Failed to tap \"رفض الطلب\" Button: No matches found for Elements matching predicate '\"رفض الطلب\" IN identifiers' from input {(\n    Button, label: 'إلغاء',\n    Button, label: 'تأكيد'\n)}\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Alert from legacy attributes vs Sheet from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 3;\n    \"XC_kAXXCAttributeElementBaseType\" = \"_UIAlertControllerPhoneTVMacView\";\n    \"XC_kAXXCAttributeElementType\" = \"_UIAlertControllerPhoneTVMacView\";\n    \"XC_kAXXCAttributeTraits\" = 72057602627862528;\n}\nSee test report attachments for more detail.",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 40,
-      "testIdentifierString" : "P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList",
-      "testName" : "test261RejectingARequestTakesItOutOfTheWaitingList()"
-    },
-    {
-      "failureText" : "XCTAssertTrue failed - a single tap on «تقفيل اليوم» did not open the day close",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 41,
-      "testIdentifierString" : "P6TapsUITests/test262TheDayCloseTileOpensWithoutScrollingFirst()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test262TheDayCloseTileOpensWithoutScrollingFirst",
-      "testName" : "test262TheDayCloseTileOpensWithoutScrollingFirst()"
-    },
-    {
-      "failureText" : "failed - المزيد has no more.cashbook row, so «دفتر الخزنة» cannot be opened",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 20,
-      "testIdentifierString" : "Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite",
-      "testName" : "testItem30ADoubleTapOnCollectRecordsOneWrite()"
-    },
-    {
-      "failureText" : "XCTAssertTrue failed - القسم الفاضي مفيهوش سطر بيقول إنه فاضي",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 28,
-      "testIdentifierString" : "P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P5MembersShots/testTheAdminsSectionStaysWhenItIsEmpty",
-      "testName" : "testTheAdminsSectionStaysWhenItIsEmpty()"
-    },
-    {
-      "failureText" : "XCTAssertTrue failed - شاشة الضابط مش ظاهرة بعد التسليم",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 11,
-      "testIdentifierString" : "HandoverUITests/testTheOwnerWhoHandsOverLandsOnTheOfficersScreens()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/HandoverUITests/testTheOwnerWhoHandsOverLandsOnTheOfficersScreens",
-      "testName" : "testTheOwnerWhoHandsOverLandsOnTheOfficersScreens()"
-    }
+
   ],
   "title" : "Test - Sufra",
   "topInsights" : [
-    {
-      "category" : "Longest Test Runs",
-      "impact" : "37% of duration",
-      "text" : "2 longest test runs with outlier durations exceeding 250.10s (three standard deviations)"
-    }
+
   ],
-  "totalTestCount" : 47
+  "totalTestCount" : 0
 }
