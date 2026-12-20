@@ -1,0 +1,145 @@
+name: experiment-ui-focused
+
+# Controlled experiment 3: re-run only the five tap-absorption failures from
+# experiment 2 run 7, plus the DayCloseHitTests measurement, after the
+# tabBarClearance fix. Demo mode only, zero network, no secrets.
+# Results are published to the experiment-results branch (results-ui-focused/).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Sufra/Layout.swift"
+      - ".github/workflows/experiment-ui-focused.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: experiment-ui-focused
+  cancel-in-progress: false
+
+jobs:
+  ui-focused:
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Restore binary assets from base64
+        run: |
+          set -e
+          for b in Sufra/Assets.xcassets/AppIcon.appiconset/icon-1024.png.b64 Sufra/Assets.xcassets/Logo.imageset/logo.png.b64; do
+            out="${b%.b64}"
+            if [ ! -f "$out" ]; then base64 -D -i "$b" -o "$out"; fi
+          done
+          echo "9ab8f70a5a34e7f8bc8755744f6065b53726b79c33f88cedf69a2aa2324157ac  Sufra/Assets.xcassets/AppIcon.appiconset/icon-1024.png" | shasum -a 256 -c -
+          echo "6f011f09ea6928ea4553912ee8d79fc06a87d58d3ae157ca289d5338d5b838ef  Sufra/Assets.xcassets/Logo.imageset/logo.png" | shasum -a 256 -c -
+
+      - name: Toolchain and simulators
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available
+
+      - name: Generate Xcode project
+        id: gen
+        run: |
+          if ! command -v xcodegen >/dev/null 2>&1; then brew install xcodegen; fi
+          xcodegen --version
+          xcodegen generate
+
+      - name: Boot simulator
+        run: |
+          UDID=$(xcrun simctl list devices available | grep -m1 "iPhone 16 (" | grep -oE "[0-9A-Fa-f-]{36}")
+          echo "simulator UDID: $UDID"
+          echo "SIM_UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b || true
+
+      - name: Focused UI tests (5 tap-absorption failures + measurement)
+        id: ui
+        run: |
+          set -o pipefail
+          rm -rf UI-focused.xcresult
+          xcodebuild test \
+            -project Sufra.xcodeproj \
+            -scheme Sufra \
+            -destination "platform=iOS Simulator,id=$SIM_UDID" \
+            -only-testing:SufraUITests/DayCloseHitTests/test01_WhoTakesTheTapAtTheDayCloseTile \
+            -only-testing:SufraUITests/P6HomeTileTapUITests/test259TheDayCloseTileOpensWithOneTapAndNoScroll \
+            -only-testing:SufraUITests/P6TapsUITests/test262TheDayCloseTileOpensWithoutScrollingFirst \
+            -only-testing:SufraUITests/P6ReceiptTapUITests/test180TappingTheReceiptThumbnailOpensTheGallery \
+            -only-testing:SufraUITests/SufraShotsCoverageTests/test01_EveryMoreScreen \
+            -only-testing:SufraUITests/Items44Batch3Tests/testItem30ADoubleTapOnCollectRecordsOneWrite \
+            -test-timeouts-enabled YES \
+            -default-test-execution-time-allowance 600 \
+            -maximum-test-execution-time-allowance 900 \
+            -resultBundlePath UI-focused.xcresult \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            > ui-focused.log 2>&1; code=$?
+          grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" ui-focused.log | tail -5 || true
+          grep -E "Test Case .* (passed|failed)" ui-focused.log || true
+          grep -E "MEASURE|evidence:" ui-focused.log | head -60 || true
+          exit $code
+
+      - name: Publish focused results to experiment-results branch
+        if: always()
+        env:
+          RUN_NUMBER: ${{ github.run_number }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          COMMIT_SHA: ${{ github.sha }}
+          GEN_OUTCOME: ${{ steps.gen.outcome }}
+          UI_OUTCOME: ${{ steps.ui.outcome }}
+        run: |
+          mkdir -p results-ui-focused
+          {
+            echo "# Experiment 3 focused UI-test run results"
+            echo "- run_number: $RUN_NUMBER"
+            echo "- run_id: $RUN_ID"
+            echo "- run_url: $RUN_URL"
+            echo "- commit: $COMMIT_SHA"
+            echo "- generate: $GEN_OUTCOME"
+            echo "- ui_focused: $UI_OUTCOME"
+            echo ""
+            echo "## Summary lines"
+            grep -E "Executed [0-9]+ tests|TEST (SUCCEEDED|FAILED)" ui-focused.log 2>/dev/null | tail -10 || echo "(no log)"
+            echo ""
+            echo "## Per-test outcomes"
+            grep -E "Test Case .* (passed|failed)" ui-focused.log 2>/dev/null | sort -u || echo "(none)"
+            echo ""
+            echo "## Failure details"
+            grep -m 60 -E "error: -\[|XCTAssert|failed -" ui-focused.log 2>/dev/null || echo "(none)"
+            echo ""
+            echo "## Measurement evidence"
+            grep -E "MEASURE|UNDER|evidence:" ui-focused.log 2>/dev/null | head -120 || echo "(none)"
+            echo ""
+            echo "## Log tail"
+            tail -n 60 ui-focused.log 2>/dev/null || echo "(no log)"
+          } > results-ui-focused/focused-summary.md
+          cp ui-focused.log results-ui-focused/ui-focused.log 2>/dev/null || true
+          xcrun xcresulttool get test-results summary --path UI-focused.xcresult > results-ui-focused/xcresult-summary.json 2>/dev/null || true
+          git config user.name "sufra-experiment"
+          git config user.email "experiment@localhost"
+          cp -r results-ui-focused /tmp/results-focused-backup
+          git fetch origin experiment-results 2>/dev/null || true
+          if git rev-parse --verify origin/experiment-results >/dev/null 2>&1; then
+            git checkout -f -B experiment-results origin/experiment-results
+          else
+            git checkout --orphan experiment-results
+            git rm -rf --cached . >/dev/null 2>&1 || true
+          fi
+          mkdir -p results-ui-focused
+          cp -r /tmp/results-focused-backup/. results-ui-focused/
+          git add results-ui-focused
+          git commit -m "ui focused results: run $RUN_NUMBER @ $COMMIT_SHA" || echo "nothing to commit"
+          git push origin experiment-results
+
+      - name: Final gate
+        if: always()
+        run: |
+          if [ "${{ steps.ui.outcome }}" != "success" ]; then echo "FOCUSED UI TESTS FAILED"; exit 1; fi
+          echo "Focused UI tests passed"
