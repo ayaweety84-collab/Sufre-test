@@ -26,27 +26,27 @@ Building for debugging...
 [25/71] Compiling Sufra GateStubs.swift
 [26/71] Compiling Sufra Handover.swift
 [27/71] Compiling Sufra HandoverEngine.swift
-[28/71] Compiling Sufra AccountColumns.swift
-[29/71] Compiling Sufra AccountDeletion.swift
-[30/71] Compiling Sufra ActionReply.swift
-[31/71] Compiling Sufra AppLock.swift
-[32/71] Compiling Sufra AppMode.swift
-[33/71] Compiling Sufra AppVersion.swift
-[34/71] Compiling Sufra ArabicText.swift
-[35/71] Compiling Sufra AuditEngine.swift
-[36/71] Compiling Sufra Authority.swift
-[37/71] Compiling Sufra BalanceEngine.swift
-[38/71] Compiling Sufra BooksEngine.swift
-[39/71] Compiling Sufra BooksTime.swift
-[40/71] Compiling Sufra CameraAccess.swift
-[41/71] Compiling Sufra CarriedFigure.swift
-[42/71] Compiling Sufra CashCount.swift
-[43/71] Compiling Sufra ChatEngine.swift
-[44/71] Compiling Sufra ChatLive.swift
-[45/71] Compiling Sufra ChatReply.swift
-[46/71] Compiling Sufra ChefEngine.swift
-[47/71] Compiling Sufra CodeAttempts.swift
-[48/71] Compiling Sufra Config.swift
+[28/92] Compiling Sufra AccountColumns.swift
+[29/92] Compiling Sufra AccountDeletion.swift
+[30/92] Compiling Sufra ActionReply.swift
+[31/92] Compiling Sufra AppLock.swift
+[32/92] Compiling Sufra AppMode.swift
+[33/92] Compiling Sufra AppVersion.swift
+[34/92] Compiling Sufra ArabicText.swift
+[35/92] Compiling Sufra AuditEngine.swift
+[36/92] Compiling Sufra Authority.swift
+[37/92] Compiling Sufra BalanceEngine.swift
+[38/92] Compiling Sufra BooksEngine.swift
+[39/92] Compiling Sufra BooksTime.swift
+[40/92] Compiling Sufra CameraAccess.swift
+[41/92] Compiling Sufra CarriedFigure.swift
+[42/92] Compiling Sufra CashCount.swift
+[43/92] Compiling Sufra ChatEngine.swift
+[44/92] Compiling Sufra ChatLive.swift
+[45/92] Compiling Sufra ChatReply.swift
+[46/92] Compiling Sufra ChefEngine.swift
+[47/92] Compiling Sufra CodeAttempts.swift
+[48/92] Compiling Sufra Config.swift
 [49/112] Compiling Sufra HandoverRules.swift
 [50/112] Compiling Sufra HomeEngine.swift
 [51/112] Compiling Sufra InvitesEngine.swift
@@ -257,56 +257,56 @@ Building for debugging...
 [109/112] Compiling Sufra UploadNote.swift
 [110/112] Compiling Sufra WriteGate.swift
 [111/163] Emitting module SufraTests
-[112/163] Compiling SufraTests DailyCloseEngineTests.swift
-[113/163] Compiling SufraTests DebtAgeTests.swift
-[114/163] Compiling SufraTests DeficitSplitTests.swift
-[115/163] Compiling SufraTests DemoBooksTests.swift
-[116/163] Compiling SufraTests DeviceCheckFiguresTests.swift
-[117/163] Compiling SufraTests DeviceCheckNetTests.swift
-[118/163] Compiling SufraTests DocLossyReadTests.swift
-[119/163] Compiling SufraTests DocumentAccountTests.swift
-[120/163] Compiling SufraTests DoubleTapAndDeleteByIdTests.swift
-[121/163] Compiling SufraTests EmailChangeTests.swift
-[122/163] Compiling SufraTests EngineOutOfScreensTests.swift
-[123/163] Compiling SufraTests FinanceEngineTests.swift
-[124/163] Compiling SufraTests FinishedStockTests.swift
-[125/163] Compiling SufraTests GasEngineTests.swift
-[126/163] Compiling SufraTests GasGuardTests.swift
-[127/163] Compiling SufraTests GasReminderTests.swift
-[128/163] Compiling SufraTests GasSourceTests.swift
-[129/163] Compiling SufraTests HandoverRulesTests.swift
-[130/163] Compiling SufraTests HandoverTests.swift
-[131/163] Compiling SufraTests HomeEngineTests.swift
-[132/163] Compiling SufraTests InvitesEngineTests.swift
-[133/163] Compiling SufraTests IssueEditTests.swift
-[134/163] Compiling SufraTests IssueEngineTests.swift
-[135/163] Compiling SufraTests IssuedLineCostTests.swift
-[136/163] Compiling SufraTests IssuedStoreCarryTests.swift
-[137/163] Compiling SufraTests AccountDeletionTests.swift
-[138/163] Compiling SufraTests AppLockTests.swift
-[139/163] Compiling SufraTests AppModeTests.swift
-[140/163] Compiling SufraTests AppVersionTests.swift
-[141/163] Compiling SufraTests ArchivedMealsTests.swift
-[142/163] Compiling SufraTests AuditEngineTests.swift
-[143/163] Compiling SufraTests AuditHeroTests.swift
-[144/163] Compiling SufraTests AuditUnitsCheckTests.swift
-[145/163] Compiling SufraTests AuthorityTests.swift
-[146/163] Compiling SufraTests BalanceEngineTests.swift
-[147/163] Compiling SufraTests BooksEngineTests.swift
-[148/163] Compiling SufraTests BooksPostedTests.swift
-[149/163] Compiling SufraTests BooksRequiredFieldsTests.swift
-[150/163] Compiling SufraTests CameraAccessTests.swift
-[151/163] Compiling SufraTests CarriedFigureTests.swift
-[152/163] Compiling SufraTests CashCountTests.swift
-[153/163] Compiling SufraTests ChatFeatureTests.swift
-[154/163] Compiling SufraTests ChatReplyTests.swift
-[155/163] Compiling SufraTests ChefEngineTests.swift
-[156/163] Compiling SufraTests ChefFreePoolTests.swift
-[157/163] Compiling SufraTests ClosedAccountPaymentTests.swift
-[158/163] Compiling SufraTests CodeAttemptsTests.swift
-[159/163] Compiling SufraTests ConfigTests.swift
-[160/163] Compiling SufraTests CountRecordTests.swift
-[161/163] Compiling SufraTests CustodySidesTests.swift
+[112/163] Compiling SufraTests AccountDeletionTests.swift
+[113/163] Compiling SufraTests AppLockTests.swift
+[114/163] Compiling SufraTests AppModeTests.swift
+[115/163] Compiling SufraTests AppVersionTests.swift
+[116/163] Compiling SufraTests ArchivedMealsTests.swift
+[117/163] Compiling SufraTests AuditEngineTests.swift
+[118/163] Compiling SufraTests AuditHeroTests.swift
+[119/163] Compiling SufraTests AuditUnitsCheckTests.swift
+[120/163] Compiling SufraTests AuthorityTests.swift
+[121/163] Compiling SufraTests BalanceEngineTests.swift
+[122/163] Compiling SufraTests BooksEngineTests.swift
+[123/163] Compiling SufraTests BooksPostedTests.swift
+[124/163] Compiling SufraTests BooksRequiredFieldsTests.swift
+[125/163] Compiling SufraTests CameraAccessTests.swift
+[126/163] Compiling SufraTests CarriedFigureTests.swift
+[127/163] Compiling SufraTests CashCountTests.swift
+[128/163] Compiling SufraTests ChatFeatureTests.swift
+[129/163] Compiling SufraTests ChatReplyTests.swift
+[130/163] Compiling SufraTests ChefEngineTests.swift
+[131/163] Compiling SufraTests ChefFreePoolTests.swift
+[132/163] Compiling SufraTests ClosedAccountPaymentTests.swift
+[133/163] Compiling SufraTests CodeAttemptsTests.swift
+[134/163] Compiling SufraTests ConfigTests.swift
+[135/163] Compiling SufraTests CountRecordTests.swift
+[136/163] Compiling SufraTests CustodySidesTests.swift
+[137/163] Compiling SufraTests DailyCloseEngineTests.swift
+[138/163] Compiling SufraTests DebtAgeTests.swift
+[139/163] Compiling SufraTests DeficitSplitTests.swift
+[140/163] Compiling SufraTests DemoBooksTests.swift
+[141/163] Compiling SufraTests DeviceCheckFiguresTests.swift
+[142/163] Compiling SufraTests DeviceCheckNetTests.swift
+[143/163] Compiling SufraTests DocLossyReadTests.swift
+[144/163] Compiling SufraTests DocumentAccountTests.swift
+[145/163] Compiling SufraTests DoubleTapAndDeleteByIdTests.swift
+[146/163] Compiling SufraTests EmailChangeTests.swift
+[147/163] Compiling SufraTests EngineOutOfScreensTests.swift
+[148/163] Compiling SufraTests FinanceEngineTests.swift
+[149/163] Compiling SufraTests FinishedStockTests.swift
+[150/163] Compiling SufraTests GasEngineTests.swift
+[151/163] Compiling SufraTests GasGuardTests.swift
+[152/163] Compiling SufraTests GasReminderTests.swift
+[153/163] Compiling SufraTests GasSourceTests.swift
+[154/163] Compiling SufraTests HandoverRulesTests.swift
+[155/163] Compiling SufraTests HandoverTests.swift
+[156/163] Compiling SufraTests HomeEngineTests.swift
+[157/163] Compiling SufraTests InvitesEngineTests.swift
+[158/163] Compiling SufraTests IssueEditTests.swift
+[159/163] Compiling SufraTests IssueEngineTests.swift
+[160/163] Compiling SufraTests IssuedLineCostTests.swift
+[161/163] Compiling SufraTests IssuedStoreCarryTests.swift
 [162/236] Compiling SufraTests MonitorEngineTests.swift
 [163/236] Compiling SufraTests MonitorPlanTests.swift
 [164/236] Compiling SufraTests MonthCloseTests.swift
@@ -331,30 +331,30 @@ Building for debugging...
 [183/236] Compiling SufraTests P6OpeningDraftTests.swift
 [184/236] Compiling SufraTests P6PaymentDecisionTests.swift
 [185/236] Compiling SufraTests P6PaymentSendGateTests.swift
-[186/260] Compiling SufraTests P6PlanDraftTests.swift
-[187/260] Compiling SufraTests P6RemindersSyncTests.swift
-[188/260] Compiling SufraTests P6SettingsSaveTests.swift
-[189/260] Compiling SufraTests P6SettledSupplierTests.swift
-[190/260] Compiling SufraTests P6SupplierAccountTests.swift
-[191/260] Compiling SufraTests P6TabChoiceTests.swift
-[192/260] Compiling SufraTests P6TemplateOverwriteTests.swift
-[193/260] Compiling SufraTests P6UploadNoteTests.swift
-[194/260] Compiling SufraTests P7DocPruneTests.swift
-[195/260] Compiling SufraTests P7EngineTests.swift
-[196/260] Compiling SufraTests PayStatusSeenTests.swift
-[197/260] Compiling SufraTests PaymentErrorTextTests.swift
-[198/260] Compiling SufraTests PaymentsEngineTests.swift
-[199/260] Compiling SufraTests PeopleEngineTests.swift
-[200/260] Compiling SufraTests PurchasesEngineTests.swift
-[201/260] Compiling SufraTests ReaderTests.swift
-[202/260] Compiling SufraTests ReceiptStorageTests.swift
-[203/260] Compiling SufraTests RecoveryClosedTests.swift
-[204/260] Compiling SufraTests RecoveryCodeTests.swift
-[205/260] Compiling SufraTests RecoveryLockTests.swift
-[206/260] Compiling SufraTests RemindersTests.swift
-[207/260] Compiling SufraTests RestoreSettleTests.swift
-[208/260] Compiling SufraTests RootGateTests.swift
-[209/260] Compiling SufraTests RosterEngineTests.swift
+[186/236] Compiling SufraTests P6PlanDraftTests.swift
+[187/236] Compiling SufraTests P6RemindersSyncTests.swift
+[188/236] Compiling SufraTests P6SettingsSaveTests.swift
+[189/236] Compiling SufraTests P6SettledSupplierTests.swift
+[190/236] Compiling SufraTests P6SupplierAccountTests.swift
+[191/236] Compiling SufraTests P6TabChoiceTests.swift
+[192/236] Compiling SufraTests P6TemplateOverwriteTests.swift
+[193/236] Compiling SufraTests P6UploadNoteTests.swift
+[194/236] Compiling SufraTests P7DocPruneTests.swift
+[195/236] Compiling SufraTests P7EngineTests.swift
+[196/236] Compiling SufraTests PayStatusSeenTests.swift
+[197/236] Compiling SufraTests PaymentErrorTextTests.swift
+[198/236] Compiling SufraTests PaymentsEngineTests.swift
+[199/236] Compiling SufraTests PeopleEngineTests.swift
+[200/236] Compiling SufraTests PurchasesEngineTests.swift
+[201/236] Compiling SufraTests ReaderTests.swift
+[202/236] Compiling SufraTests ReceiptStorageTests.swift
+[203/236] Compiling SufraTests RecoveryClosedTests.swift
+[204/236] Compiling SufraTests RecoveryCodeTests.swift
+[205/236] Compiling SufraTests RecoveryLockTests.swift
+[206/236] Compiling SufraTests RemindersTests.swift
+[207/236] Compiling SufraTests RestoreSettleTests.swift
+[208/236] Compiling SufraTests RootGateTests.swift
+[209/236] Compiling SufraTests RosterEngineTests.swift
 [210/260] Compiling SufraTests IssuedStoreCloseTests.swift
 [211/260] Compiling SufraTests IssuedStoreTests.swift
 [212/260] Compiling SufraTests IssuedStoreTransferTests.swift
@@ -404,16 +404,16 @@ Building for debugging...
 [256/260] Compiling SufraTests TourTests.swift
 [257/260] Compiling SufraTests UnitsListTests.swift
 [258/260] Compiling SufraTests WriteGateTests.swift
-[259/262] Emitting module SufraGatePackageTests
-[260/262] Compiling SufraGatePackageTests runner.swift
+[259/262] Compiling SufraGatePackageTests runner.swift
+[260/262] Emitting module SufraGatePackageTests
 [260/262] Write Objects.LinkFileList
 [261/262] Linking SufraGatePackageTests
-Build complete! (37.37s)
-Test Suite 'All tests' started at 2026-12-20 01:47:13.269.
-Test Suite 'SufraGatePackageTests.xctest' started at 2026-12-20 01:47:13.270.
-Test Suite 'AccountDeletionTests' started at 2026-12-20 01:47:13.270.
+Build complete! (34.25s)
+Test Suite 'All tests' started at 2026-12-20 02:52:48.620.
+Test Suite 'SufraGatePackageTests.xctest' started at 2026-12-20 02:52:48.620.
+Test Suite 'AccountDeletionTests' started at 2026-12-20 02:52:48.620.
 Test Case '-[SufraTests.AccountDeletionTests testBalanceRefusalSpeaksBothDirections]' started.
-Test Case '-[SufraTests.AccountDeletionTests testBalanceRefusalSpeaksBothDirections]' passed (0.005 seconds).
+Test Case '-[SufraTests.AccountDeletionTests testBalanceRefusalSpeaksBothDirections]' passed (0.004 seconds).
 Test Case '-[SufraTests.AccountDeletionTests testBalanceRefusalStaysOutOfTheWayOfTheOtherAnswers]' started.
 Test Case '-[SufraTests.AccountDeletionTests testBalanceRefusalStaysOutOfTheWayOfTheOtherAnswers]' passed (0.000 seconds).
 Test Case '-[SufraTests.AccountDeletionTests testTheGateCountsMembersNotOfficers]' started.
@@ -422,9 +422,9 @@ Test Case '-[SufraTests.AccountDeletionTests testTheOwnersRefusalSaysWhatToDo]' 
 Test Case '-[SufraTests.AccountDeletionTests testTheOwnersRefusalSaysWhatToDo]' passed (0.000 seconds).
 Test Case '-[SufraTests.AccountDeletionTests testTheWordHasToBeTypedExactly]' started.
 Test Case '-[SufraTests.AccountDeletionTests testTheWordHasToBeTypedExactly]' passed (0.000 seconds).
-Test Suite 'AccountDeletionTests' passed at 2026-12-20 01:47:13.276.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 0.006 (0.006) seconds
-Test Suite 'AccountProbeTests' started at 2026-12-20 01:47:13.276.
+Test Suite 'AccountDeletionTests' passed at 2026-12-20 02:52:48.625.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'AccountProbeTests' started at 2026-12-20 02:52:48.625.
 Test Case '-[SufraTests.AccountProbeTests testAnAccountThatIsNotThereIsGone]' started.
 Test Case '-[SufraTests.AccountProbeTests testAnAccountThatIsNotThereIsGone]' passed (0.000 seconds).
 Test Case '-[SufraTests.AccountProbeTests testAnAnsweredProbeMeansTheAccountIsStillThere]' started.
@@ -433,24 +433,24 @@ Test Case '-[SufraTests.AccountProbeTests testAnExpiredTokenIsNotProofTheAccount
 Test Case '-[SufraTests.AccountProbeTests testAnExpiredTokenIsNotProofTheAccountIsGone]' passed (0.000 seconds).
 Test Case '-[SufraTests.AccountProbeTests testAServerFailureIsNotProofEither]' started.
 Test Case '-[SufraTests.AccountProbeTests testAServerFailureIsNotProofEither]' passed (0.000 seconds).
-Test Suite 'AccountProbeTests' passed at 2026-12-20 01:47:13.277.
+Test Suite 'AccountProbeTests' passed at 2026-12-20 02:52:48.625.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'ApiFailureTests' started at 2026-12-20 01:47:13.277.
+Test Suite 'ApiFailureTests' started at 2026-12-20 02:52:48.625.
 Test Case '-[SufraTests.ApiFailureTests testAConnectionFailureHasNoStatus]' started.
 Test Case '-[SufraTests.ApiFailureTests testAConnectionFailureHasNoStatus]' passed (0.000 seconds).
 Test Case '-[SufraTests.ApiFailureTests testAGoTrueMsgIsReadEvenWhenThereIsNoMessageField]' started.
-Test Case '-[SufraTests.ApiFailureTests testAGoTrueMsgIsReadEvenWhenThereIsNoMessageField]' passed (0.001 seconds).
+Test Case '-[SufraTests.ApiFailureTests testAGoTrueMsgIsReadEvenWhenThereIsNoMessageField]' passed (0.002 seconds).
 Test Case '-[SufraTests.ApiFailureTests testAnArabicServerMessageIsShownAsItIs]' started.
 Test Case '-[SufraTests.ApiFailureTests testAnArabicServerMessageIsShownAsItIs]' passed (0.001 seconds).
 Test Case '-[SufraTests.ApiFailureTests testAnEmptyBodyStillGetsASentence]' started.
 Test Case '-[SufraTests.ApiFailureTests testAnEmptyBodyStillGetsASentence]' passed (0.000 seconds).
 Test Case '-[SufraTests.ApiFailureTests testTheServersOwnWordsAreKept]' started.
-Test Case '-[SufraTests.ApiFailureTests testTheServersOwnWordsAreKept]' passed (0.003 seconds).
+Test Case '-[SufraTests.ApiFailureTests testTheServersOwnWordsAreKept]' passed (0.002 seconds).
 Test Case '-[SufraTests.ApiFailureTests testTheStatusRidesOnTheError]' started.
 Test Case '-[SufraTests.ApiFailureTests testTheStatusRidesOnTheError]' passed (0.000 seconds).
-Test Suite 'ApiFailureTests' passed at 2026-12-20 01:47:13.283.
-	 Executed 6 tests, with 0 failures (0 unexpected) in 0.006 (0.006) seconds
-Test Suite 'AppLockTests' started at 2026-12-20 01:47:13.283.
+Test Suite 'ApiFailureTests' passed at 2026-12-20 02:52:48.631.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+Test Suite 'AppLockTests' started at 2026-12-20 02:52:48.631.
 Test Case '-[SufraTests.AppLockTests testAColdLaunchWithASessionLocksTheApp]' started.
 Test Case '-[SufraTests.AppLockTests testAColdLaunchWithASessionLocksTheApp]' passed (0.000 seconds).
 Test Case '-[SufraTests.AppLockTests testAColdLaunchWithoutASessionDoesNotLock]' started.
@@ -467,9 +467,9 @@ Test Case '-[SufraTests.AppLockTests testTheSecondFailureOffersThePasscode]' sta
 Test Case '-[SufraTests.AppLockTests testTheSecondFailureOffersThePasscode]' passed (0.000 seconds).
 Test Case '-[SufraTests.AppLockTests testTwoFailuresSwitchThePolicyToTheDevicePasscode]' started.
 Test Case '-[SufraTests.AppLockTests testTwoFailuresSwitchThePolicyToTheDevicePasscode]' passed (0.000 seconds).
-Test Suite 'AppLockTests' passed at 2026-12-20 01:47:13.284.
+Test Suite 'AppLockTests' passed at 2026-12-20 02:52:48.632.
 	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'AppModeTests' started at 2026-12-20 01:47:13.284.
+Test Suite 'AppModeTests' started at 2026-12-20 02:52:48.632.
 Test Case '-[SufraTests.AppModeTests testTheChoiceIsKeptAndStartsOff]' started.
 Test Case '-[SufraTests.AppModeTests testTheChoiceIsKeptAndStartsOff]' passed (0.004 seconds).
 Test Case '-[SufraTests.AppModeTests testTheFullLayoutShowsEveryRow]' started.
@@ -478,14 +478,14 @@ Test Case '-[SufraTests.AppModeTests testTheSimpleLayoutKeepsThreeRowsAndHidesTh
 Test Case '-[SufraTests.AppModeTests testTheSimpleLayoutKeepsThreeRowsAndHidesTheRest]' passed (0.000 seconds).
 Test Case '-[SufraTests.AppModeTests testTheSummaryNamesWhatIsOnScreen]' started.
 Test Case '-[SufraTests.AppModeTests testTheSummaryNamesWhatIsOnScreen]' passed (0.000 seconds).
-Test Suite 'AppModeTests' passed at 2026-12-20 01:47:13.288.
+Test Suite 'AppModeTests' passed at 2026-12-20 02:52:48.637.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
-Test Suite 'AppVersionTests' started at 2026-12-20 01:47:13.288.
+Test Suite 'AppVersionTests' started at 2026-12-20 02:52:48.637.
 Test Case '-[SufraTests.AppVersionTests testTheVersionAndBuildComeFromTheBundle]' started.
 Test Case '-[SufraTests.AppVersionTests testTheVersionAndBuildComeFromTheBundle]' passed (0.000 seconds).
-Test Suite 'AppVersionTests' passed at 2026-12-20 01:47:13.289.
+Test Suite 'AppVersionTests' passed at 2026-12-20 02:52:48.637.
 	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'ArchivedMealsTests' started at 2026-12-20 01:47:13.289.
+Test Suite 'ArchivedMealsTests' started at 2026-12-20 02:52:48.637.
 Test Case '-[SufraTests.ArchivedMealsTests testAClosedMonthOpensOnItsOwnMeals]' started.
 Test Case '-[SufraTests.ArchivedMealsTests testAClosedMonthOpensOnItsOwnMeals]' passed (0.001 seconds).
 Test Case '-[SufraTests.ArchivedMealsTests testAPeriodWithNoMealsOpensEmpty]' started.
@@ -494,9 +494,9 @@ Test Case '-[SufraTests.ArchivedMealsTests testReadingAClosedMonthWritesNothingB
 Test Case '-[SufraTests.ArchivedMealsTests testReadingAClosedMonthWritesNothingBack]' passed (0.000 seconds).
 Test Case '-[SufraTests.ArchivedMealsTests testTheArchivedMealsAddUpTheWayTheMonthCountedThem]' started.
 Test Case '-[SufraTests.ArchivedMealsTests testTheArchivedMealsAddUpTheWayTheMonthCountedThem]' passed (0.000 seconds).
-Test Suite 'ArchivedMealsTests' passed at 2026-12-20 01:47:13.290.
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'AuditEngineTests' started at 2026-12-20 01:47:13.290.
+Test Suite 'ArchivedMealsTests' passed at 2026-12-20 02:52:48.639.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'AuditEngineTests' started at 2026-12-20 02:52:48.639.
 Test Case '-[SufraTests.AuditEngineTests testAFeeWithNothingInTheDrawerIsNamed]' started.
 Test Case '-[SufraTests.AuditEngineTests testAFeeWithNothingInTheDrawerIsNamed]' passed (0.001 seconds).
 Test Case '-[SufraTests.AuditEngineTests testAllocatedGapIsNotAnOpenShortage]' started.
@@ -506,7 +506,7 @@ Test Case '-[SufraTests.AuditEngineTests testAnUnnamedExpenseIsNamedInWords]' pa
 Test Case '-[SufraTests.AuditEngineTests testAPaymentBiggerThanWhatHeOwesIsFlagged]' started.
 Test Case '-[SufraTests.AuditEngineTests testAPaymentBiggerThanWhatHeOwesIsFlagged]' passed (0.004 seconds).
 Test Case '-[SufraTests.AuditEngineTests testAPurchaseDatedOutsideThePeriodIsFlagged]' started.
-Test Case '-[SufraTests.AuditEngineTests testAPurchaseDatedOutsideThePeriodIsFlagged]' passed (0.002 seconds).
+Test Case '-[SufraTests.AuditEngineTests testAPurchaseDatedOutsideThePeriodIsFlagged]' passed (0.003 seconds).
 Test Case '-[SufraTests.AuditEngineTests testCleanDocumentHasNothing]' started.
 Test Case '-[SufraTests.AuditEngineTests testCleanDocumentHasNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.AuditEngineTests testCountedDrawerAgainstTheBooks]' started.
@@ -533,9 +533,9 @@ Test Case '-[SufraTests.AuditEngineTests testTheSameOfficerTwiceOnOneMealIsFlagg
 Test Case '-[SufraTests.AuditEngineTests testTheSameOfficerTwiceOnOneMealIsFlagged]' passed (0.000 seconds).
 Test Case '-[SufraTests.AuditEngineTests testTheSamePaymentTwiceOnOneDayIsFlagged]' started.
 Test Case '-[SufraTests.AuditEngineTests testTheSamePaymentTwiceOnOneDayIsFlagged]' passed (0.001 seconds).
-Test Suite 'AuditEngineTests' passed at 2026-12-20 01:47:13.305.
-	 Executed 18 tests, with 0 failures (0 unexpected) in 0.014 (0.014) seconds
-Test Suite 'AuditHeroTests' started at 2026-12-20 01:47:13.305.
+Test Suite 'AuditEngineTests' passed at 2026-12-20 02:52:48.652.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.013 (0.014) seconds
+Test Suite 'AuditHeroTests' started at 2026-12-20 02:52:48.652.
 Test Case '-[SufraTests.AuditHeroTests testAuditWithFindingsDoesNotSayItFoundNothing]' started.
 Test Case '-[SufraTests.AuditHeroTests testAuditWithFindingsDoesNotSayItFoundNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.AuditHeroTests testCleanAuditReassures]' started.
@@ -547,17 +547,17 @@ Test Case '-[SufraTests.AuditHeroTests testNoRunYetSaysSo]' passed (0.000 second
 Test Case '-[SufraTests.AuditHeroTests testOneBrokenCheckAndOneFindingReadAsOne]' started.
 Test Case '-[SufraTests.AuditHeroTests testOneBrokenCheckAndOneFindingReadAsOne]' passed (0.000 seconds).
 Test Case '-[SufraTests.AuditHeroTests testTodayAndYesterdayAndOlderAreNamed]' started.
-Test Case '-[SufraTests.AuditHeroTests testTodayAndYesterdayAndOlderAreNamed]' passed (0.000 seconds).
-Test Suite 'AuditHeroTests' passed at 2026-12-20 01:47:13.306.
+Test Case '-[SufraTests.AuditHeroTests testTodayAndYesterdayAndOlderAreNamed]' passed (0.001 seconds).
+Test Suite 'AuditHeroTests' passed at 2026-12-20 02:52:48.654.
 	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'AuditUnitsCheckTests' started at 2026-12-20 01:47:13.306.
+Test Suite 'AuditUnitsCheckTests' started at 2026-12-20 02:52:48.654.
 Test Case '-[SufraTests.AuditUnitsCheckTests testARealStockItemWithUnitsThatCannotBeConvertedIsStillNamed]' started.
 Test Case '-[SufraTests.AuditUnitsCheckTests testARealStockItemWithUnitsThatCannotBeConvertedIsStillNamed]' passed (0.000 seconds).
 Test Case '-[SufraTests.AuditUnitsCheckTests testSundriesAndGasAreNotNamedByTheUnitsCheck]' started.
-Test Case '-[SufraTests.AuditUnitsCheckTests testSundriesAndGasAreNotNamedByTheUnitsCheck]' passed (0.000 seconds).
-Test Suite 'AuditUnitsCheckTests' passed at 2026-12-20 01:47:13.307.
+Test Case '-[SufraTests.AuditUnitsCheckTests testSundriesAndGasAreNotNamedByTheUnitsCheck]' passed (0.001 seconds).
+Test Suite 'AuditUnitsCheckTests' passed at 2026-12-20 02:52:48.655.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'AuthorityTests' started at 2026-12-20 01:47:13.307.
+Test Suite 'AuthorityTests' started at 2026-12-20 02:52:48.655.
 Test Case '-[SufraTests.AuthorityTests testADeputyCanDischargeAnotherDeputy]' started.
 Test Case '-[SufraTests.AuthorityTests testADeputyCanDischargeAnotherDeputy]' passed (0.000 seconds).
 Test Case '-[SufraTests.AuthorityTests testADeputyCannotDemoteTheOwner]' started.
@@ -580,35 +580,35 @@ Test Case '-[SufraTests.AuthorityTests testTheOwnerCannotDemoteHimselfEither]' s
 Test Case '-[SufraTests.AuthorityTests testTheOwnerCannotDemoteHimselfEither]' passed (0.000 seconds).
 Test Case '-[SufraTests.AuthorityTests testTheOwnerDischargesADeputy]' started.
 Test Case '-[SufraTests.AuthorityTests testTheOwnerDischargesADeputy]' passed (0.000 seconds).
-Test Suite 'AuthorityTests' passed at 2026-12-20 01:47:13.308.
+Test Suite 'AuthorityTests' passed at 2026-12-20 02:52:48.656.
 	 Executed 11 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'BalanceEngineTests' started at 2026-12-20 01:47:13.308.
+Test Suite 'BalanceEngineTests' started at 2026-12-20 02:52:48.656.
 Test Case '-[SufraTests.BalanceEngineTests testAccountsSplitIncidentalsEqually]' started.
 Test Case '-[SufraTests.BalanceEngineTests testAccountsSplitIncidentalsEqually]' passed (0.002 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testADepartedMansDebtHasItsOwnLineAndIsNotInsideTheOfficersOne]' started.
-Test Case '-[SufraTests.BalanceEngineTests testADepartedMansDebtHasItsOwnLineAndIsNotInsideTheOfficersOne]' passed (0.001 seconds).
+Test Case '-[SufraTests.BalanceEngineTests testADepartedMansDebtHasItsOwnLineAndIsNotInsideTheOfficersOne]' passed (0.000 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testAllocatingTheDeficitShowsItAsCustody]' started.
-Test Case '-[SufraTests.BalanceEngineTests testAllocatingTheDeficitShowsItAsCustody]' passed (0.005 seconds).
+Test Case '-[SufraTests.BalanceEngineTests testAllocatingTheDeficitShowsItAsCustody]' passed (0.002 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testAManWhoLeftIsNotInTheDivisorAndLeavesNoGap]' started.
-Test Case '-[SufraTests.BalanceEngineTests testAManWhoLeftIsNotInTheDivisorAndLeavesNoGap]' passed (0.001 seconds).
+Test Case '-[SufraTests.BalanceEngineTests testAManWhoLeftIsNotInTheDivisorAndLeavesNoGap]' passed (0.000 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testAStoredManualGasFigureNeverCounts]' started.
-Test Case '-[SufraTests.BalanceEngineTests testAStoredManualGasFigureNeverCounts]' passed (0.001 seconds).
+Test Case '-[SufraTests.BalanceEngineTests testAStoredManualGasFigureNeverCounts]' passed (0.000 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testBalanceSides]' started.
-Test Case '-[SufraTests.BalanceEngineTests testBalanceSides]' passed (0.003 seconds).
+Test Case '-[SufraTests.BalanceEngineTests testBalanceSides]' passed (0.001 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testCountedCashReplacesTheLedgerCash]' started.
 Test Case '-[SufraTests.BalanceEngineTests testCountedCashReplacesTheLedgerCash]' passed (0.001 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testDistributedWasteFollowsTheMealsThatAteIt]' started.
 Test Case '-[SufraTests.BalanceEngineTests testDistributedWasteFollowsTheMealsThatAteIt]' passed (0.000 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testObligationsAndSystemGap]' started.
-Test Case '-[SufraTests.BalanceEngineTests testObligationsAndSystemGap]' passed (0.003 seconds).
+Test Case '-[SufraTests.BalanceEngineTests testObligationsAndSystemGap]' passed (0.001 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testOpeningGapCountsTheSupplierDebt]' started.
 Test Case '-[SufraTests.BalanceEngineTests testOpeningGapCountsTheSupplierDebt]' passed (0.000 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testReconFigures]' started.
-Test Case '-[SufraTests.BalanceEngineTests testReconFigures]' passed (0.003 seconds).
+Test Case '-[SufraTests.BalanceEngineTests testReconFigures]' passed (0.001 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testSupplierDebts]' started.
-Test Case '-[SufraTests.BalanceEngineTests testSupplierDebts]' passed (0.001 seconds).
+Test Case '-[SufraTests.BalanceEngineTests testSupplierDebts]' passed (0.000 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testTheCardNamesTheCustodyTheAuditNames]' started.
-Test Case '-[SufraTests.BalanceEngineTests testTheCardNamesTheCustodyTheAuditNames]' passed (0.001 seconds).
+Test Case '-[SufraTests.BalanceEngineTests testTheCardNamesTheCustodyTheAuditNames]' passed (0.000 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testTheCardsTwoSidesDifferByExactlyTheGap]' started.
 Test Case '-[SufraTests.BalanceEngineTests testTheCardsTwoSidesDifferByExactlyTheGap]' passed (0.000 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testTheClosingCardIsLiyyaMinusAleyyaAndItEqualsWhatCameInPlusTheCarried]' started.
@@ -623,9 +623,9 @@ Test Case '-[SufraTests.BalanceEngineTests testTheOfficerLineIsBeforeTheFeeAndTh
 Test Case '-[SufraTests.BalanceEngineTests testTheOfficerLineIsBeforeTheFeeAndTheCardBalancesOnIt]' passed (0.000 seconds).
 Test Case '-[SufraTests.BalanceEngineTests testTheSubsidyShareIsHandedOutInWholePiastres]' started.
 Test Case '-[SufraTests.BalanceEngineTests testTheSubsidyShareIsHandedOutInWholePiastres]' passed (0.000 seconds).
-Test Suite 'BalanceEngineTests' passed at 2026-12-20 01:47:13.334.
-	 Executed 20 tests, with 0 failures (0 unexpected) in 0.025 (0.026) seconds
-Test Suite 'BooksEngineTests' started at 2026-12-20 01:47:13.334.
+Test Suite 'BalanceEngineTests' passed at 2026-12-20 02:52:48.667.
+	 Executed 20 tests, with 0 failures (0 unexpected) in 0.011 (0.011) seconds
+Test Suite 'BooksEngineTests' started at 2026-12-20 02:52:48.667.
 Test Case '-[SufraTests.BooksEngineTests testAClosedJournalIsNotOpen]' started.
 Test Case '-[SufraTests.BooksEngineTests testAClosedJournalIsNotOpen]' passed (0.000 seconds).
 Test Case '-[SufraTests.BooksEngineTests testAMealNeedsSomeoneWhoAte]' started.
@@ -656,25 +656,25 @@ Test Case '-[SufraTests.BooksEngineTests testSupplierAndCustodyTypes]' started.
 Test Case '-[SufraTests.BooksEngineTests testSupplierAndCustodyTypes]' passed (0.000 seconds).
 Test Case '-[SufraTests.BooksEngineTests testTheTypeListIsTheWebAppsFourteen]' started.
 Test Case '-[SufraTests.BooksEngineTests testTheTypeListIsTheWebAppsFourteen]' passed (0.000 seconds).
-Test Suite 'BooksEngineTests' passed at 2026-12-20 01:47:13.336.
+Test Suite 'BooksEngineTests' passed at 2026-12-20 02:52:48.669.
 	 Executed 15 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'BooksMiscGasSliceTests' started at 2026-12-20 01:47:13.336.
+Test Suite 'BooksMiscGasSliceTests' started at 2026-12-20 02:52:48.669.
 Test Case '-[SufraTests.BooksMiscGasSliceTests testGasHasItsOwnAccountAndEmptiesWhenDistributed]' started.
 Test Case '-[SufraTests.BooksMiscGasSliceTests testGasHasItsOwnAccountAndEmptiesWhenDistributed]' passed (0.000 seconds).
 Test Case '-[SufraTests.BooksMiscGasSliceTests testIncidentalsGoToTheirOwnAccount]' started.
 Test Case '-[SufraTests.BooksMiscGasSliceTests testIncidentalsGoToTheirOwnAccount]' passed (0.000 seconds).
-Test Suite 'BooksMiscGasSliceTests' passed at 2026-12-20 01:47:13.337.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'BooksPostedTests' started at 2026-12-20 01:47:13.337.
+Test Suite 'BooksMiscGasSliceTests' passed at 2026-12-20 02:52:48.670.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'BooksPostedTests' started at 2026-12-20 02:52:48.670.
 Test Case '-[SufraTests.BooksPostedTests testAnEmptyDocumentPostsNothing]' started.
 Test Case '-[SufraTests.BooksPostedTests testAnEmptyDocumentPostsNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.BooksPostedTests testEveryPostedEntryBalances]' started.
 Test Case '-[SufraTests.BooksPostedTests testEveryPostedEntryBalances]' passed (0.000 seconds).
 Test Case '-[SufraTests.BooksPostedTests testTheJournalsDrawerIsTheAppsDrawer]' started.
 Test Case '-[SufraTests.BooksPostedTests testTheJournalsDrawerIsTheAppsDrawer]' passed (0.000 seconds).
-Test Suite 'BooksPostedTests' passed at 2026-12-20 01:47:13.338.
+Test Suite 'BooksPostedTests' passed at 2026-12-20 02:52:48.671.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'BooksRequiredFieldsTests' started at 2026-12-20 01:47:13.338.
+Test Suite 'BooksRequiredFieldsTests' started at 2026-12-20 02:52:48.671.
 Test Case '-[SufraTests.BooksRequiredFieldsTests testBlankItemIsRefused]' started.
 Test Case '-[SufraTests.BooksRequiredFieldsTests testBlankItemIsRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.BooksRequiredFieldsTests testBlankMealNameIsRefused]' started.
@@ -689,14 +689,14 @@ Test Case '-[SufraTests.BooksRequiredFieldsTests testNoNamelessAccountIsEverWrit
 Test Case '-[SufraTests.BooksRequiredFieldsTests testNoNamelessAccountIsEverWritten]' passed (0.000 seconds).
 Test Case '-[SufraTests.BooksRequiredFieldsTests testSpacesOnlyCountAsBlank]' started.
 Test Case '-[SufraTests.BooksRequiredFieldsTests testSpacesOnlyCountAsBlank]' passed (0.000 seconds).
-Test Suite 'BooksRequiredFieldsTests' passed at 2026-12-20 01:47:13.339.
+Test Suite 'BooksRequiredFieldsTests' passed at 2026-12-20 02:52:48.671.
 	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'BooksStockSliceTests' started at 2026-12-20 01:47:13.339.
+Test Suite 'BooksStockSliceTests' started at 2026-12-20 02:52:48.671.
 Test Case '-[SufraTests.BooksStockSliceTests testTheJournalsShelfIsTheAppsShelf]' started.
-Test Case '-[SufraTests.BooksStockSliceTests testTheJournalsShelfIsTheAppsShelf]' passed (0.001 seconds).
-Test Suite 'BooksStockSliceTests' passed at 2026-12-20 01:47:13.339.
-	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'CameraAccessTests' started at 2026-12-20 01:47:13.339.
+Test Case '-[SufraTests.BooksStockSliceTests testTheJournalsShelfIsTheAppsShelf]' passed (0.000 seconds).
+Test Suite 'BooksStockSliceTests' passed at 2026-12-20 02:52:48.672.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'CameraAccessTests' started at 2026-12-20 02:52:48.672.
 Test Case '-[SufraTests.CameraAccessTests testADeviceWithNoCameraSaysSoAndPointsAtThePicker]' started.
 Test Case '-[SufraTests.CameraAccessTests testADeviceWithNoCameraSaysSoAndPointsAtThePicker]' passed (0.000 seconds).
 Test Case '-[SufraTests.CameraAccessTests testAGrantedCameraOpens]' started.
@@ -707,9 +707,9 @@ Test Case '-[SufraTests.CameraAccessTests testTheFirstTimeItAsksForPermission]' 
 Test Case '-[SufraTests.CameraAccessTests testTheFirstTimeItAsksForPermission]' passed (0.000 seconds).
 Test Case '-[SufraTests.CameraAccessTests testTheLimitIsThreePhotos]' started.
 Test Case '-[SufraTests.CameraAccessTests testTheLimitIsThreePhotos]' passed (0.000 seconds).
-Test Suite 'CameraAccessTests' passed at 2026-12-20 01:47:13.340.
+Test Suite 'CameraAccessTests' passed at 2026-12-20 02:52:48.672.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'CarriedFigureTests' started at 2026-12-20 01:47:13.340.
+Test Suite 'CarriedFigureTests' started at 2026-12-20 02:52:48.672.
 Test Case '-[SufraTests.CarriedFigureTests testADecimalIsANumber]' started.
 Test Case '-[SufraTests.CarriedFigureTests testADecimalIsANumber]' passed (0.000 seconds).
 Test Case '-[SufraTests.CarriedFigureTests testATypedMapIsKept]' started.
@@ -722,9 +722,9 @@ Test Case '-[SufraTests.CarriedFigureTests testTextIsReadToo]' started.
 Test Case '-[SufraTests.CarriedFigureTests testTextIsReadToo]' passed (0.000 seconds).
 Test Case '-[SufraTests.CarriedFigureTests testWhatIsNotANumberIsLeftOut]' started.
 Test Case '-[SufraTests.CarriedFigureTests testWhatIsNotANumberIsLeftOut]' passed (0.000 seconds).
-Test Suite 'CarriedFigureTests' passed at 2026-12-20 01:47:13.341.
+Test Suite 'CarriedFigureTests' passed at 2026-12-20 02:52:48.673.
 	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'CashCountTests' started at 2026-12-20 01:47:13.341.
+Test Suite 'CashCountTests' started at 2026-12-20 02:52:48.673.
 Test Case '-[SufraTests.CashCountTests testACountFromAnotherPeriodDoesNotStandForThisOne]' started.
 Test Case '-[SufraTests.CashCountTests testACountFromAnotherPeriodDoesNotStandForThisOne]' passed (0.000 seconds).
 Test Case '-[SufraTests.CashCountTests testACountIsAFigureWithADayAndAPeriod]' started.
@@ -743,9 +743,9 @@ Test Case '-[SufraTests.CashCountTests testNoCountAtAllSaysSo]' started.
 Test Case '-[SufraTests.CashCountTests testNoCountAtAllSaysSo]' passed (0.000 seconds).
 Test Case '-[SufraTests.CashCountTests testZeroIsACountAndNoCountIsNotZero]' started.
 Test Case '-[SufraTests.CashCountTests testZeroIsACountAndNoCountIsNotZero]' passed (0.000 seconds).
-Test Suite 'CashCountTests' passed at 2026-12-20 01:47:13.342.
-	 Executed 9 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'ChatFeatureTests' started at 2026-12-20 01:47:13.342.
+Test Suite 'CashCountTests' passed at 2026-12-20 02:52:48.675.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'ChatFeatureTests' started at 2026-12-20 02:52:48.675.
 Test Case '-[SufraTests.ChatFeatureTests testAComplaintIsReadOutOfItsLine]' started.
 Test Case '-[SufraTests.ChatFeatureTests testAComplaintIsReadOutOfItsLine]' passed (0.000 seconds).
 Test Case '-[SufraTests.ChatFeatureTests testAComplaintWithoutAReferenceIsKnownByItsMessageId]' started.
@@ -770,9 +770,9 @@ Test Case '-[SufraTests.ChatFeatureTests testTicksFollowTheFurthestReader]' star
 Test Case '-[SufraTests.ChatFeatureTests testTicksFollowTheFurthestReader]' passed (0.000 seconds).
 Test Case '-[SufraTests.ChatFeatureTests testTickTextIsTheWebAppsOwn]' started.
 Test Case '-[SufraTests.ChatFeatureTests testTickTextIsTheWebAppsOwn]' passed (0.000 seconds).
-Test Suite 'ChatFeatureTests' passed at 2026-12-20 01:47:13.345.
+Test Suite 'ChatFeatureTests' passed at 2026-12-20 02:52:48.677.
 	 Executed 12 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'ChatReplyTests' started at 2026-12-20 01:47:13.345.
+Test Suite 'ChatReplyTests' started at 2026-12-20 02:52:48.677.
 Test Case '-[SufraTests.ChatReplyTests testAComplaintAboutTheAccountCarriesNoMeal]' started.
 Test Case '-[SufraTests.ChatReplyTests testAComplaintAboutTheAccountCarriesNoMeal]' passed (0.000 seconds).
 Test Case '-[SufraTests.ChatReplyTests testAComplaintFiledOnThePhoneReadsBackTheSame]' started.
@@ -795,9 +795,9 @@ Test Case '-[SufraTests.ChatReplyTests testTheReferenceIsTheSameForTheSameSeed]'
 Test Case '-[SufraTests.ChatReplyTests testTheReferenceIsTheSameForTheSameSeed]' passed (0.000 seconds).
 Test Case '-[SufraTests.ChatReplyTests testTwoMealsInOneLineBothComeOut]' started.
 Test Case '-[SufraTests.ChatReplyTests testTwoMealsInOneLineBothComeOut]' passed (0.000 seconds).
-Test Suite 'ChatReplyTests' passed at 2026-12-20 01:47:13.347.
-	 Executed 11 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'ChefEngineTests' started at 2026-12-20 01:47:13.347.
+Test Suite 'ChatReplyTests' passed at 2026-12-20 02:52:48.678.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'ChefEngineTests' started at 2026-12-20 02:52:48.678.
 Test Case '-[SufraTests.ChefEngineTests testADishIsNotRepeatedInsideThreeDays]' started.
 Test Case '-[SufraTests.ChefEngineTests testADishIsNotRepeatedInsideThreeDays]' passed (0.001 seconds).
 Test Case '-[SufraTests.ChefEngineTests testAMealWithNothingInTheStoreSaysSo]' started.
@@ -818,48 +818,48 @@ Test Case '-[SufraTests.ChefEngineTests testUnitsAreConvertedToOneBasePerIngredi
 Test Case '-[SufraTests.ChefEngineTests testUnitsAreConvertedToOneBasePerIngredient]' passed (0.000 seconds).
 Test Case '-[SufraTests.ChefEngineTests testWhatADishIsShortOf]' started.
 Test Case '-[SufraTests.ChefEngineTests testWhatADishIsShortOf]' passed (0.000 seconds).
-Test Suite 'ChefEngineTests' passed at 2026-12-20 01:47:13.351.
-	 Executed 10 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
-Test Suite 'ChefFreePoolTests' started at 2026-12-20 01:47:13.351.
+Test Suite 'ChefEngineTests' passed at 2026-12-20 02:52:48.682.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'ChefFreePoolTests' started at 2026-12-20 02:52:48.682.
 Test Case '-[SufraTests.ChefFreePoolTests testCookingTakesTheFreeGoodsFirstAndCostsNothing]' started.
 Test Case '-[SufraTests.ChefFreePoolTests testCookingTakesTheFreeGoodsFirstAndCostsNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.ChefFreePoolTests testTheChefSeesBothShelves]' started.
 Test Case '-[SufraTests.ChefFreePoolTests testTheChefSeesBothShelves]' passed (0.000 seconds).
 Test Case '-[SufraTests.ChefFreePoolTests testWhenTheFreeGoodsRunOutTheStorePriceApplies]' started.
 Test Case '-[SufraTests.ChefFreePoolTests testWhenTheFreeGoodsRunOutTheStorePriceApplies]' passed (0.000 seconds).
-Test Suite 'ChefFreePoolTests' passed at 2026-12-20 01:47:13.352.
+Test Suite 'ChefFreePoolTests' passed at 2026-12-20 02:52:48.683.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'ClosedAccountPaymentTests' started at 2026-12-20 01:47:13.352.
+Test Suite 'ClosedAccountPaymentTests' started at 2026-12-20 02:52:48.683.
 Test Case '-[SufraTests.ClosedAccountPaymentTests testAClosedAccountIsOneWhoseSettleWasPaid]' started.
 Test Case '-[SufraTests.ClosedAccountPaymentTests testAClosedAccountIsOneWhoseSettleWasPaid]' passed (0.000 seconds).
 Test Case '-[SufraTests.ClosedAccountPaymentTests testAPaymentForAClosedAccountIsRefusedAndAnOpenOneIsNot]' started.
 Test Case '-[SufraTests.ClosedAccountPaymentTests testAPaymentForAClosedAccountIsRefusedAndAnOpenOneIsNot]' passed (0.000 seconds).
-Test Suite 'ClosedAccountPaymentTests' passed at 2026-12-20 01:47:13.353.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'CodeAttemptsTests' started at 2026-12-20 01:47:13.353.
+Test Suite 'ClosedAccountPaymentTests' passed at 2026-12-20 02:52:48.683.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'CodeAttemptsTests' started at 2026-12-20 02:52:48.683.
 Test Case '-[SufraTests.CodeAttemptsTests testAGoodCodeClearsTheCount]' started.
-Test Case '-[SufraTests.CodeAttemptsTests testAGoodCodeClearsTheCount]' passed (0.004 seconds).
+Test Case '-[SufraTests.CodeAttemptsTests testAGoodCodeClearsTheCount]' passed (0.003 seconds).
 Test Case '-[SufraTests.CodeAttemptsTests testTenWrongCodesInAnHourLockTheField]' started.
 Test Case '-[SufraTests.CodeAttemptsTests testTenWrongCodesInAnHourLockTheField]' passed (0.000 seconds).
 Test Case '-[SufraTests.CodeAttemptsTests testTheLockLiftsWithTheWindow]' started.
 Test Case '-[SufraTests.CodeAttemptsTests testTheLockLiftsWithTheWindow]' passed (0.000 seconds).
 Test Case '-[SufraTests.CodeAttemptsTests testTheWindowStartsAtTheFirstWrongCode]' started.
 Test Case '-[SufraTests.CodeAttemptsTests testTheWindowStartsAtTheFirstWrongCode]' passed (0.000 seconds).
-Test Suite 'CodeAttemptsTests' passed at 2026-12-20 01:47:13.358.
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
-Test Suite 'CollectedRowsTests' started at 2026-12-20 01:47:13.358.
+Test Suite 'CodeAttemptsTests' passed at 2026-12-20 02:52:48.688.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'CollectedRowsTests' started at 2026-12-20 02:52:48.688.
 Test Case '-[SufraTests.CollectedRowsTests testTheSameBatchOnAReadListWritesOnce]' started.
 Test Case '-[SufraTests.CollectedRowsTests testTheSameBatchOnAReadListWritesOnce]' passed (0.000 seconds).
-Test Suite 'CollectedRowsTests' passed at 2026-12-20 01:47:13.358.
+Test Suite 'CollectedRowsTests' passed at 2026-12-20 02:52:48.688.
 	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'ConfigTests' started at 2026-12-20 01:47:13.358.
+Test Suite 'ConfigTests' started at 2026-12-20 02:52:48.688.
 Test Case '-[SufraTests.ConfigTests testCaptchaIsOffByDecision]' started.
 Test Case '-[SufraTests.ConfigTests testCaptchaIsOffByDecision]' passed (0.000 seconds).
 Test Case '-[SufraTests.ConfigTests testTheWriteModeSaysWhyNotJustWhether]' started.
 Test Case '-[SufraTests.ConfigTests testTheWriteModeSaysWhyNotJustWhether]' passed (0.000 seconds).
-Test Suite 'ConfigTests' passed at 2026-12-20 01:47:13.358.
+Test Suite 'ConfigTests' passed at 2026-12-20 02:52:48.689.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'CountRecordTests' started at 2026-12-20 01:47:13.358.
+Test Suite 'CountRecordTests' started at 2026-12-20 02:52:48.689.
 Test Case '-[SufraTests.CountRecordTests testBookThatMovedDownAfterTheCount]' started.
 Test Case '-[SufraTests.CountRecordTests testBookThatMovedDownAfterTheCount]' passed (0.000 seconds).
 Test Case '-[SufraTests.CountRecordTests testCountAboveTheBookIsASurplus]' started.
@@ -874,18 +874,18 @@ Test Case '-[SufraTests.CountRecordTests testOldCountWithNoExpectedShowsNoDiffer
 Test Case '-[SufraTests.CountRecordTests testOldCountWithNoExpectedShowsNoDifference]' passed (0.000 seconds).
 Test Case '-[SufraTests.CountRecordTests testTextCountReads]' started.
 Test Case '-[SufraTests.CountRecordTests testTextCountReads]' passed (0.000 seconds).
-Test Suite 'CountRecordTests' passed at 2026-12-20 01:47:13.360.
+Test Suite 'CountRecordTests' passed at 2026-12-20 02:52:48.690.
 	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'CustodySidesTests' started at 2026-12-20 01:47:13.360.
+Test Suite 'CustodySidesTests' started at 2026-12-20 02:52:48.690.
 Test Case '-[SufraTests.CustodySidesTests testTheTwoSidesAreReadApartNotNetted]' started.
 Test Case '-[SufraTests.CustodySidesTests testTheTwoSidesAreReadApartNotNetted]' passed (0.000 seconds).
 Test Case '-[SufraTests.CustodySidesTests testWithNobodyHoldingTheHeldSideIsZero]' started.
 Test Case '-[SufraTests.CustodySidesTests testWithNobodyHoldingTheHeldSideIsZero]' passed (0.000 seconds).
 Test Case '-[SufraTests.CustodySidesTests testWithNobodyOwingTheOwedSideIsZero]' started.
 Test Case '-[SufraTests.CustodySidesTests testWithNobodyOwingTheOwedSideIsZero]' passed (0.000 seconds).
-Test Suite 'CustodySidesTests' passed at 2026-12-20 01:47:13.360.
+Test Suite 'CustodySidesTests' passed at 2026-12-20 02:52:48.690.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'DailyCloseEngineTests' started at 2026-12-20 01:47:13.360.
+Test Suite 'DailyCloseEngineTests' started at 2026-12-20 02:52:48.690.
 Test Case '-[SufraTests.DailyCloseEngineTests testADayWithoutACountRecordsNoFigure]' started.
 Test Case '-[SufraTests.DailyCloseEngineTests testADayWithoutACountRecordsNoFigure]' passed (0.001 seconds).
 Test Case '-[SufraTests.DailyCloseEngineTests testAMatchingCountWritesTheDayWithNoAllocation]' started.
@@ -898,9 +898,9 @@ Test Case '-[SufraTests.DailyCloseEngineTests testTheMessItselfIsWrittenUnderThe
 Test Case '-[SufraTests.DailyCloseEngineTests testTheMessItselfIsWrittenUnderTheManagersName]' passed (0.001 seconds).
 Test Case '-[SufraTests.DailyCloseEngineTests testTheRefusalNamesWhatIsStillUnallocated]' started.
 Test Case '-[SufraTests.DailyCloseEngineTests testTheRefusalNamesWhatIsStillUnallocated]' passed (0.001 seconds).
-Test Suite 'DailyCloseEngineTests' passed at 2026-12-20 01:47:13.367.
-	 Executed 6 tests, with 0 failures (0 unexpected) in 0.006 (0.007) seconds
-Test Suite 'DangerousMoneyConfirmationTests' started at 2026-12-20 01:47:13.367.
+Test Suite 'DailyCloseEngineTests' passed at 2026-12-20 02:52:48.696.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
+Test Suite 'DangerousMoneyConfirmationTests' started at 2026-12-20 02:52:48.696.
 Test Case '-[SufraTests.DangerousMoneyConfirmationTests testClosingACylinderNamesTheMoneyAndTheMeals]' started.
 Test Case '-[SufraTests.DangerousMoneyConfirmationTests testClosingACylinderNamesTheMoneyAndTheMeals]' passed (0.000 seconds).
 Test Case '-[SufraTests.DangerousMoneyConfirmationTests testRemovingAnOpeningDebtNamesTheManAndTheFigure]' started.
@@ -909,13 +909,13 @@ Test Case '-[SufraTests.DangerousMoneyConfirmationTests testRemovingAnOpeningSto
 Test Case '-[SufraTests.DangerousMoneyConfirmationTests testRemovingAnOpeningStockLineNamesItAndItsValue]' passed (0.000 seconds).
 Test Case '-[SufraTests.DangerousMoneyConfirmationTests testReversingADistributionNamesWhatComesBack]' started.
 Test Case '-[SufraTests.DangerousMoneyConfirmationTests testReversingADistributionNamesWhatComesBack]' passed (0.000 seconds).
-Test Suite 'DangerousMoneyConfirmationTests' passed at 2026-12-20 01:47:13.367.
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'DebtAgeTests' started at 2026-12-20 01:47:13.367.
+Test Suite 'DangerousMoneyConfirmationTests' passed at 2026-12-20 02:52:48.697.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'DebtAgeTests' started at 2026-12-20 02:52:48.697.
 Test Case '-[SufraTests.DebtAgeTests testAnotherSupplierIsIgnored]' started.
 Test Case '-[SufraTests.DebtAgeTests testAnotherSupplierIsIgnored]' passed (0.000 seconds).
 Test Case '-[SufraTests.DebtAgeTests testBuyPaidAtTheCounterIsClosed]' started.
-Test Case '-[SufraTests.DebtAgeTests testBuyPaidAtTheCounterIsClosed]' passed (0.000 seconds).
+Test Case '-[SufraTests.DebtAgeTests testBuyPaidAtTheCounterIsClosed]' passed (0.001 seconds).
 Test Case '-[SufraTests.DebtAgeTests testDepartureSettlementDoesNotCloseABuy]' started.
 Test Case '-[SufraTests.DebtAgeTests testDepartureSettlementDoesNotCloseABuy]' passed (0.000 seconds).
 Test Case '-[SufraTests.DebtAgeTests testNothingPaidIsTheOldestBuy]' started.
@@ -930,9 +930,9 @@ Test Case '-[SufraTests.DebtAgeTests testPaymentClearsTheOldestBuyFirst]' starte
 Test Case '-[SufraTests.DebtAgeTests testPaymentClearsTheOldestBuyFirst]' passed (0.000 seconds).
 Test Case '-[SufraTests.DebtAgeTests testSingleBuy]' started.
 Test Case '-[SufraTests.DebtAgeTests testSingleBuy]' passed (0.000 seconds).
-Test Suite 'DebtAgeTests' passed at 2026-12-20 01:47:13.371.
-	 Executed 9 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
-Test Suite 'DeficitSplitTests' started at 2026-12-20 01:47:13.371.
+Test Suite 'DebtAgeTests' passed at 2026-12-20 02:52:48.700.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'DeficitSplitTests' started at 2026-12-20 02:52:48.700.
 Test Case '-[SufraTests.DeficitSplitTests testAnEvenDivisionLeavesNoLeftover]' started.
 Test Case '-[SufraTests.DeficitSplitTests testAnEvenDivisionLeavesNoLeftover]' passed (0.000 seconds).
 Test Case '-[SufraTests.DeficitSplitTests testNoOfficersMeansNothingToSplit]' started.
@@ -951,30 +951,30 @@ Test Case '-[SufraTests.DeficitSplitTests testTheSameDayAlwaysGivesTheSameAnswer
 Test Case '-[SufraTests.DeficitSplitTests testTheSameDayAlwaysGivesTheSameAnswer]' passed (0.000 seconds).
 Test Case '-[SufraTests.DeficitSplitTests testTheSignOfTheDifferenceIsIgnored]' started.
 Test Case '-[SufraTests.DeficitSplitTests testTheSignOfTheDifferenceIsIgnored]' passed (0.000 seconds).
-Test Suite 'DeficitSplitTests' passed at 2026-12-20 01:47:13.373.
-	 Executed 9 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'DemoBooksTests' started at 2026-12-20 01:47:13.373.
+Test Suite 'DeficitSplitTests' passed at 2026-12-20 02:52:48.701.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'DemoBooksTests' started at 2026-12-20 02:52:48.701.
 Test Case '-[SufraTests.DemoBooksTests testTheDemoOpeningIsTheScreensOwnArithmetic]' started.
 Test Case '-[SufraTests.DemoBooksTests testTheDemoOpeningIsTheScreensOwnArithmetic]' passed (0.001 seconds).
-Test Suite 'DemoBooksTests' passed at 2026-12-20 01:47:13.374.
+Test Suite 'DemoBooksTests' passed at 2026-12-20 02:52:48.702.
 	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'DeviceCheckFiguresTests' started at 2026-12-20 01:47:13.374.
+Test Suite 'DeviceCheckFiguresTests' started at 2026-12-20 02:52:48.702.
 Test Case '-[SufraTests.DeviceCheckFiguresTests testArabicLocalePasses]' started.
 Test Case '-[SufraTests.DeviceCheckFiguresTests testArabicLocalePasses]' passed (0.000 seconds).
 Test Case '-[SufraTests.DeviceCheckFiguresTests testLatinLocaleWarnsAndSaysWhy]' started.
 Test Case '-[SufraTests.DeviceCheckFiguresTests testLatinLocaleWarnsAndSaysWhy]' passed (0.000 seconds).
-Test Suite 'DeviceCheckFiguresTests' passed at 2026-12-20 01:47:13.374.
+Test Suite 'DeviceCheckFiguresTests' passed at 2026-12-20 02:52:48.703.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'DeviceCheckNetTests' started at 2026-12-20 01:47:13.374.
+Test Suite 'DeviceCheckNetTests' started at 2026-12-20 02:52:48.703.
 Test Case '-[SufraTests.DeviceCheckNetTests testAnEmptyChatIsAnAnswer]' started.
 Test Case '-[SufraTests.DeviceCheckNetTests testAnEmptyChatIsAnAnswer]' passed (0.000 seconds).
 Test Case '-[SufraTests.DeviceCheckNetTests testASlowAnswerWarnsAndAFastOneDoesNot]' started.
 Test Case '-[SufraTests.DeviceCheckNetTests testASlowAnswerWarnsAndAFastOneDoesNot]' passed (0.000 seconds).
 Test Case '-[SufraTests.DeviceCheckNetTests testNoAnswerAtAllIsAFailure]' started.
 Test Case '-[SufraTests.DeviceCheckNetTests testNoAnswerAtAllIsAFailure]' passed (0.000 seconds).
-Test Suite 'DeviceCheckNetTests' passed at 2026-12-20 01:47:13.375.
+Test Suite 'DeviceCheckNetTests' passed at 2026-12-20 02:52:48.703.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'DocLossyReadTests' started at 2026-12-20 01:47:13.375.
+Test Suite 'DocLossyReadTests' started at 2026-12-20 02:52:48.703.
 Test Case '-[SufraTests.DocLossyReadTests testAFigureWrittenAsTextIsReadByTheOneReader]' started.
 Test Case '-[SufraTests.DocLossyReadTests testAFigureWrittenAsTextIsReadByTheOneReader]' passed (0.000 seconds).
 Test Case '-[SufraTests.DocLossyReadTests testAFlagWrittenAsOneIsTrue]' started.
@@ -1007,9 +1007,9 @@ Test Case '-[SufraTests.DocLossyReadTests testTheDayCloseRefusesALedgerWithANull
 Test Case '-[SufraTests.DocLossyReadTests testTheDayCloseRefusesALedgerWithANullRatherThanWritingOverIt]' passed (0.000 seconds).
 Test Case '-[SufraTests.DocLossyReadTests testTheSameDocumentReadsTheSameTwice]' started.
 Test Case '-[SufraTests.DocLossyReadTests testTheSameDocumentReadsTheSameTwice]' passed (0.000 seconds).
-Test Suite 'DocLossyReadTests' passed at 2026-12-20 01:47:13.378.
-	 Executed 16 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
-Test Suite 'DocumentAccountTests' started at 2026-12-20 01:47:13.378.
+Test Suite 'DocLossyReadTests' passed at 2026-12-20 02:52:48.707.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'DocumentAccountTests' started at 2026-12-20 02:52:48.707.
 Test Case '-[SufraTests.DocumentAccountTests testAClearedDocumentReadsAsEmpty]' started.
 Test Case '-[SufraTests.DocumentAccountTests testAClearedDocumentReadsAsEmpty]' passed (0.000 seconds).
 Test Case '-[SufraTests.DocumentAccountTests testAnAnswerWithNoBattalionKeepsNothing]' started.
@@ -1018,32 +1018,32 @@ Test Case '-[SufraTests.DocumentAccountTests testAnotherBattalionDoesNotInheritT
 Test Case '-[SufraTests.DocumentAccountTests testAnotherBattalionDoesNotInheritTheOldDocument]' passed (0.000 seconds).
 Test Case '-[SufraTests.DocumentAccountTests testTheSameBattalionKeepsItsDocument]' started.
 Test Case '-[SufraTests.DocumentAccountTests testTheSameBattalionKeepsItsDocument]' passed (0.000 seconds).
-Test Suite 'DocumentAccountTests' passed at 2026-12-20 01:47:13.379.
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'DoubleTapAndDeleteByIdTests' started at 2026-12-20 01:47:13.379.
+Test Suite 'DocumentAccountTests' passed at 2026-12-20 02:52:48.707.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'DoubleTapAndDeleteByIdTests' started at 2026-12-20 02:52:48.707.
 Test Case '-[SufraTests.DoubleTapAndDeleteByIdTests testARowWithoutAnIdIsNotDeletedByIdentity]' started.
 Test Case '-[SufraTests.DoubleTapAndDeleteByIdTests testARowWithoutAnIdIsNotDeletedByIdentity]' passed (0.000 seconds).
 Test Case '-[SufraTests.DoubleTapAndDeleteByIdTests testTheRowWithAnIdIsTheOneDeleted]' started.
 Test Case '-[SufraTests.DoubleTapAndDeleteByIdTests testTheRowWithAnIdIsTheOneDeleted]' passed (0.000 seconds).
 Test Case '-[SufraTests.DoubleTapAndDeleteByIdTests testTheSameCollectionPressedTwiceWritesOnce]' started.
 Test Case '-[SufraTests.DoubleTapAndDeleteByIdTests testTheSameCollectionPressedTwiceWritesOnce]' passed (0.000 seconds).
-Test Suite 'DoubleTapAndDeleteByIdTests' passed at 2026-12-20 01:47:13.379.
+Test Suite 'DoubleTapAndDeleteByIdTests' passed at 2026-12-20 02:52:48.708.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'EmailChangeTests' started at 2026-12-20 01:47:13.379.
+Test Suite 'EmailChangeTests' started at 2026-12-20 02:52:48.708.
 Test Case '-[SufraTests.EmailChangeTests testADeadSessionIsClearedNotKept]' started.
 Test Case '-[SufraTests.EmailChangeTests testADeadSessionIsClearedNotKept]' passed (0.000 seconds).
 Test Case '-[SufraTests.EmailChangeTests testTheEndingDecidesSuccessNotTheWording]' started.
 Test Case '-[SufraTests.EmailChangeTests testTheEndingDecidesSuccessNotTheWording]' passed (0.000 seconds).
-Test Suite 'EmailChangeTests' passed at 2026-12-20 01:47:13.380.
+Test Suite 'EmailChangeTests' passed at 2026-12-20 02:52:48.708.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'EngineOutOfScreensTests' started at 2026-12-20 01:47:13.380.
+Test Suite 'EngineOutOfScreensTests' started at 2026-12-20 02:52:48.708.
 Test Case '-[SufraTests.EngineOutOfScreensTests testCashInHandIsHisCustodyAndAnEmptyNameIsNobody]' started.
 Test Case '-[SufraTests.EngineOutOfScreensTests testCashInHandIsHisCustodyAndAnEmptyNameIsNobody]' passed (0.000 seconds).
 Test Case '-[SufraTests.EngineOutOfScreensTests testTheOpeningRulesSayWhyItCannotBeFixed]' started.
 Test Case '-[SufraTests.EngineOutOfScreensTests testTheOpeningRulesSayWhyItCannotBeFixed]' passed (0.000 seconds).
-Test Suite 'EngineOutOfScreensTests' passed at 2026-12-20 01:47:13.380.
+Test Suite 'EngineOutOfScreensTests' passed at 2026-12-20 02:52:48.708.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'FinanceEngineTests' started at 2026-12-20 01:47:13.380.
+Test Suite 'FinanceEngineTests' started at 2026-12-20 02:52:48.708.
 Test Case '-[SufraTests.FinanceEngineTests testALeftoverManualMovementCountsForNothing]' started.
 Test Case '-[SufraTests.FinanceEngineTests testALeftoverManualMovementCountsForNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.FinanceEngineTests testASpendRowLeavesTheDrawerAndReducesTheDebt]' started.
@@ -1058,14 +1058,14 @@ Test Case '-[SufraTests.FinanceEngineTests testTheFeePaidIsTheDepositRow]' start
 Test Case '-[SufraTests.FinanceEngineTests testTheFeePaidIsTheDepositRow]' passed (0.000 seconds).
 Test Case '-[SufraTests.FinanceEngineTests testTodayLines]' started.
 Test Case '-[SufraTests.FinanceEngineTests testTodayLines]' passed (0.000 seconds).
-Test Suite 'FinanceEngineTests' passed at 2026-12-20 01:47:13.382.
+Test Suite 'FinanceEngineTests' passed at 2026-12-20 02:52:48.710.
 	 Executed 7 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'FinishedStockTests' started at 2026-12-20 01:47:13.382.
+Test Suite 'FinishedStockTests' started at 2026-12-20 02:52:48.710.
 Test Case '-[SufraTests.FinishedStockTests testEveryFinishedItemIsKept]' started.
 Test Case '-[SufraTests.FinishedStockTests testEveryFinishedItemIsKept]' passed (0.000 seconds).
-Test Suite 'FinishedStockTests' passed at 2026-12-20 01:47:13.382.
+Test Suite 'FinishedStockTests' passed at 2026-12-20 02:52:48.711.
 	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'GasEngineTests' started at 2026-12-20 01:47:13.382.
+Test Suite 'GasEngineTests' started at 2026-12-20 02:52:48.711.
 Test Case '-[SufraTests.GasEngineTests testAClosedCylinderHoldingGasIsStranded]' started.
 Test Case '-[SufraTests.GasEngineTests testAClosedCylinderHoldingGasIsStranded]' passed (0.000 seconds).
 Test Case '-[SufraTests.GasEngineTests testAClosedCylinderTakesNothing]' started.
@@ -1120,9 +1120,9 @@ Test Case '-[SufraTests.GasEngineTests testTheSharesAlwaysAddUpToTheMealsGas]' s
 Test Case '-[SufraTests.GasEngineTests testTheSharesAlwaysAddUpToTheMealsGas]' passed (0.000 seconds).
 Test Case '-[SufraTests.GasEngineTests testTheSwapNeedsAnOpenCylinderAndAWaitingOne]' started.
 Test Case '-[SufraTests.GasEngineTests testTheSwapNeedsAnOpenCylinderAndAWaitingOne]' passed (0.000 seconds).
-Test Suite 'GasEngineTests' passed at 2026-12-20 01:47:13.393.
-	 Executed 27 tests, with 0 failures (0 unexpected) in 0.010 (0.010) seconds
-Test Suite 'GasGuardTests' started at 2026-12-20 01:47:13.393.
+Test Suite 'GasEngineTests' passed at 2026-12-20 02:52:48.721.
+	 Executed 27 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+Test Suite 'GasGuardTests' started at 2026-12-20 02:52:48.721.
 Test Case '-[SufraTests.GasGuardTests testAClosedCylinderMustStillAddUp]' started.
 Test Case '-[SufraTests.GasGuardTests testAClosedCylinderMustStillAddUp]' passed (0.000 seconds).
 Test Case '-[SufraTests.GasGuardTests testACylinderThatDoesNotAddUpIsNamed]' started.
@@ -1139,9 +1139,9 @@ Test Case '-[SufraTests.GasGuardTests testTheArchivedChargesCount]' started.
 Test Case '-[SufraTests.GasGuardTests testTheArchivedChargesCount]' passed (0.000 seconds).
 Test Case '-[SufraTests.GasGuardTests testTheParkedNoteNamesTheCylinders]' started.
 Test Case '-[SufraTests.GasGuardTests testTheParkedNoteNamesTheCylinders]' passed (0.000 seconds).
-Test Suite 'GasGuardTests' passed at 2026-12-20 01:47:13.394.
+Test Suite 'GasGuardTests' passed at 2026-12-20 02:52:48.722.
 	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'GasReminderTests' started at 2026-12-20 01:47:13.394.
+Test Suite 'GasReminderTests' started at 2026-12-20 02:52:48.722.
 Test Case '-[SufraTests.GasReminderTests testAChangeTeachesTheLifeAndMovesTheStamp]' started.
 Test Case '-[SufraTests.GasReminderTests testAChangeTeachesTheLifeAndMovesTheStamp]' passed (0.000 seconds).
 Test Case '-[SufraTests.GasReminderTests testACloseResetsTheCounterAndLeavesTheLifeAlone]' started.
@@ -1154,9 +1154,9 @@ Test Case '-[SufraTests.GasReminderTests testTheStampIsReadByTheOneReader]' star
 Test Case '-[SufraTests.GasReminderTests testTheStampIsReadByTheOneReader]' passed (0.000 seconds).
 Test Case '-[SufraTests.GasReminderTests testTheThresholdsComeFromTheLearnedLife]' started.
 Test Case '-[SufraTests.GasReminderTests testTheThresholdsComeFromTheLearnedLife]' passed (0.000 seconds).
-Test Suite 'GasReminderTests' passed at 2026-12-20 01:47:13.398.
-	 Executed 6 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
-Test Suite 'GasSourceTests' started at 2026-12-20 01:47:13.398.
+Test Suite 'GasReminderTests' passed at 2026-12-20 02:52:48.726.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'GasSourceTests' started at 2026-12-20 02:52:48.726.
 Test Case '-[SufraTests.GasSourceTests testTheLedgerCarriesGasOnce]' started.
 Test Case '-[SufraTests.GasSourceTests testTheLedgerCarriesGasOnce]' passed (0.000 seconds).
 Test Case '-[SufraTests.GasSourceTests testTheLedgerHasNoManualGasRowWithoutACylinder]' started.
@@ -1165,9 +1165,9 @@ Test Case '-[SufraTests.GasSourceTests testTheOldManualFigureNeverLeavesTheDrawe
 Test Case '-[SufraTests.GasSourceTests testTheOldManualFigureNeverLeavesTheDrawer]' passed (0.000 seconds).
 Test Case '-[SufraTests.GasSourceTests testTheOldManualFigureNeverReachesAnOfficer]' started.
 Test Case '-[SufraTests.GasSourceTests testTheOldManualFigureNeverReachesAnOfficer]' passed (0.000 seconds).
-Test Suite 'GasSourceTests' passed at 2026-12-20 01:47:13.399.
+Test Suite 'GasSourceTests' passed at 2026-12-20 02:52:48.727.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'HandoverRulesTests' started at 2026-12-20 01:47:13.399.
+Test Suite 'HandoverRulesTests' started at 2026-12-20 02:52:48.727.
 Test Case '-[SufraTests.HandoverRulesTests testARealHandoverMovesTheMoneyWhereItSays]' started.
 Test Case '-[SufraTests.HandoverRulesTests testARealHandoverMovesTheMoneyWhereItSays]' passed (0.000 seconds).
 Test Case '-[SufraTests.HandoverRulesTests testEmptyRecipientIsRefused]' started.
@@ -1184,9 +1184,9 @@ Test Case '-[SufraTests.HandoverRulesTests testRealHandoversPass]' started.
 Test Case '-[SufraTests.HandoverRulesTests testRealHandoversPass]' passed (0.000 seconds).
 Test Case '-[SufraTests.HandoverRulesTests testZeroHandoverIsRefused]' started.
 Test Case '-[SufraTests.HandoverRulesTests testZeroHandoverIsRefused]' passed (0.000 seconds).
-Test Suite 'HandoverRulesTests' passed at 2026-12-20 01:47:13.400.
+Test Suite 'HandoverRulesTests' passed at 2026-12-20 02:52:48.728.
 	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'HandoverTransferTests' started at 2026-12-20 01:47:13.400.
+Test Suite 'HandoverTransferTests' started at 2026-12-20 02:52:48.728.
 Test Case '-[SufraTests.HandoverTransferTests testADeputyHandoverIsCashOnlyAndSaysSo]' started.
 Test Case '-[SufraTests.HandoverTransferTests testADeputyHandoverIsCashOnlyAndSaysSo]' passed (0.000 seconds).
 Test Case '-[SufraTests.HandoverTransferTests testADischargedRecipientIsRefusedWithItsOwnSentence]' started.
@@ -1217,9 +1217,9 @@ Test Case '-[SufraTests.HandoverTransferTests testTheTwoReasonsAreDifferentSente
 Test Case '-[SufraTests.HandoverTransferTests testTheTwoReasonsAreDifferentSentences]' passed (0.000 seconds).
 Test Case '-[SufraTests.HandoverTransferTests testTheWholeHandoverIsOneCall]' started.
 Test Case '-[SufraTests.HandoverTransferTests testTheWholeHandoverIsOneCall]' passed (0.000 seconds).
-Test Suite 'HandoverTransferTests' passed at 2026-12-20 01:47:13.402.
-	 Executed 15 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'HomeEngineTests' started at 2026-12-20 01:47:13.402.
+Test Suite 'HandoverTransferTests' passed at 2026-12-20 02:52:48.729.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'HomeEngineTests' started at 2026-12-20 02:52:48.729.
 Test Case '-[SufraTests.HomeEngineTests testAnEmptyDocumentExpectsEveryOfficer]' started.
 Test Case '-[SufraTests.HomeEngineTests testAnEmptyDocumentExpectsEveryOfficer]' passed (0.000 seconds).
 Test Case '-[SufraTests.HomeEngineTests testAuditCountsAreSplitBySeverity]' started.
@@ -1240,9 +1240,9 @@ Test Case '-[SufraTests.HomeEngineTests testTodayMealsAndTheNextUnrecordedOne]' 
 Test Case '-[SufraTests.HomeEngineTests testTodayMealsAndTheNextUnrecordedOne]' passed (0.003 seconds).
 Test Case '-[SufraTests.HomeEngineTests testUndoComesFromTheStack]' started.
 Test Case '-[SufraTests.HomeEngineTests testUndoComesFromTheStack]' passed (0.003 seconds).
-Test Suite 'HomeEngineTests' passed at 2026-12-20 01:47:13.415.
-	 Executed 10 tests, with 0 failures (0 unexpected) in 0.013 (0.013) seconds
-Test Suite 'InvitesEngineTests' started at 2026-12-20 01:47:13.415.
+Test Suite 'HomeEngineTests' passed at 2026-12-20 02:52:48.742.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.012 (0.012) seconds
+Test Suite 'InvitesEngineTests' started at 2026-12-20 02:52:48.742.
 Test Case '-[SufraTests.InvitesEngineTests testACodeHasToBeTwelveCharacters]' started.
 Test Case '-[SufraTests.InvitesEngineTests testACodeHasToBeTwelveCharacters]' passed (0.000 seconds).
 Test Case '-[SufraTests.InvitesEngineTests testACodeIsReadWhateverItLooksLike]' started.
@@ -1254,7 +1254,7 @@ Test Case '-[SufraTests.InvitesEngineTests testADeputyNameIsWrittenOnce]' passed
 Test Case '-[SufraTests.InvitesEngineTests testAMemberTheRosterDidNotFindIsNeverRemoved]' started.
 Test Case '-[SufraTests.InvitesEngineTests testAMemberTheRosterDidNotFindIsNeverRemoved]' passed (0.000 seconds).
 Test Case '-[SufraTests.InvitesEngineTests testAnAdminCodeIsUsedOpenOrExpired]' started.
-Test Case '-[SufraTests.InvitesEngineTests testAnAdminCodeIsUsedOpenOrExpired]' passed (0.004 seconds).
+Test Case '-[SufraTests.InvitesEngineTests testAnAdminCodeIsUsedOpenOrExpired]' passed (0.001 seconds).
 Test Case '-[SufraTests.InvitesEngineTests testARefusalNeverReachesTheScreenAsARawKey]' started.
 Test Case '-[SufraTests.InvitesEngineTests testARefusalNeverReachesTheScreenAsARawKey]' passed (0.000 seconds).
 Test Case '-[SufraTests.InvitesEngineTests testRevokingAsksBeforeItCancels]' started.
@@ -1265,9 +1265,9 @@ Test Case '-[SufraTests.InvitesEngineTests testTheRolesAreNamedTheWebAppsWay]' s
 Test Case '-[SufraTests.InvitesEngineTests testTheRolesAreNamedTheWebAppsWay]' passed (0.000 seconds).
 Test Case '-[SufraTests.InvitesEngineTests testWhoCannotBeRemoved]' started.
 Test Case '-[SufraTests.InvitesEngineTests testWhoCannotBeRemoved]' passed (0.000 seconds).
-Test Suite 'InvitesEngineTests' passed at 2026-12-20 01:47:13.421.
-	 Executed 11 tests, with 0 failures (0 unexpected) in 0.006 (0.007) seconds
-Test Suite 'IssueEditTests' started at 2026-12-20 01:47:13.421.
+Test Suite 'InvitesEngineTests' passed at 2026-12-20 02:52:48.744.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'IssueEditTests' started at 2026-12-20 02:52:48.744.
 Test Case '-[SufraTests.IssueEditTests testEditingAboveWhatTheShelfHoldsIsRefused]' started.
 Test Case '-[SufraTests.IssueEditTests testEditingAboveWhatTheShelfHoldsIsRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssueEditTests testEditingAnIncidentalIssueLeavesTheStoreAlone]' started.
@@ -1277,10 +1277,10 @@ Test Case '-[SufraTests.IssueEditTests testEditingDownGivesTheShelfBack]' passed
 Test Case '-[SufraTests.IssueEditTests testEditingToAnotherItemGivesTheOldOneBack]' started.
 Test Case '-[SufraTests.IssueEditTests testEditingToAnotherItemGivesTheOldOneBack]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssueEditTests testEditingUpMovesTheShelfByTheDifference]' started.
-Test Case '-[SufraTests.IssueEditTests testEditingUpMovesTheShelfByTheDifference]' passed (0.001 seconds).
-Test Suite 'IssueEditTests' passed at 2026-12-20 01:47:13.423.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'IssueEngineTests' started at 2026-12-20 01:47:13.423.
+Test Case '-[SufraTests.IssueEditTests testEditingUpMovesTheShelfByTheDifference]' passed (0.000 seconds).
+Test Suite 'IssueEditTests' passed at 2026-12-20 02:52:48.746.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'IssueEngineTests' started at 2026-12-20 02:52:48.746.
 Test Case '-[SufraTests.IssueEngineTests testAnIssuedItemIsListedEvenBeforeAnyMealUsesIt]' started.
 Test Case '-[SufraTests.IssueEngineTests testAnIssuedItemIsListedEvenBeforeAnyMealUsesIt]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssueEngineTests testAnItemFromAnotherPeriodStaysInTheBalance]' started.
@@ -1295,18 +1295,18 @@ Test Case '-[SufraTests.IssueEngineTests testStockIngredientsDoNotTouchTheIssueB
 Test Case '-[SufraTests.IssueEngineTests testStockIngredientsDoNotTouchTheIssueBalance]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssueEngineTests testTheKitchenIsOfferedWhatItUsedLast]' started.
 Test Case '-[SufraTests.IssueEngineTests testTheKitchenIsOfferedWhatItUsedLast]' passed (0.000 seconds).
-Test Suite 'IssueEngineTests' passed at 2026-12-20 01:47:13.425.
-	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'IssuedLineCostTests' started at 2026-12-20 01:47:13.425.
+Test Suite 'IssueEngineTests' passed at 2026-12-20 02:52:48.747.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'IssuedLineCostTests' started at 2026-12-20 02:52:48.747.
 Test Case '-[SufraTests.IssuedLineCostTests testAnIssuedLineCostsNothing]' started.
 Test Case '-[SufraTests.IssuedLineCostTests testAnIssuedLineCostsNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedLineCostTests testAStockLineCostsItsPrice]' started.
 Test Case '-[SufraTests.IssuedLineCostTests testAStockLineCostsItsPrice]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedLineCostTests testTheMealTotalIgnoresAnIssuedLinesPrice]' started.
 Test Case '-[SufraTests.IssuedLineCostTests testTheMealTotalIgnoresAnIssuedLinesPrice]' passed (0.000 seconds).
-Test Suite 'IssuedLineCostTests' passed at 2026-12-20 01:47:13.426.
-	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'IssuedStoreCarryTests' started at 2026-12-20 01:47:13.426.
+Test Suite 'IssuedLineCostTests' passed at 2026-12-20 02:52:48.747.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'IssuedStoreCarryTests' started at 2026-12-20 02:52:48.747.
 Test Case '-[SufraTests.IssuedStoreCarryTests testACarryBiggerThanTheIssueStopsAtZero]' started.
 Test Case '-[SufraTests.IssuedStoreCarryTests testACarryBiggerThanTheIssueStopsAtZero]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreCarryTests testACarryFromTwoMonthsKeepsSubtracting]' started.
@@ -1314,9 +1314,9 @@ Test Case '-[SufraTests.IssuedStoreCarryTests testACarryFromTwoMonthsKeepsSubtra
 Test Case '-[SufraTests.IssuedStoreCarryTests testASecondMonthKeepsSubtractingFromTheCarriedBalance]' started.
 Test Case '-[SufraTests.IssuedStoreCarryTests testASecondMonthKeepsSubtractingFromTheCarriedBalance]' passed (0.001 seconds).
 Test Case '-[SufraTests.IssuedStoreCarryTests testBalanceIsSevenAfterARealClose]' started.
-Test Case '-[SufraTests.IssuedStoreCarryTests testBalanceIsSevenAfterARealClose]' passed (0.001 seconds).
+Test Case '-[SufraTests.IssuedStoreCarryTests testBalanceIsSevenAfterARealClose]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreCarryTests testIssuedWasteSurvivesTheClose]' started.
-Test Case '-[SufraTests.IssuedStoreCarryTests testIssuedWasteSurvivesTheClose]' passed (0.001 seconds).
+Test Case '-[SufraTests.IssuedStoreCarryTests testIssuedWasteSurvivesTheClose]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreCarryTests testIssuedWasteTakesQuantityAndNoMoney]' started.
 Test Case '-[SufraTests.IssuedStoreCarryTests testIssuedWasteTakesQuantityAndNoMoney]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreCarryTests testStoreWasteDoesNotTouchTheIssuedBalance]' started.
@@ -1325,23 +1325,23 @@ Test Case '-[SufraTests.IssuedStoreCarryTests testTheIssuedStoresOwnCountStillSh
 Test Case '-[SufraTests.IssuedStoreCarryTests testTheIssuedStoresOwnCountStillShows]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreCarryTests testTheStoreCountDoesNotReachTheIssuedStore]' started.
 Test Case '-[SufraTests.IssuedStoreCarryTests testTheStoreCountDoesNotReachTheIssuedStore]' passed (0.000 seconds).
-Test Suite 'IssuedStoreCarryTests' passed at 2026-12-20 01:47:13.430.
-	 Executed 9 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
-Test Suite 'IssuedStoreCloseTests' started at 2026-12-20 01:47:13.430.
+Test Suite 'IssuedStoreCarryTests' passed at 2026-12-20 02:52:48.751.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'IssuedStoreCloseTests' started at 2026-12-20 02:52:48.751.
 Test Case '-[SufraTests.IssuedStoreCloseTests testTheIssuedBalanceSurvivesTheClose]' started.
 Test Case '-[SufraTests.IssuedStoreCloseTests testTheIssuedBalanceSurvivesTheClose]' passed (0.001 seconds).
-Test Suite 'IssuedStoreCloseTests' passed at 2026-12-20 01:47:13.431.
+Test Suite 'IssuedStoreCloseTests' passed at 2026-12-20 02:52:48.752.
 	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'IssuedStoreTests' started at 2026-12-20 01:47:13.431.
+Test Suite 'IssuedStoreTests' started at 2026-12-20 02:52:48.752.
 Test Case '-[SufraTests.IssuedStoreTests testIncidentalsAndGasAreNotInTheIssuedStore]' started.
 Test Case '-[SufraTests.IssuedStoreTests testIncidentalsAndGasAreNotInTheIssuedStore]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreTests testTheIssuedStoreIsWhatWasIssuedLessWhatWasCookedAndSpoiled]' started.
 Test Case '-[SufraTests.IssuedStoreTests testTheIssuedStoreIsWhatWasIssuedLessWhatWasCookedAndSpoiled]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreTests testTheMainStoreIsUntouchedByAnIssue]' started.
 Test Case '-[SufraTests.IssuedStoreTests testTheMainStoreIsUntouchedByAnIssue]' passed (0.000 seconds).
-Test Suite 'IssuedStoreTests' passed at 2026-12-20 01:47:13.432.
+Test Suite 'IssuedStoreTests' passed at 2026-12-20 02:52:48.752.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'IssuedStoreTransferTests' started at 2026-12-20 01:47:13.432.
+Test Suite 'IssuedStoreTransferTests' started at 2026-12-20 02:52:48.752.
 Test Case '-[SufraTests.IssuedStoreTransferTests testAnIncidentalIssueTakesNothingFromTheStore]' started.
 Test Case '-[SufraTests.IssuedStoreTransferTests testAnIncidentalIssueTakesNothingFromTheStore]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreTransferTests testAnIssueInAUnitThatDoesNotConvertIsRefused]' started.
@@ -1354,9 +1354,9 @@ Test Case '-[SufraTests.IssuedStoreTransferTests testIssuingMoreThanTheShelfHold
 Test Case '-[SufraTests.IssuedStoreTransferTests testIssuingMoreThanTheShelfHoldsIsRefusedAndWhatFitsIsNot]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreTransferTests testTheQuantityCheckDoesNotApplyToTheIncidentalStore]' started.
 Test Case '-[SufraTests.IssuedStoreTransferTests testTheQuantityCheckDoesNotApplyToTheIncidentalStore]' passed (0.000 seconds).
-Test Suite 'IssuedStoreTransferTests' passed at 2026-12-20 01:47:13.433.
+Test Suite 'IssuedStoreTransferTests' passed at 2026-12-20 02:52:48.754.
 	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'IssuedStoreValueTests' started at 2026-12-20 01:47:13.433.
+Test Suite 'IssuedStoreValueTests' started at 2026-12-20 02:52:48.754.
 Test Case '-[SufraTests.IssuedStoreValueTests testAFreeIssueIsWorthNothing]' started.
 Test Case '-[SufraTests.IssuedStoreValueTests testAFreeIssueIsWorthNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreValueTests testEatingFromTheKitchenReleasesTheValueOnce]' started.
@@ -1365,18 +1365,18 @@ Test Case '-[SufraTests.IssuedStoreValueTests testIssuingEverythingLeavesTheWhol
 Test Case '-[SufraTests.IssuedStoreValueTests testIssuingEverythingLeavesTheWholeValueInTheKitchen]' passed (0.000 seconds).
 Test Case '-[SufraTests.IssuedStoreValueTests testTheValueMovesToTheKitchenAndTheTotalDoesNotChange]' started.
 Test Case '-[SufraTests.IssuedStoreValueTests testTheValueMovesToTheKitchenAndTheTotalDoesNotChange]' passed (0.000 seconds).
-Test Suite 'IssuedStoreValueTests' passed at 2026-12-20 01:47:13.435.
+Test Suite 'IssuedStoreValueTests' passed at 2026-12-20 02:52:48.755.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'ItemNamesTests' started at 2026-12-20 01:47:13.435.
+Test Suite 'ItemNamesTests' started at 2026-12-20 02:52:48.755.
 Test Case '-[SufraTests.ItemNamesTests testAMealOfWhatTheStoreHoldsPasses]' started.
 Test Case '-[SufraTests.ItemNamesTests testAMealOfWhatTheStoreHoldsPasses]' passed (0.000 seconds).
 Test Case '-[SufraTests.ItemNamesTests testANameNobodyBoughtIsRefusedAndNamed]' started.
 Test Case '-[SufraTests.ItemNamesTests testANameNobodyBoughtIsRefusedAndNamed]' passed (0.000 seconds).
 Test Case '-[SufraTests.ItemNamesTests testFoodAndIncidentalsAreSeparateShelves]' started.
 Test Case '-[SufraTests.ItemNamesTests testFoodAndIncidentalsAreSeparateShelves]' passed (0.000 seconds).
-Test Suite 'ItemNamesTests' passed at 2026-12-20 01:47:13.435.
+Test Suite 'ItemNamesTests' passed at 2026-12-20 02:52:48.756.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'JoinDateTests' started at 2026-12-20 01:47:13.435.
+Test Suite 'JoinDateTests' started at 2026-12-20 02:52:48.756.
 Test Case '-[SufraTests.JoinDateTests testAJoinDateBeforeThePeriodIsTheWholePeriod]' started.
 Test Case '-[SufraTests.JoinDateTests testAJoinDateBeforeThePeriodIsTheWholePeriod]' passed (0.000 seconds).
 Test Case '-[SufraTests.JoinDateTests testAManWithNoJoinDateServedTheWholePeriod]' started.
@@ -1387,9 +1387,9 @@ Test Case '-[SufraTests.JoinDateTests testAPeriodWithNoStartLeavesEveryWeightAtO
 Test Case '-[SufraTests.JoinDateTests testAPeriodWithNoStartLeavesEveryWeightAtOne]' passed (0.000 seconds).
 Test Case '-[SufraTests.JoinDateTests testTheMealBaseCountsFromTheDayHeJoined]' started.
 Test Case '-[SufraTests.JoinDateTests testTheMealBaseCountsFromTheDayHeJoined]' passed (0.000 seconds).
-Test Suite 'JoinDateTests' passed at 2026-12-20 01:47:13.437.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'JoinShareTests' started at 2026-12-20 01:47:13.437.
+Test Suite 'JoinDateTests' passed at 2026-12-20 02:52:48.757.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'JoinShareTests' started at 2026-12-20 02:52:48.757.
 Test Case '-[SufraTests.JoinShareTests testAJoinerWithNoDaysLeavesThePoolToTheOthers]' started.
 Test Case '-[SufraTests.JoinShareTests testAJoinerWithNoDaysLeavesThePoolToTheOthers]' passed (0.000 seconds).
 Test Case '-[SufraTests.JoinShareTests testAMidMonthJoinerTakesHisDaysOfAFullShare]' started.
@@ -1398,14 +1398,14 @@ Test Case '-[SufraTests.JoinShareTests testMealCostsStillFollowWhatHeAte]' start
 Test Case '-[SufraTests.JoinShareTests testMealCostsStillFollowWhatHeAte]' passed (0.000 seconds).
 Test Case '-[SufraTests.JoinShareTests testWithNoJoinerTheSplitIsThePlainOne]' started.
 Test Case '-[SufraTests.JoinShareTests testWithNoJoinerTheSplitIsThePlainOne]' passed (0.000 seconds).
-Test Suite 'JoinShareTests' passed at 2026-12-20 01:47:13.439.
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'ListStateTests' started at 2026-12-20 01:47:13.439.
+Test Suite 'JoinShareTests' passed at 2026-12-20 02:52:48.759.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'ListStateTests' started at 2026-12-20 02:52:48.759.
 Test Case '-[SufraTests.ListStateTests testLoadingWinsOnlyWhenTheListIsEmpty]' started.
 Test Case '-[SufraTests.ListStateTests testLoadingWinsOnlyWhenTheListIsEmpty]' passed (0.000 seconds).
-Test Suite 'ListStateTests' passed at 2026-12-20 01:47:13.439.
+Test Suite 'ListStateTests' passed at 2026-12-20 02:52:48.759.
 	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'LogEngineTests' started at 2026-12-20 01:47:13.439.
+Test Suite 'LogEngineTests' started at 2026-12-20 02:52:48.759.
 Test Case '-[SufraTests.LogEngineTests testAuthorsAreTheOfficersThenTheWriters]' started.
 Test Case '-[SufraTests.LogEngineTests testAuthorsAreTheOfficersThenTheWriters]' passed (0.000 seconds).
 Test Case '-[SufraTests.LogEngineTests testEmptyAuthorShowsAsNoName]' started.
@@ -1415,24 +1415,24 @@ Test Case '-[SufraTests.LogEngineTests testFilterByAuthor]' passed (0.000 second
 Test Case '-[SufraTests.LogEngineTests testGroupedByDayWithTodayAndYesterdayLabels]' started.
 Test Case '-[SufraTests.LogEngineTests testGroupedByDayWithTodayAndYesterdayLabels]' passed (0.000 seconds).
 Test Case '-[SufraTests.LogEngineTests testNewestFirstAndEmptyLinesDropped]' started.
-Test Case '-[SufraTests.LogEngineTests testNewestFirstAndEmptyLinesDropped]' passed (0.001 seconds).
-Test Suite 'LogEngineTests' passed at 2026-12-20 01:47:13.441.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'LogFilterTests' started at 2026-12-20 01:47:13.441.
+Test Case '-[SufraTests.LogEngineTests testNewestFirstAndEmptyLinesDropped]' passed (0.000 seconds).
+Test Suite 'LogEngineTests' passed at 2026-12-20 02:52:48.760.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'LogFilterTests' started at 2026-12-20 02:52:48.760.
 Test Case '-[SufraTests.LogFilterTests testTheEmptyLineNamesTheFilterThatIsActuallyOn]' started.
 Test Case '-[SufraTests.LogFilterTests testTheEmptyLineNamesTheFilterThatIsActuallyOn]' passed (0.000 seconds).
 Test Case '-[SufraTests.LogFilterTests testThePersonFilterNarrowsTheLog]' started.
 Test Case '-[SufraTests.LogFilterTests testThePersonFilterNarrowsTheLog]' passed (0.000 seconds).
-Test Suite 'LogFilterTests' passed at 2026-12-20 01:47:13.441.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'MealDetailsCurrentTests' started at 2026-12-20 01:47:13.441.
+Test Suite 'LogFilterTests' passed at 2026-12-20 02:52:48.761.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'MealDetailsCurrentTests' started at 2026-12-20 02:52:48.761.
 Test Case '-[SufraTests.MealDetailsCurrentTests testAMealThatIsGoneFallsBackToWhatWasOpened]' started.
 Test Case '-[SufraTests.MealDetailsCurrentTests testAMealThatIsGoneFallsBackToWhatWasOpened]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealDetailsCurrentTests testTheSheetReadsTheMealAsItIsNow]' started.
 Test Case '-[SufraTests.MealDetailsCurrentTests testTheSheetReadsTheMealAsItIsNow]' passed (0.000 seconds).
-Test Suite 'MealDetailsCurrentTests' passed at 2026-12-20 01:47:13.442.
+Test Suite 'MealDetailsCurrentTests' passed at 2026-12-20 02:52:48.761.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'MealEditTests' started at 2026-12-20 01:47:13.442.
+Test Suite 'MealEditTests' started at 2026-12-20 02:52:48.761.
 Test Case '-[SufraTests.MealEditTests testAFinishedCylinderStaysClosedWhileAnotherIsLive]' started.
 Test Case '-[SufraTests.MealEditTests testAFinishedCylinderStaysClosedWhileAnotherIsLive]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealEditTests testAMealFromAnOlderPeriodIsRefused]' started.
@@ -1461,9 +1461,9 @@ Test Case '-[SufraTests.MealEditTests testTheEatersAreWrittenInTheRollsOwnOrder]
 Test Case '-[SufraTests.MealEditTests testTheEatersAreWrittenInTheRollsOwnOrder]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealEditTests testTheRowKeepsTheFieldsTheAppDoesNotModel]' started.
 Test Case '-[SufraTests.MealEditTests testTheRowKeepsTheFieldsTheAppDoesNotModel]' passed (0.000 seconds).
-Test Suite 'MealEditTests' passed at 2026-12-20 01:47:13.448.
-	 Executed 14 tests, with 0 failures (0 unexpected) in 0.005 (0.006) seconds
-Test Suite 'MealEngineTests' started at 2026-12-20 01:47:13.448.
+Test Suite 'MealEditTests' passed at 2026-12-20 02:52:48.766.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'MealEngineTests' started at 2026-12-20 02:52:48.766.
 Test Case '-[SufraTests.MealEngineTests testGuestLinesAndCost]' started.
 Test Case '-[SufraTests.MealEngineTests testGuestLinesAndCost]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealEngineTests testKindLabels]' started.
@@ -1474,16 +1474,16 @@ Test Case '-[SufraTests.MealEngineTests testStockNeedAddsUpPerItemAndSource]' st
 Test Case '-[SufraTests.MealEngineTests testStockNeedAddsUpPerItemAndSource]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealEngineTests testSummaryTotals]' started.
 Test Case '-[SufraTests.MealEngineTests testSummaryTotals]' passed (0.000 seconds).
-Test Suite 'MealEngineTests' passed at 2026-12-20 01:47:13.449.
+Test Suite 'MealEngineTests' passed at 2026-12-20 02:52:48.767.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'MealIngredientFillTests' started at 2026-12-20 01:47:13.449.
+Test Suite 'MealIngredientFillTests' started at 2026-12-20 02:52:48.767.
 Test Case '-[SufraTests.MealIngredientFillTests testAnItemNobodyBoughtHasNoPriceAndNoUnit]' started.
 Test Case '-[SufraTests.MealIngredientFillTests testAnItemNobodyBoughtHasNoPriceAndNoUnit]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealIngredientFillTests testTheItemBringsItsPriceAndItsUnit]' started.
 Test Case '-[SufraTests.MealIngredientFillTests testTheItemBringsItsPriceAndItsUnit]' passed (0.000 seconds).
-Test Suite 'MealIngredientFillTests' passed at 2026-12-20 01:47:13.449.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'MealNumbersTests' started at 2026-12-20 01:47:13.449.
+Test Suite 'MealIngredientFillTests' passed at 2026-12-20 02:52:48.768.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'MealNumbersTests' started at 2026-12-20 02:52:48.768.
 Test Case '-[SufraTests.MealNumbersTests testEmptyDateIsToday]' started.
 Test Case '-[SufraTests.MealNumbersTests testEmptyDateIsToday]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealNumbersTests testEmptyMealIsRefused]' started.
@@ -1491,7 +1491,7 @@ Test Case '-[SufraTests.MealNumbersTests testEmptyMealIsRefused]' passed (0.000 
 Test Case '-[SufraTests.MealNumbersTests testFlatCostMealStillPasses]' started.
 Test Case '-[SufraTests.MealNumbersTests testFlatCostMealStillPasses]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealNumbersTests testJunkDateIsRefused]' started.
-Test Case '-[SufraTests.MealNumbersTests testJunkDateIsRefused]' passed (0.001 seconds).
+Test Case '-[SufraTests.MealNumbersTests testJunkDateIsRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealNumbersTests testNegativeGasIsRefused]' started.
 Test Case '-[SufraTests.MealNumbersTests testNegativeGasIsRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealNumbersTests testNegativePriceIsRefused]' started.
@@ -1499,12 +1499,12 @@ Test Case '-[SufraTests.MealNumbersTests testNegativePriceIsRefused]' passed (0.
 Test Case '-[SufraTests.MealNumbersTests testNegativeQuantityIsRefused]' started.
 Test Case '-[SufraTests.MealNumbersTests testNegativeQuantityIsRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealNumbersTests testRealMealPassesAndWritesItsFigures]' started.
-Test Case '-[SufraTests.MealNumbersTests testRealMealPassesAndWritesItsFigures]' passed (0.001 seconds).
+Test Case '-[SufraTests.MealNumbersTests testRealMealPassesAndWritesItsFigures]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealNumbersTests testZeroCostWithLinesIsRefused]' started.
 Test Case '-[SufraTests.MealNumbersTests testZeroCostWithLinesIsRefused]' passed (0.000 seconds).
-Test Suite 'MealNumbersTests' passed at 2026-12-20 01:47:13.453.
-	 Executed 9 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
-Test Suite 'MealRuleTests' started at 2026-12-20 01:47:13.453.
+Test Suite 'MealNumbersTests' passed at 2026-12-20 02:52:48.769.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'MealRuleTests' started at 2026-12-20 02:52:48.769.
 Test Case '-[SufraTests.MealRuleTests testASupportedMealIsSharedOverEveryOfficer]' started.
 Test Case '-[SufraTests.MealRuleTests testASupportedMealIsSharedOverEveryOfficer]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealRuleTests testGasIsNeverInsideThePerPortionFigure]' started.
@@ -1523,16 +1523,16 @@ Test Case '-[SufraTests.MealRuleTests testTheOddPiastreLandsOnTheLastEater]' sta
 Test Case '-[SufraTests.MealRuleTests testTheOddPiastreLandsOnTheLastEater]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealRuleTests testTheSharesAddUpToTheMealToThePiastre]' started.
 Test Case '-[SufraTests.MealRuleTests testTheSharesAddUpToTheMealToThePiastre]' passed (0.000 seconds).
-Test Suite 'MealRuleTests' passed at 2026-12-20 01:47:13.456.
-	 Executed 9 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'MealShelfTests' started at 2026-12-20 01:47:13.456.
+Test Suite 'MealRuleTests' passed at 2026-12-20 02:52:48.771.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'MealShelfTests' started at 2026-12-20 02:52:48.771.
 Test Case '-[SufraTests.MealShelfTests testBothScreensReadTheShelvesFromOnePlace]' started.
 Test Case '-[SufraTests.MealShelfTests testBothScreensReadTheShelvesFromOnePlace]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealShelfTests testTheShelfStartsOnWhatIsActuallyThere]' started.
 Test Case '-[SufraTests.MealShelfTests testTheShelfStartsOnWhatIsActuallyThere]' passed (0.000 seconds).
-Test Suite 'MealShelfTests' passed at 2026-12-20 01:47:13.456.
+Test Suite 'MealShelfTests' passed at 2026-12-20 02:52:48.771.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'MealStockLimitTests' started at 2026-12-20 01:47:13.456.
+Test Suite 'MealStockLimitTests' started at 2026-12-20 02:52:48.771.
 Test Case '-[SufraTests.MealStockLimitTests testACountCannotWriteMoreWasteThanTheShelfHolds]' started.
 Test Case '-[SufraTests.MealStockLimitTests testACountCannotWriteMoreWasteThanTheShelfHolds]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealStockLimitTests testAnEmptyDraftHasNoProblem]' started.
@@ -1545,9 +1545,9 @@ Test Case '-[SufraTests.MealStockLimitTests testMoreThanTheShelfHoldsIsRefused]'
 Test Case '-[SufraTests.MealStockLimitTests testMoreThanTheShelfHoldsIsRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.MealStockLimitTests testTheIssuedShelfIsCountedOnItsOwn]' started.
 Test Case '-[SufraTests.MealStockLimitTests testTheIssuedShelfIsCountedOnItsOwn]' passed (0.000 seconds).
-Test Suite 'MealStockLimitTests' passed at 2026-12-20 01:47:13.458.
-	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'MemberExportTests' started at 2026-12-20 01:47:13.458.
+Test Suite 'MealStockLimitTests' passed at 2026-12-20 02:52:48.773.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'MemberExportTests' started at 2026-12-20 02:52:48.773.
 Test Case '-[SufraTests.MemberExportTests testABattalionWithNoNameStillHasATitle]' started.
 Test Case '-[SufraTests.MemberExportTests testABattalionWithNoNameStillHasATitle]' passed (0.000 seconds).
 Test Case '-[SufraTests.MemberExportTests testADuplicateNameGoesToTheUnconfirmedSectionWithItsReason]' started.
@@ -1585,7 +1585,7 @@ Test Case '-[SufraTests.MemberExportTests testTheBattalionListDecidesWhetherToAs
 Test Case '-[SufraTests.MemberExportTests testTheFileNameSurvivesOddCharacters]' started.
 Test Case '-[SufraTests.MemberExportTests testTheFileNameSurvivesOddCharacters]' passed (0.000 seconds).
 Test Case '-[SufraTests.MemberExportTests testTheJSONIsReadableAndCarriesTheReasons]' started.
-Test Case '-[SufraTests.MemberExportTests testTheJSONIsReadableAndCarriesTheReasons]' passed (0.001 seconds).
+Test Case '-[SufraTests.MemberExportTests testTheJSONIsReadableAndCarriesTheReasons]' passed (0.000 seconds).
 Test Case '-[SufraTests.MemberExportTests testTheLogLineArrivesWithALabelAndNoRawText]' started.
 Test Case '-[SufraTests.MemberExportTests testTheLogLineArrivesWithALabelAndNoRawText]' passed (0.000 seconds).
 Test Case '-[SufraTests.MemberExportTests testTheRealResponseShapeDecodes]' started.
@@ -1600,16 +1600,16 @@ Test Case '-[SufraTests.MemberExportTests testTheTwoFilesAreActuallyWritten]' st
 Test Case '-[SufraTests.MemberExportTests testTheTwoFilesAreActuallyWritten]' passed (0.003 seconds).
 Test Case '-[SufraTests.MemberExportTests testTwoBattalionsNeverMixInOneFile]' started.
 Test Case '-[SufraTests.MemberExportTests testTwoBattalionsNeverMixInOneFile]' passed (0.003 seconds).
-Test Suite 'MemberExportTests' passed at 2026-12-20 01:47:13.467.
-	 Executed 26 tests, with 0 failures (0 unexpected) in 0.009 (0.009) seconds
-Test Suite 'MissingLinesTests' started at 2026-12-20 01:47:13.467.
+Test Suite 'MemberExportTests' passed at 2026-12-20 02:52:48.783.
+	 Executed 26 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+Test Suite 'MissingLinesTests' started at 2026-12-20 02:52:48.783.
 Test Case '-[SufraTests.MissingLinesTests testTheEmptyAdminsSectionSaysItIsEmpty]' started.
 Test Case '-[SufraTests.MissingLinesTests testTheEmptyAdminsSectionSaysItIsEmpty]' passed (0.000 seconds).
 Test Case '-[SufraTests.MissingLinesTests testTheMissingPhotoLineSaysThePhotoIsGoneAndWhen]' started.
 Test Case '-[SufraTests.MissingLinesTests testTheMissingPhotoLineSaysThePhotoIsGoneAndWhen]' passed (0.000 seconds).
-Test Suite 'MissingLinesTests' passed at 2026-12-20 01:47:13.468.
+Test Suite 'MissingLinesTests' passed at 2026-12-20 02:52:48.783.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'MoneyBatch2DataTests' started at 2026-12-20 01:47:13.468.
+Test Suite 'MoneyBatch2DataTests' started at 2026-12-20 02:52:48.783.
 Test Case '-[SufraTests.MoneyBatch2DataTests testAnEmptyOrWordyCashFieldIsRefused]' started.
 Test Case '-[SufraTests.MoneyBatch2DataTests testAnEmptyOrWordyCashFieldIsRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyBatch2DataTests testARequestThisDeviceWillWriteIsNotInTheUnwrittenList]' started.
@@ -1624,9 +1624,9 @@ Test Case '-[SufraTests.MoneyBatch2DataTests testTheCheapestSupplierDoesNotFlipB
 Test Case '-[SufraTests.MoneyBatch2DataTests testTheCheapestSupplierDoesNotFlipBetweenTwoEqualPrices]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyBatch2DataTests testTheLogNamesTheRequestOnceAndNotEveryVisit]' started.
 Test Case '-[SufraTests.MoneyBatch2DataTests testTheLogNamesTheRequestOnceAndNotEveryVisit]' passed (0.000 seconds).
-Test Suite 'MoneyBatch2DataTests' passed at 2026-12-20 01:47:13.470.
+Test Suite 'MoneyBatch2DataTests' passed at 2026-12-20 02:52:48.786.
 	 Executed 7 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
-Test Suite 'MoneyBatch2Tests' started at 2026-12-20 01:47:13.470.
+Test Suite 'MoneyBatch2Tests' started at 2026-12-20 02:52:48.786.
 Test Case '-[SufraTests.MoneyBatch2Tests testADeleteThatFindsItsRowTakesItOutAndLogsIt]' started.
 Test Case '-[SufraTests.MoneyBatch2Tests testADeleteThatFindsItsRowTakesItOutAndLogsIt]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyBatch2Tests testADeleteThatFindsNothingSaysSoAndLogsNothing]' started.
@@ -1637,9 +1637,9 @@ Test Case '-[SufraTests.MoneyBatch2Tests testASettleWithMoneyMovesItAndCloses]' 
 Test Case '-[SufraTests.MoneyBatch2Tests testASettleWithMoneyMovesItAndCloses]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyBatch2Tests testAZeroSettleIsNotClosedAndSaysWhy]' started.
 Test Case '-[SufraTests.MoneyBatch2Tests testAZeroSettleIsNotClosedAndSaysWhy]' passed (0.000 seconds).
-Test Suite 'MoneyBatch2Tests' passed at 2026-12-20 01:47:13.471.
+Test Suite 'MoneyBatch2Tests' passed at 2026-12-20 02:52:48.787.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'MoneyBatch3Tests' started at 2026-12-20 01:47:13.471.
+Test Suite 'MoneyBatch3Tests' started at 2026-12-20 02:52:48.787.
 Test Case '-[SufraTests.MoneyBatch3Tests testACollectionCannotExceedWhatHeOwes]' started.
 Test Case '-[SufraTests.MoneyBatch3Tests testACollectionCannotExceedWhatHeOwes]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyBatch3Tests testACollectionFromSomeoneWhoOwesNothingIsRefused]' started.
@@ -1654,18 +1654,18 @@ Test Case '-[SufraTests.MoneyBatch3Tests testThePanelCountsEachFindingOnce]' sta
 Test Case '-[SufraTests.MoneyBatch3Tests testThePanelCountsEachFindingOnce]' passed (0.001 seconds).
 Test Case '-[SufraTests.MoneyBatch3Tests testTwoDifferentMealsWithTheSameNameAreNotDuplicates]' started.
 Test Case '-[SufraTests.MoneyBatch3Tests testTwoDifferentMealsWithTheSameNameAreNotDuplicates]' passed (0.001 seconds).
-Test Suite 'MoneyBatch3Tests' passed at 2026-12-20 01:47:13.475.
+Test Suite 'MoneyBatch3Tests' passed at 2026-12-20 02:52:48.791.
 	 Executed 7 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
-Test Suite 'MoneyGuestCashTests' started at 2026-12-20 01:47:13.475.
+Test Suite 'MoneyGuestCashTests' started at 2026-12-20 02:52:48.791.
 Test Case '-[SufraTests.MoneyGuestCashTests testAnOrdinaryMealIsUntouched]' started.
 Test Case '-[SufraTests.MoneyGuestCashTests testAnOrdinaryMealIsUntouched]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyGuestCashTests testCashGuestsAtASubsidisedMealPayTheirOwnShare]' started.
 Test Case '-[SufraTests.MoneyGuestCashTests testCashGuestsAtASubsidisedMealPayTheirOwnShare]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyGuestCashTests testGuestsWhoDoNotPayCashLeaveTheWholeMealOnTheBattalion]' started.
 Test Case '-[SufraTests.MoneyGuestCashTests testGuestsWhoDoNotPayCashLeaveTheWholeMealOnTheBattalion]' passed (0.000 seconds).
-Test Suite 'MoneyGuestCashTests' passed at 2026-12-20 01:47:13.475.
+Test Suite 'MoneyGuestCashTests' passed at 2026-12-20 02:52:48.791.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'MoneyParityTests' started at 2026-12-20 01:47:13.475.
+Test Suite 'MoneyParityTests' started at 2026-12-20 02:52:48.791.
 Test Case '-[SufraTests.MoneyParityTests testADepartedOfficersDepositStaysInTheDrawerAndInTheBook]' started.
 Test Case '-[SufraTests.MoneyParityTests testADepartedOfficersDepositStaysInTheDrawerAndInTheBook]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyParityTests testANegativeOpeningIsRefused]' started.
@@ -1678,9 +1678,9 @@ Test Case '-[SufraTests.MoneyParityTests testCarriedBalanceIsInTheEquationAndThe
 Test Case '-[SufraTests.MoneyParityTests testCarriedBalanceIsInTheEquationAndTheBalance]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyParityTests testTheSpecificAuditFindingReachesMonitorWithItsFix]' started.
 Test Case '-[SufraTests.MoneyParityTests testTheSpecificAuditFindingReachesMonitorWithItsFix]' passed (0.000 seconds).
-Test Suite 'MoneyParityTests' passed at 2026-12-20 01:47:13.478.
+Test Suite 'MoneyParityTests' passed at 2026-12-20 02:52:48.793.
 	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'MoneyUnitsBatch1Tests' started at 2026-12-20 01:47:13.478.
+Test Suite 'MoneyUnitsBatch1Tests' started at 2026-12-20 02:52:48.793.
 Test Case '-[SufraTests.MoneyUnitsBatch1Tests testAnIngredientIsTheWholeNameNotPartOfIt]' started.
 Test Case '-[SufraTests.MoneyUnitsBatch1Tests testAnIngredientIsTheWholeNameNotPartOfIt]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyUnitsBatch1Tests testAnIngredientOnTwoLinesCostsTheWeightedAverage]' started.
@@ -1697,9 +1697,9 @@ Test Case '-[SufraTests.MoneyUnitsBatch1Tests testOpeningRowsInDifferentUnitsAre
 Test Case '-[SufraTests.MoneyUnitsBatch1Tests testOpeningRowsInDifferentUnitsAreReadInTheItemsUnit]' passed (0.000 seconds).
 Test Case '-[SufraTests.MoneyUnitsBatch1Tests testTheSameFamilyStillConverts]' started.
 Test Case '-[SufraTests.MoneyUnitsBatch1Tests testTheSameFamilyStillConverts]' passed (0.000 seconds).
-Test Suite 'MoneyUnitsBatch1Tests' passed at 2026-12-20 01:47:13.479.
+Test Suite 'MoneyUnitsBatch1Tests' passed at 2026-12-20 02:52:48.795.
 	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'MonitorEngineTests' started at 2026-12-20 01:47:13.479.
+Test Suite 'MonitorEngineTests' started at 2026-12-20 02:52:48.795.
 Test Case '-[SufraTests.MonitorEngineTests testAClosedCylinderHoldingGasIsFlagged]' started.
 Test Case '-[SufraTests.MonitorEngineTests testAClosedCylinderHoldingGasIsFlagged]' passed (0.001 seconds).
 Test Case '-[SufraTests.MonitorEngineTests testAManWithNoFeeOwedRaisesNoShortfall]' started.
@@ -1724,9 +1724,9 @@ Test Case '-[SufraTests.MonitorEngineTests testSupportedAndIssuedMealsAreNotFlag
 Test Case '-[SufraTests.MonitorEngineTests testSupportedAndIssuedMealsAreNotFlagged]' passed (0.001 seconds).
 Test Case '-[SufraTests.MonitorEngineTests testZeroMealsDuplicatesAndUnpricedIngredients]' started.
 Test Case '-[SufraTests.MonitorEngineTests testZeroMealsDuplicatesAndUnpricedIngredients]' passed (0.001 seconds).
-Test Suite 'MonitorEngineTests' passed at 2026-12-20 01:47:13.491.
+Test Suite 'MonitorEngineTests' passed at 2026-12-20 02:52:48.806.
 	 Executed 12 tests, with 0 failures (0 unexpected) in 0.011 (0.011) seconds
-Test Suite 'MonitorPlanTests' started at 2026-12-20 01:47:13.491.
+Test Suite 'MonitorPlanTests' started at 2026-12-20 02:52:48.806.
 Test Case '-[SufraTests.MonitorPlanTests testClearingTheGasTagLeavesTheMoneyAlone]' started.
 Test Case '-[SufraTests.MonitorPlanTests testClearingTheGasTagLeavesTheMoneyAlone]' passed (0.000 seconds).
 Test Case '-[SufraTests.MonitorPlanTests testDeletingDuplicatesKeepsTheFirstCopy]' started.
@@ -1743,9 +1743,9 @@ Test Case '-[SufraTests.MonitorPlanTests testUndoOnAnEmptyStackDoesNothing]' sta
 Test Case '-[SufraTests.MonitorPlanTests testUndoOnAnEmptyStackDoesNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.MonitorPlanTests testUndoPutsTheDocumentBack]' started.
 Test Case '-[SufraTests.MonitorPlanTests testUndoPutsTheDocumentBack]' passed (0.000 seconds).
-Test Suite 'MonitorPlanTests' passed at 2026-12-20 01:47:13.495.
+Test Suite 'MonitorPlanTests' passed at 2026-12-20 02:52:48.811.
 	 Executed 8 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
-Test Suite 'MonthCloseTests' started at 2026-12-20 01:47:13.495.
+Test Suite 'MonthCloseTests' started at 2026-12-20 02:52:48.811.
 Test Case '-[SufraTests.MonthCloseTests testABackupCountsForSixHours]' started.
 Test Case '-[SufraTests.MonthCloseTests testABackupCountsForSixHours]' passed (0.000 seconds).
 Test Case '-[SufraTests.MonthCloseTests testACarriedFigureThatCountsOnlyTheCashLeavesTheCardShort]' started.
@@ -1761,13 +1761,13 @@ Test Case '-[SufraTests.MonthCloseTests testAMealWithNoCylinderMarkedDoesNotBloc
 Test Case '-[SufraTests.MonthCloseTests testAMonthWithAnEmptyDrawerCloses]' started.
 Test Case '-[SufraTests.MonthCloseTests testAMonthWithAnEmptyDrawerCloses]' passed (0.001 seconds).
 Test Case '-[SufraTests.MonthCloseTests testAnApprovedMonthWillNotOpen]' started.
-Test Case '-[SufraTests.MonthCloseTests testAnApprovedMonthWillNotOpen]' passed (0.002 seconds).
+Test Case '-[SufraTests.MonthCloseTests testAnApprovedMonthWillNotOpen]' passed (0.001 seconds).
 Test Case '-[SufraTests.MonthCloseTests testAnOldFoldedFlagStoredAsOneStillReadsAsFolded]' started.
 Test Case '-[SufraTests.MonthCloseTests testAnOldFoldedFlagStoredAsOneStillReadsAsFolded]' passed (0.000 seconds).
 Test Case '-[SufraTests.MonthCloseTests testASecondCloseWithNothingInTheNewMonthIsRefused]' started.
 Test Case '-[SufraTests.MonthCloseTests testASecondCloseWithNothingInTheNewMonthIsRefused]' passed (0.001 seconds).
 Test Case '-[SufraTests.MonthCloseTests testClosingTwiceLeavesTheSameNumbers]' started.
-Test Case '-[SufraTests.MonthCloseTests testClosingTwiceLeavesTheSameNumbers]' passed (0.006 seconds).
+Test Case '-[SufraTests.MonthCloseTests testClosingTwiceLeavesTheSameNumbers]' passed (0.005 seconds).
 Test Case '-[SufraTests.MonthCloseTests testEveryMansBalanceBecomesHisOpeningBalance]' started.
 Test Case '-[SufraTests.MonthCloseTests testEveryMansBalanceBecomesHisOpeningBalance]' passed (0.002 seconds).
 Test Case '-[SufraTests.MonthCloseTests testReopeningAClosedMonthPutsThePeriodBack]' started.
@@ -1779,7 +1779,7 @@ Test Case '-[SufraTests.MonthCloseTests testTheCardBalancesAtZeroAfterAClose]' p
 Test Case '-[SufraTests.MonthCloseTests testTheClosedMonthFlagIsReadInEveryShapeItIsWritten]' started.
 Test Case '-[SufraTests.MonthCloseTests testTheClosedMonthFlagIsReadInEveryShapeItIsWritten]' passed (0.000 seconds).
 Test Case '-[SufraTests.MonthCloseTests testTheClosedMonthKeepsTheFindingsItHadAtTheClose]' started.
-Test Case '-[SufraTests.MonthCloseTests testTheClosedMonthKeepsTheFindingsItHadAtTheClose]' passed (0.002 seconds).
+Test Case '-[SufraTests.MonthCloseTests testTheClosedMonthKeepsTheFindingsItHadAtTheClose]' passed (0.001 seconds).
 Test Case '-[SufraTests.MonthCloseTests testTheClosedMonthPeriodIsReadByTheOneReader]' started.
 Test Case '-[SufraTests.MonthCloseTests testTheClosedMonthPeriodIsReadByTheOneReader]' passed (0.000 seconds).
 Test Case '-[SufraTests.MonthCloseTests testTheCloseIsRefusedWhileAGasMealIsWaiting]' started.
@@ -1787,21 +1787,21 @@ Test Case '-[SufraTests.MonthCloseTests testTheCloseIsRefusedWhileAGasMealIsWait
 Test Case '-[SufraTests.MonthCloseTests testTheDrawerAuditReadsZeroAfterAClose]' started.
 Test Case '-[SufraTests.MonthCloseTests testTheDrawerAuditReadsZeroAfterAClose]' passed (0.002 seconds).
 Test Case '-[SufraTests.MonthCloseTests testTheMonthItselfIsCleared]' started.
-Test Case '-[SufraTests.MonthCloseTests testTheMonthItselfIsCleared]' passed (0.002 seconds).
+Test Case '-[SufraTests.MonthCloseTests testTheMonthItselfIsCleared]' passed (0.001 seconds).
 Test Case '-[SufraTests.MonthCloseTests testTheMonthRecordKeepsTheGas]' started.
-Test Case '-[SufraTests.MonthCloseTests testTheMonthRecordKeepsTheGas]' passed (0.003 seconds).
+Test Case '-[SufraTests.MonthCloseTests testTheMonthRecordKeepsTheGas]' passed (0.001 seconds).
 Test Case '-[SufraTests.MonthCloseTests testTheStockAndTheIncidentalsSurviveTheClose]' started.
-Test Case '-[SufraTests.MonthCloseTests testTheStockAndTheIncidentalsSurviveTheClose]' passed (0.007 seconds).
+Test Case '-[SufraTests.MonthCloseTests testTheStockAndTheIncidentalsSurviveTheClose]' passed (0.003 seconds).
 Test Case '-[SufraTests.MonthCloseTests testWhatTheMenCarriedInStaysOnLiyya]' started.
-Test Case '-[SufraTests.MonthCloseTests testWhatTheMenCarriedInStaysOnLiyya]' passed (0.006 seconds).
-Test Suite 'MonthCloseTests' passed at 2026-12-20 01:47:13.541.
-	 Executed 24 tests, with 0 failures (0 unexpected) in 0.045 (0.046) seconds
-Test Suite 'NonCashFeeFoldTests' started at 2026-12-20 01:47:13.541.
+Test Case '-[SufraTests.MonthCloseTests testWhatTheMenCarriedInStaysOnLiyya]' passed (0.002 seconds).
+Test Suite 'MonthCloseTests' passed at 2026-12-20 02:52:48.843.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 0.031 (0.032) seconds
+Test Suite 'NonCashFeeFoldTests' started at 2026-12-20 02:52:48.843.
 Test Case '-[SufraTests.NonCashFeeFoldTests testANonCashFeeIsFoldedAtTheCloseToo]' started.
-Test Case '-[SufraTests.NonCashFeeFoldTests testANonCashFeeIsFoldedAtTheCloseToo]' passed (0.004 seconds).
-Test Suite 'NonCashFeeFoldTests' passed at 2026-12-20 01:47:13.545.
-	 Executed 1 test, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
-Test Suite 'NumberFieldTests' started at 2026-12-20 01:47:13.545.
+Test Case '-[SufraTests.NonCashFeeFoldTests testANonCashFeeIsFoldedAtTheCloseToo]' passed (0.001 seconds).
+Test Suite 'NonCashFeeFoldTests' passed at 2026-12-20 02:52:48.844.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'NumberFieldTests' started at 2026-12-20 02:52:48.844.
 Test Case '-[SufraTests.NumberFieldTests testACommaIsOnlyAThousandsMarkWhereItBelongs]' started.
 Test Case '-[SufraTests.NumberFieldTests testACommaIsOnlyAThousandsMarkWhereItBelongs]' passed (0.000 seconds).
 Test Case '-[SufraTests.NumberFieldTests testAnEmptyBoxIsBlankAndSaysSo]' started.
@@ -1822,18 +1822,18 @@ Test Case '-[SufraTests.NumberFieldTests testWhatAWriteNeedsFromTheBox]' started
 Test Case '-[SufraTests.NumberFieldTests testWhatAWriteNeedsFromTheBox]' passed (0.000 seconds).
 Test Case '-[SufraTests.NumberFieldTests testWhatPlainPrintsReadsBackAsTheSameFigure]' started.
 Test Case '-[SufraTests.NumberFieldTests testWhatPlainPrintsReadsBackAsTheSameFigure]' passed (0.000 seconds).
-Test Suite 'NumberFieldTests' passed at 2026-12-20 01:47:13.547.
-	 Executed 10 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'NumberReaderTests' started at 2026-12-20 01:47:13.547.
+Test Suite 'NumberFieldTests' passed at 2026-12-20 02:52:48.845.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'NumberReaderTests' started at 2026-12-20 02:52:48.845.
 Test Case '-[SufraTests.NumberReaderTests testAnArabicCountIsMoneyNotZero]' started.
 Test Case '-[SufraTests.NumberReaderTests testAnArabicCountIsMoneyNotZero]' passed (0.000 seconds).
 Test Case '-[SufraTests.NumberReaderTests testAStoredArabicFigureReadsAsMoney]' started.
 Test Case '-[SufraTests.NumberReaderTests testAStoredArabicFigureReadsAsMoney]' passed (0.000 seconds).
 Test Case '-[SufraTests.NumberReaderTests testEveryWayHeWritesANumberReadsTheSame]' started.
 Test Case '-[SufraTests.NumberReaderTests testEveryWayHeWritesANumberReadsTheSame]' passed (0.000 seconds).
-Test Suite 'NumberReaderTests' passed at 2026-12-20 01:47:13.548.
+Test Suite 'NumberReaderTests' passed at 2026-12-20 02:52:48.845.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'OfficerEngineTests' started at 2026-12-20 01:47:13.548.
+Test Suite 'OfficerEngineTests' started at 2026-12-20 02:52:48.845.
 Test Case '-[SufraTests.OfficerEngineTests testBalanceAndBreakdown]' started.
 Test Case '-[SufraTests.OfficerEngineTests testBalanceAndBreakdown]' passed (0.001 seconds).
 Test Case '-[SufraTests.OfficerEngineTests testBalanceLabels]' started.
@@ -1847,10 +1847,10 @@ Test Case '-[SufraTests.OfficerEngineTests testHostedGuestsAreHisOwnLine]' passe
 Test Case '-[SufraTests.OfficerEngineTests testPaymentsAndShortages]' started.
 Test Case '-[SufraTests.OfficerEngineTests testPaymentsAndShortages]' passed (0.001 seconds).
 Test Case '-[SufraTests.OfficerEngineTests testWhichOfficerRowBelongsToTheAccount]' started.
-Test Case '-[SufraTests.OfficerEngineTests testWhichOfficerRowBelongsToTheAccount]' passed (0.001 seconds).
-Test Suite 'OfficerEngineTests' passed at 2026-12-20 01:47:13.552.
-	 Executed 7 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
-Test Suite 'OfficerIdentityTests' started at 2026-12-20 01:47:13.552.
+Test Case '-[SufraTests.OfficerEngineTests testWhichOfficerRowBelongsToTheAccount]' passed (0.000 seconds).
+Test Suite 'OfficerEngineTests' passed at 2026-12-20 02:52:48.849.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'OfficerIdentityTests' started at 2026-12-20 02:52:48.849.
 Test Case '-[SufraTests.OfficerIdentityTests testAMealThatNamesItsEaterStillChargesHim]' started.
 Test Case '-[SufraTests.OfficerIdentityTests testAMealThatNamesItsEaterStillChargesHim]' passed (0.000 seconds).
 Test Case '-[SufraTests.OfficerIdentityTests testANonOfficerEaterIsKeptAsWritten]' started.
@@ -1859,9 +1859,9 @@ Test Case '-[SufraTests.OfficerIdentityTests testRenamingKeepsTheHistoryOnTheSam
 Test Case '-[SufraTests.OfficerIdentityTests testRenamingKeepsTheHistoryOnTheSameMan]' passed (0.000 seconds).
 Test Case '-[SufraTests.OfficerIdentityTests testTwoOfficersWithTheSameNameAreChargedSeparately]' started.
 Test Case '-[SufraTests.OfficerIdentityTests testTwoOfficersWithTheSameNameAreChargedSeparately]' passed (0.000 seconds).
-Test Suite 'OfficerIdentityTests' passed at 2026-12-20 01:47:13.553.
+Test Suite 'OfficerIdentityTests' passed at 2026-12-20 02:52:48.849.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'OfficerLinkTests' started at 2026-12-20 01:47:13.553.
+Test Suite 'OfficerLinkTests' started at 2026-12-20 02:52:48.849.
 Test Case '-[SufraTests.OfficerLinkTests testACustodyWithTheLinkStaysOnItsOfficerAfterARename]' started.
 Test Case '-[SufraTests.OfficerLinkTests testACustodyWithTheLinkStaysOnItsOfficerAfterARename]' passed (0.000 seconds).
 Test Case '-[SufraTests.OfficerLinkTests testAnOldCustodyWithOnlyTheNameStillCounts]' started.
@@ -1870,9 +1870,9 @@ Test Case '-[SufraTests.OfficerLinkTests testAShortageWithTheLinkStaysOnItsOffic
 Test Case '-[SufraTests.OfficerLinkTests testAShortageWithTheLinkStaysOnItsOfficer]' passed (0.000 seconds).
 Test Case '-[SufraTests.OfficerLinkTests testTheLinkIsOnlyWrittenForAnUnambiguousName]' started.
 Test Case '-[SufraTests.OfficerLinkTests testTheLinkIsOnlyWrittenForAnUnambiguousName]' passed (0.000 seconds).
-Test Suite 'OfficerLinkTests' passed at 2026-12-20 01:47:13.554.
+Test Suite 'OfficerLinkTests' passed at 2026-12-20 02:52:48.850.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'OpeningConfirmTests' started at 2026-12-20 01:47:13.554.
+Test Suite 'OpeningConfirmTests' started at 2026-12-20 02:52:48.850.
 Test Case '-[SufraTests.OpeningConfirmTests testCancellingLeavesTheBooksClosed]' started.
 Test Case '-[SufraTests.OpeningConfirmTests testCancellingLeavesTheBooksClosed]' passed (0.000 seconds).
 Test Case '-[SufraTests.OpeningConfirmTests testConfirmationNamesEveryFigure]' started.
@@ -1885,9 +1885,9 @@ Test Case '-[SufraTests.OpeningConfirmTests testOpeningFromScratchLeavesStoredOp
 Test Case '-[SufraTests.OpeningConfirmTests testOpeningFromScratchLeavesStoredOpeningCashAlone]' passed (0.000 seconds).
 Test Case '-[SufraTests.OpeningConfirmTests testOpeningWritesTheFigures]' started.
 Test Case '-[SufraTests.OpeningConfirmTests testOpeningWritesTheFigures]' passed (0.000 seconds).
-Test Suite 'OpeningConfirmTests' passed at 2026-12-20 01:47:13.555.
+Test Suite 'OpeningConfirmTests' passed at 2026-12-20 02:52:48.851.
 	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'OpeningLinesTests' started at 2026-12-20 01:47:13.555.
+Test Suite 'OpeningLinesTests' started at 2026-12-20 02:52:48.851.
 Test Case '-[SufraTests.OpeningLinesTests testACustodyLineLandsWhereTheAccountsReadIt]' started.
 Test Case '-[SufraTests.OpeningLinesTests testACustodyLineLandsWhereTheAccountsReadIt]' passed (0.000 seconds).
 Test Case '-[SufraTests.OpeningLinesTests testAnEmptyLineWritesNothing]' started.
@@ -1896,18 +1896,18 @@ Test Case '-[SufraTests.OpeningLinesTests testAShortageLineIsCountedAsOwed]' sta
 Test Case '-[SufraTests.OpeningLinesTests testAShortageLineIsCountedAsOwed]' passed (0.000 seconds).
 Test Case '-[SufraTests.OpeningLinesTests testASupplierLineBecomesADebtTheCardCounts]' started.
 Test Case '-[SufraTests.OpeningLinesTests testASupplierLineBecomesADebtTheCardCounts]' passed (0.000 seconds).
-Test Suite 'OpeningLinesTests' passed at 2026-12-20 01:47:13.556.
+Test Suite 'OpeningLinesTests' passed at 2026-12-20 02:52:48.852.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'P6AccountsTableTests' started at 2026-12-20 01:47:13.556.
+Test Suite 'P6AccountsTableTests' started at 2026-12-20 02:52:48.852.
 Test Case '-[SufraTests.P6AccountsTableTests testARowWithNothingCarriedStillAddsUp]' started.
 Test Case '-[SufraTests.P6AccountsTableTests testARowWithNothingCarriedStillAddsUp]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6AccountsTableTests testTheOldColumnsDidNotAddUp]' started.
 Test Case '-[SufraTests.P6AccountsTableTests testTheOldColumnsDidNotAddUp]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6AccountsTableTests testTheSixColumnsAddUpToTheNet]' started.
 Test Case '-[SufraTests.P6AccountsTableTests testTheSixColumnsAddUpToTheNet]' passed (0.000 seconds).
-Test Suite 'P6AccountsTableTests' passed at 2026-12-20 01:47:13.556.
+Test Suite 'P6AccountsTableTests' passed at 2026-12-20 02:52:48.852.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'P6ActionReplyTests' started at 2026-12-20 01:47:13.556.
+Test Suite 'P6ActionReplyTests' started at 2026-12-20 02:52:48.852.
 Test Case '-[SufraTests.P6ActionReplyTests testAMissingNameIsSaid]' started.
 Test Case '-[SufraTests.P6ActionReplyTests testAMissingNameIsSaid]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6ActionReplyTests testAnAmountHasToBeAboveZero]' started.
@@ -1918,9 +1918,9 @@ Test Case '-[SufraTests.P6ActionReplyTests testNothingMissingMeansTheButtonWorks
 Test Case '-[SufraTests.P6ActionReplyTests testNothingMissingMeansTheButtonWorks]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6ActionReplyTests testTheFirstThingMissingIsTheLine]' started.
 Test Case '-[SufraTests.P6ActionReplyTests testTheFirstThingMissingIsTheLine]' passed (0.000 seconds).
-Test Suite 'P6ActionReplyTests' passed at 2026-12-20 01:47:13.557.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'P6ChatLiveTests' started at 2026-12-20 01:47:13.557.
+Test Suite 'P6ActionReplyTests' passed at 2026-12-20 02:52:48.852.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'P6ChatLiveTests' started at 2026-12-20 02:52:48.852.
 Test Case '-[SufraTests.P6ChatLiveTests testALineDeletedElsewhereLeavesTheRoom]' started.
 Test Case '-[SufraTests.P6ChatLiveTests testALineDeletedElsewhereLeavesTheRoom]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6ChatLiveTests testALineThatArrivesWhileTheRoomIsOpenShowsUp]' started.
@@ -1930,10 +1930,10 @@ Test Case '-[SufraTests.P6ChatLiveTests testAnEmptyRoomHasNoNewestLine]' passed 
 Test Case '-[SufraTests.P6ChatLiveTests testTheSamePollTwiceDoesNotDoubleTheLine]' started.
 Test Case '-[SufraTests.P6ChatLiveTests testTheSamePollTwiceDoesNotDoubleTheLine]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6ChatLiveTests testTheWindowStaysTheNewestLines]' started.
-Test Case '-[SufraTests.P6ChatLiveTests testTheWindowStaysTheNewestLines]' passed (0.002 seconds).
-Test Suite 'P6ChatLiveTests' passed at 2026-12-20 01:47:13.559.
+Test Case '-[SufraTests.P6ChatLiveTests testTheWindowStaysTheNewestLines]' passed (0.001 seconds).
+Test Suite 'P6ChatLiveTests' passed at 2026-12-20 02:52:48.855.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'P6DayPickTests' started at 2026-12-20 01:47:13.559.
+Test Suite 'P6DayPickTests' started at 2026-12-20 02:52:48.855.
 Test Case '-[SufraTests.P6DayPickTests testADayThatDoesNotExistIsNotADate]' started.
 Test Case '-[SufraTests.P6DayPickTests testADayThatDoesNotExistIsNotADate]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6DayPickTests testARealDayIsADate]' started.
@@ -1942,9 +1942,9 @@ Test Case '-[SufraTests.P6DayPickTests testNonsenseIsRefusedWithALineHeCanActOn]
 Test Case '-[SufraTests.P6DayPickTests testNonsenseIsRefusedWithALineHeCanActOn]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6DayPickTests testTheLeapDayFollowsTheYear]' started.
 Test Case '-[SufraTests.P6DayPickTests testTheLeapDayFollowsTheYear]' passed (0.000 seconds).
-Test Suite 'P6DayPickTests' passed at 2026-12-20 01:47:13.560.
+Test Suite 'P6DayPickTests' passed at 2026-12-20 02:52:48.855.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'P6FindingDoorTests' started at 2026-12-20 01:47:13.560.
+Test Suite 'P6FindingDoorTests' started at 2026-12-20 02:52:48.855.
 Test Case '-[SufraTests.P6FindingDoorTests testADoorLeadsToItsOwnPlace]' started.
 Test Case '-[SufraTests.P6FindingDoorTests testADoorLeadsToItsOwnPlace]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6FindingDoorTests testAPlaceWithNoScreenStaysALabel]' started.
@@ -1953,9 +1953,9 @@ Test Case '-[SufraTests.P6FindingDoorTests testEveryPlaceTheEnginesWriteHasADoor
 Test Case '-[SufraTests.P6FindingDoorTests testEveryPlaceTheEnginesWriteHasADoor]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6FindingDoorTests testThePlaceIsReadWithItsWhitespace]' started.
 Test Case '-[SufraTests.P6FindingDoorTests testThePlaceIsReadWithItsWhitespace]' passed (0.000 seconds).
-Test Suite 'P6FindingDoorTests' passed at 2026-12-20 01:47:13.561.
+Test Suite 'P6FindingDoorTests' passed at 2026-12-20 02:52:48.856.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'P6FractionDecisionTests' started at 2026-12-20 01:47:13.561.
+Test Suite 'P6FractionDecisionTests' started at 2026-12-20 02:52:48.856.
 Test Case '-[SufraTests.P6FractionDecisionTests testOnlyTheMenWithAFractionAreInTheDecision]' started.
 Test Case '-[SufraTests.P6FractionDecisionTests testOnlyTheMenWithAFractionAreInTheDecision]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6FractionDecisionTests testTheDecisionFillsTheEmptyBoxesOnly]' started.
@@ -1964,18 +1964,18 @@ Test Case '-[SufraTests.P6FractionDecisionTests testTheLineNamesTheCountAndTheMo
 Test Case '-[SufraTests.P6FractionDecisionTests testTheLineNamesTheCountAndTheMoney]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6FractionDecisionTests testWhatIsDroppedAndWhatIsCollectedAfter]' started.
 Test Case '-[SufraTests.P6FractionDecisionTests testWhatIsDroppedAndWhatIsCollectedAfter]' passed (0.000 seconds).
-Test Suite 'P6FractionDecisionTests' passed at 2026-12-20 01:47:13.562.
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'P6LockEscapeTests' started at 2026-12-20 01:47:13.562.
+Test Suite 'P6FractionDecisionTests' passed at 2026-12-20 02:52:48.856.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'P6LockEscapeTests' started at 2026-12-20 02:52:48.856.
 Test Case '-[SufraTests.P6LockEscapeTests testAShortWaitIsNotStuck]' started.
 Test Case '-[SufraTests.P6LockEscapeTests testAShortWaitIsNotStuck]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6LockEscapeTests testAVerificationThatNeverAnswersIsStuck]' started.
 Test Case '-[SufraTests.P6LockEscapeTests testAVerificationThatNeverAnswersIsStuck]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6LockEscapeTests testTheDeadlineIsHalfAMinute]' started.
 Test Case '-[SufraTests.P6LockEscapeTests testTheDeadlineIsHalfAMinute]' passed (0.000 seconds).
-Test Suite 'P6LockEscapeTests' passed at 2026-12-20 01:47:13.562.
+Test Suite 'P6LockEscapeTests' passed at 2026-12-20 02:52:48.857.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'P6MatchingCountTests' started at 2026-12-20 01:47:13.562.
+Test Suite 'P6MatchingCountTests' started at 2026-12-20 02:52:48.857.
 Test Case '-[SufraTests.P6MatchingCountTests testAMatchingCountIsRecordedAndSaysSo]' started.
 Test Case '-[SufraTests.P6MatchingCountTests testAMatchingCountIsRecordedAndSaysSo]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6MatchingCountTests testAMatchingCountMovesNoMoneyAndNoQuantity]' started.
@@ -1986,18 +1986,18 @@ Test Case '-[SufraTests.P6MatchingCountTests testASurplusIsNotCalledAShortfall]'
 Test Case '-[SufraTests.P6MatchingCountTests testASurplusIsNotCalledAShortfall]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6MatchingCountTests testTheSmallestRealDifferenceIsStillADifference]' started.
 Test Case '-[SufraTests.P6MatchingCountTests testTheSmallestRealDifferenceIsStillADifference]' passed (0.000 seconds).
-Test Suite 'P6MatchingCountTests' passed at 2026-12-20 01:47:13.563.
+Test Suite 'P6MatchingCountTests' passed at 2026-12-20 02:52:48.857.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'P6MealCardTests' started at 2026-12-20 01:47:13.563.
+Test Suite 'P6MealCardTests' started at 2026-12-20 02:52:48.857.
 Test Case '-[SufraTests.P6MealCardTests testBreakfastIsBreakfastAndNotLunch]' started.
 Test Case '-[SufraTests.P6MealCardTests testBreakfastIsBreakfastAndNotLunch]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6MealCardTests testNoOpenMealMeansNoCard]' started.
 Test Case '-[SufraTests.P6MealCardTests testNoOpenMealMeansNoCard]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6MealCardTests testTheCardAndTheFormNameTheSameMeal]' started.
 Test Case '-[SufraTests.P6MealCardTests testTheCardAndTheFormNameTheSameMeal]' passed (0.000 seconds).
-Test Suite 'P6MealCardTests' passed at 2026-12-20 01:47:13.563.
+Test Suite 'P6MealCardTests' passed at 2026-12-20 02:52:48.858.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'P6MembersDischargeTests' started at 2026-12-20 01:47:13.563.
+Test Suite 'P6MembersDischargeTests' started at 2026-12-20 02:52:48.858.
 Test Case '-[SufraTests.P6MembersDischargeTests testAskingAgainReplacesTheRow]' started.
 Test Case '-[SufraTests.P6MembersDischargeTests testAskingAgainReplacesTheRow]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6MembersDischargeTests testDismissingTheAlertLosesTheRow]' started.
@@ -2006,9 +2006,9 @@ Test Case '-[SufraTests.P6MembersDischargeTests testTakingTheRowClearsTheAlert]'
 Test Case '-[SufraTests.P6MembersDischargeTests testTakingTheRowClearsTheAlert]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6MembersDischargeTests testTheButtonActsOnTheRowTheAlertWasOpenedWith]' started.
 Test Case '-[SufraTests.P6MembersDischargeTests testTheButtonActsOnTheRowTheAlertWasOpenedWith]' passed (0.000 seconds).
-Test Suite 'P6MembersDischargeTests' passed at 2026-12-20 01:47:13.564.
+Test Suite 'P6MembersDischargeTests' passed at 2026-12-20 02:52:48.858.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'P6OpeningDraftTests' started at 2026-12-20 01:47:13.564.
+Test Suite 'P6OpeningDraftTests' started at 2026-12-20 02:52:48.858.
 Test Case '-[SufraTests.P6OpeningDraftTests testAFieldLeftEmptyIsNotTreatedAsTyped]' started.
 Test Case '-[SufraTests.P6OpeningDraftTests testAFieldLeftEmptyIsNotTreatedAsTyped]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6OpeningDraftTests testAnEmptyDraftDoesNotOverwriteTheDocument]' started.
@@ -2017,18 +2017,18 @@ Test Case '-[SufraTests.P6OpeningDraftTests testClearingPutsTheScreenBackOnTheDo
 Test Case '-[SufraTests.P6OpeningDraftTests testClearingPutsTheScreenBackOnTheDocument]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6OpeningDraftTests testWhatWasTypedSurvivesLeavingTheScreen]' started.
 Test Case '-[SufraTests.P6OpeningDraftTests testWhatWasTypedSurvivesLeavingTheScreen]' passed (0.000 seconds).
-Test Suite 'P6OpeningDraftTests' passed at 2026-12-20 01:47:13.564.
+Test Suite 'P6OpeningDraftTests' passed at 2026-12-20 02:52:48.859.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'P6PaymentDecisionTests' started at 2026-12-20 01:47:13.564.
+Test Suite 'P6PaymentDecisionTests' started at 2026-12-20 02:52:48.859.
 Test Case '-[SufraTests.P6PaymentDecisionTests testARejectedRequestCannotBeActedOnTwice]' started.
 Test Case '-[SufraTests.P6PaymentDecisionTests testARejectedRequestCannotBeActedOnTwice]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6PaymentDecisionTests testConfirmAndRejectAreTwoSeparateDecisions]' started.
 Test Case '-[SufraTests.P6PaymentDecisionTests testConfirmAndRejectAreTwoSeparateDecisions]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6PaymentDecisionTests testRejectActsOnTheRequestTheAlertWasOpenedWith]' started.
 Test Case '-[SufraTests.P6PaymentDecisionTests testRejectActsOnTheRequestTheAlertWasOpenedWith]' passed (0.000 seconds).
-Test Suite 'P6PaymentDecisionTests' passed at 2026-12-20 01:47:13.565.
+Test Suite 'P6PaymentDecisionTests' passed at 2026-12-20 02:52:48.859.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'P6PaymentSendGateTests' started at 2026-12-20 01:47:13.565.
+Test Suite 'P6PaymentSendGateTests' started at 2026-12-20 02:52:48.859.
 Test Case '-[SufraTests.P6PaymentSendGateTests testACompleteFormHasNothingToSay]' started.
 Test Case '-[SufraTests.P6PaymentSendGateTests testACompleteFormHasNothingToSay]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6PaymentSendGateTests testAnEmptyAmountIsTheFirstThingSaid]' started.
@@ -2037,9 +2037,9 @@ Test Case '-[SufraTests.P6PaymentSendGateTests testThePhotoIsWhatItWaitsForNext]
 Test Case '-[SufraTests.P6PaymentSendGateTests testThePhotoIsWhatItWaitsForNext]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6PaymentSendGateTests testWhileSendingItSaysSo]' started.
 Test Case '-[SufraTests.P6PaymentSendGateTests testWhileSendingItSaysSo]' passed (0.000 seconds).
-Test Suite 'P6PaymentSendGateTests' passed at 2026-12-20 01:47:13.565.
+Test Suite 'P6PaymentSendGateTests' passed at 2026-12-20 02:52:48.859.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'P6PlanDraftTests' started at 2026-12-20 01:47:13.565.
+Test Suite 'P6PlanDraftTests' started at 2026-12-20 02:52:48.859.
 Test Case '-[SufraTests.P6PlanDraftTests testAnUntouchedSlotShowsWhatIsAlreadySaved]' started.
 Test Case '-[SufraTests.P6PlanDraftTests testAnUntouchedSlotShowsWhatIsAlreadySaved]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6PlanDraftTests testNothingIsReplacedWhenThereWasNothingThere]' started.
@@ -2050,9 +2050,9 @@ Test Case '-[SufraTests.P6PlanDraftTests testSavingOverAHandWrittenPlanAsksFirst
 Test Case '-[SufraTests.P6PlanDraftTests testSavingOverAHandWrittenPlanAsksFirst]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6PlanDraftTests testTypedTextSurvivesLeavingTheScreen]' started.
 Test Case '-[SufraTests.P6PlanDraftTests testTypedTextSurvivesLeavingTheScreen]' passed (0.000 seconds).
-Test Suite 'P6PlanDraftTests' passed at 2026-12-20 01:47:13.566.
+Test Suite 'P6PlanDraftTests' passed at 2026-12-20 02:52:48.860.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'P6RemindersSyncTests' started at 2026-12-20 01:47:13.566.
+Test Suite 'P6RemindersSyncTests' started at 2026-12-20 02:52:48.860.
 Test Case '-[SufraTests.P6RemindersSyncTests testADailyReminderIsScheduledEveryTime]' started.
 Test Case '-[SufraTests.P6RemindersSyncTests testADailyReminderIsScheduledEveryTime]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6RemindersSyncTests testAOnceReminderThatNeverRanIsStillScheduled]' started.
@@ -2069,9 +2069,9 @@ Test Case '-[SufraTests.P6RemindersSyncTests testMarkingHandedTouchesOnlyTheOnce
 Test Case '-[SufraTests.P6RemindersSyncTests testMarkingHandedTouchesOnlyTheOnceRemindersThatWent]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6RemindersSyncTests testTheMarkSurvivesBeingStoredAndReadBack]' started.
 Test Case '-[SufraTests.P6RemindersSyncTests testTheMarkSurvivesBeingStoredAndReadBack]' passed (0.000 seconds).
-Test Suite 'P6RemindersSyncTests' passed at 2026-12-20 01:47:13.567.
+Test Suite 'P6RemindersSyncTests' passed at 2026-12-20 02:52:48.861.
 	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'P6SettingsSaveTests' started at 2026-12-20 01:47:13.567.
+Test Suite 'P6SettingsSaveTests' started at 2026-12-20 02:52:48.861.
 Test Case '-[SufraTests.P6SettingsSaveTests testAFieldChangedInBothPlacesIsAConflict]' started.
 Test Case '-[SufraTests.P6SettingsSaveTests testAFieldChangedInBothPlacesIsAConflict]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6SettingsSaveTests testAFieldThatIsNotANumberIsRefused]' started.
@@ -2082,41 +2082,41 @@ Test Case '-[SufraTests.P6SettingsSaveTests testNumbersAreReadTheWayTheFieldWrit
 Test Case '-[SufraTests.P6SettingsSaveTests testNumbersAreReadTheWayTheFieldWritesThem]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6SettingsSaveTests testOnlyTheChangedFieldIsWritten]' started.
 Test Case '-[SufraTests.P6SettingsSaveTests testOnlyTheChangedFieldIsWritten]' passed (0.000 seconds).
-Test Suite 'P6SettingsSaveTests' passed at 2026-12-20 01:47:13.568.
+Test Suite 'P6SettingsSaveTests' passed at 2026-12-20 02:52:48.862.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'P6SettledSupplierTests' started at 2026-12-20 01:47:13.568.
+Test Suite 'P6SettledSupplierTests' started at 2026-12-20 02:52:48.862.
 Test Case '-[SufraTests.P6SettledSupplierTests testAFullyPaidSupplierKeepsHisNameInTheBooks]' started.
 Test Case '-[SufraTests.P6SettledSupplierTests testAFullyPaidSupplierKeepsHisNameInTheBooks]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6SettledSupplierTests testTheScreenHasASettledListToShow]' started.
 Test Case '-[SufraTests.P6SettledSupplierTests testTheScreenHasASettledListToShow]' passed (0.000 seconds).
-Test Suite 'P6SettledSupplierTests' passed at 2026-12-20 01:47:13.569.
+Test Suite 'P6SettledSupplierTests' passed at 2026-12-20 02:52:48.862.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'P6SupplierAccountTests' started at 2026-12-20 01:47:13.569.
+Test Suite 'P6SupplierAccountTests' started at 2026-12-20 02:52:48.862.
 Test Case '-[SufraTests.P6SupplierAccountTests testAnotherSupplierIsNotOnHisAccount]' started.
 Test Case '-[SufraTests.P6SupplierAccountTests testAnotherSupplierIsNotOnHisAccount]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6SupplierAccountTests testASettledPurchaseStaysOnTheAccount]' started.
 Test Case '-[SufraTests.P6SupplierAccountTests testASettledPurchaseStaysOnTheAccount]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6SupplierAccountTests testWhatIsOwedIsWhatIsLeftOnEachPurchase]' started.
 Test Case '-[SufraTests.P6SupplierAccountTests testWhatIsOwedIsWhatIsLeftOnEachPurchase]' passed (0.000 seconds).
-Test Suite 'P6SupplierAccountTests' passed at 2026-12-20 01:47:13.569.
-	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'P6TabChoiceTests' started at 2026-12-20 01:47:13.569.
+Test Suite 'P6SupplierAccountTests' passed at 2026-12-20 02:52:48.863.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'P6TabChoiceTests' started at 2026-12-20 02:52:48.863.
 Test Case '-[SufraTests.P6TabChoiceTests testHidingAnotherTabLeavesHisSelectionAlone]' started.
 Test Case '-[SufraTests.P6TabChoiceTests testHidingAnotherTabLeavesHisSelectionAlone]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6TabChoiceTests testHidingTheTabHeIsStandingOnMovesHimHome]' started.
 Test Case '-[SufraTests.P6TabChoiceTests testHidingTheTabHeIsStandingOnMovesHimHome]' passed (0.000 seconds).
-Test Suite 'P6TabChoiceTests' passed at 2026-12-20 01:47:13.570.
+Test Suite 'P6TabChoiceTests' passed at 2026-12-20 02:52:48.863.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'P6TemplateOverwriteTests' started at 2026-12-20 01:47:13.570.
+Test Suite 'P6TemplateOverwriteTests' started at 2026-12-20 02:52:48.863.
 Test Case '-[SufraTests.P6TemplateOverwriteTests testANewNameHasNothingToReplace]' started.
 Test Case '-[SufraTests.P6TemplateOverwriteTests testANewNameHasNothingToReplace]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6TemplateOverwriteTests testASavedTemplateWithTheSameNameIsFound]' started.
 Test Case '-[SufraTests.P6TemplateOverwriteTests testASavedTemplateWithTheSameNameIsFound]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6TemplateOverwriteTests testTheMatchIsTheWholeNameNotPartOfIt]' started.
 Test Case '-[SufraTests.P6TemplateOverwriteTests testTheMatchIsTheWholeNameNotPartOfIt]' passed (0.000 seconds).
-Test Suite 'P6TemplateOverwriteTests' passed at 2026-12-20 01:47:13.570.
-	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'P6UploadNoteTests' started at 2026-12-20 01:47:13.570.
+Test Suite 'P6TemplateOverwriteTests' passed at 2026-12-20 02:52:48.864.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'P6UploadNoteTests' started at 2026-12-20 02:52:48.864.
 Test Case '-[SufraTests.P6UploadNoteTests testAPhotoThatDidNotEvenStaySaysThat]' started.
 Test Case '-[SufraTests.P6UploadNoteTests testAPhotoThatDidNotEvenStaySaysThat]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6UploadNoteTests testAPhotoThatStayedOnThePhoneSaysSo]' started.
@@ -2125,15 +2125,15 @@ Test Case '-[SufraTests.P6UploadNoteTests testASuccessfulUploadHasNothingToSay]'
 Test Case '-[SufraTests.P6UploadNoteTests testASuccessfulUploadHasNothingToSay]' passed (0.000 seconds).
 Test Case '-[SufraTests.P6UploadNoteTests testWhatTheServerSaidBeatsTheGenericLine]' started.
 Test Case '-[SufraTests.P6UploadNoteTests testWhatTheServerSaidBeatsTheGenericLine]' passed (0.000 seconds).
-Test Suite 'P6UploadNoteTests' passed at 2026-12-20 01:47:13.571.
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'P7DocPruneTests' started at 2026-12-20 01:47:13.571.
+Test Suite 'P6UploadNoteTests' passed at 2026-12-20 02:52:48.864.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'P7DocPruneTests' started at 2026-12-20 02:52:48.864.
 Test Case '-[SufraTests.P7DocPruneTests test198ADocumentWithoutATrashIsUntouched]' started.
 Test Case '-[SufraTests.P7DocPruneTests test198ADocumentWithoutATrashIsUntouched]' passed (0.000 seconds).
 Test Case '-[SufraTests.P7DocPruneTests test198ARowInsideTheWindowSurvivesIntact]' started.
 Test Case '-[SufraTests.P7DocPruneTests test198ARowInsideTheWindowSurvivesIntact]' passed (0.000 seconds).
 Test Case '-[SufraTests.P7DocPruneTests test198TheBinKeepsTheNewestTwoHundred]' started.
-Test Case '-[SufraTests.P7DocPruneTests test198TheBinKeepsTheNewestTwoHundred]' passed (0.001 seconds).
+Test Case '-[SufraTests.P7DocPruneTests test198TheBinKeepsTheNewestTwoHundred]' passed (0.000 seconds).
 Test Case '-[SufraTests.P7DocPruneTests test198TrashRowsOutsideTheWindowAreDropped]' started.
 Test Case '-[SufraTests.P7DocPruneTests test198TrashRowsOutsideTheWindowAreDropped]' passed (0.000 seconds).
 Test Case '-[SufraTests.P7DocPruneTests test198WindowIsThirtyDaysFromTheDelete]' started.
@@ -2148,9 +2148,9 @@ Test Case '-[SufraTests.P7DocPruneTests test199AnOldTombstoneIsDropped]' started
 Test Case '-[SufraTests.P7DocPruneTests test199AnOldTombstoneIsDropped]' passed (0.000 seconds).
 Test Case '-[SufraTests.P7DocPruneTests test199TheTombstoneStillReadsAsADeletedPurchase]' started.
 Test Case '-[SufraTests.P7DocPruneTests test199TheTombstoneStillReadsAsADeletedPurchase]' passed (0.000 seconds).
-Test Suite 'P7DocPruneTests' passed at 2026-12-20 01:47:13.573.
-	 Executed 10 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'P7EngineTests' started at 2026-12-20 01:47:13.573.
+Test Suite 'P7DocPruneTests' passed at 2026-12-20 02:52:48.866.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'P7EngineTests' started at 2026-12-20 02:52:48.866.
 Test Case '-[SufraTests.P7EngineTests test140ANewLogLineRebuilds]' started.
 Test Case '-[SufraTests.P7EngineTests test140ANewLogLineRebuilds]' passed (0.001 seconds).
 Test Case '-[SufraTests.P7EngineTests test140TheCachedAnswerMatchesTheEngine]' started.
@@ -2184,18 +2184,18 @@ Test Case '-[SufraTests.P7EngineTests test210OrdinaryDaysCountOneEach]' started.
 Test Case '-[SufraTests.P7EngineTests test210OrdinaryDaysCountOneEach]' passed (0.001 seconds).
 Test Case '-[SufraTests.P7EngineTests test210TheOpenPeriodFindingFiresTheNextDay]' started.
 Test Case '-[SufraTests.P7EngineTests test210TheOpenPeriodFindingFiresTheNextDay]' passed (0.000 seconds).
-Test Suite 'P7EngineTests' passed at 2026-12-20 01:47:13.580.
-	 Executed 16 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.006 (0.007) seconds
-Test Suite 'PayStatusSeenTests' started at 2026-12-20 01:47:13.580.
+Test Suite 'P7EngineTests' passed at 2026-12-20 02:52:48.871.
+	 Executed 16 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.005 (0.005) seconds
+Test Suite 'PayStatusSeenTests' started at 2026-12-20 02:52:48.871.
 Test Case '-[SufraTests.PayStatusSeenTests testADecisionSeenForTheFirstTimeIsStillNews]' started.
 Test Case '-[SufraTests.PayStatusSeenTests testADecisionSeenForTheFirstTimeIsStillNews]' passed (0.000 seconds).
 Test Case '-[SufraTests.PayStatusSeenTests testANoticeThatWasNotDismissedComesBack]' started.
 Test Case '-[SufraTests.PayStatusSeenTests testANoticeThatWasNotDismissedComesBack]' passed (0.000 seconds).
 Test Case '-[SufraTests.PayStatusSeenTests testAPendingRequestThatGetsConfirmedSpeaksOnce]' started.
 Test Case '-[SufraTests.PayStatusSeenTests testAPendingRequestThatGetsConfirmedSpeaksOnce]' passed (0.000 seconds).
-Test Suite 'PayStatusSeenTests' passed at 2026-12-20 01:47:13.580.
-	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'PaymentErrorTextTests' started at 2026-12-20 01:47:13.580.
+Test Suite 'PayStatusSeenTests' passed at 2026-12-20 02:52:48.871.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'PaymentErrorTextTests' started at 2026-12-20 02:52:48.871.
 Test Case '-[SufraTests.PaymentErrorTextTests testAnExpiredProofIsSaidAsThePhoto]' started.
 Test Case '-[SufraTests.PaymentErrorTextTests testAnExpiredProofIsSaidAsThePhoto]' passed (0.000 seconds).
 Test Case '-[SufraTests.PaymentErrorTextTests testAnExpiredSessionIsNotAnExpiredPhoto]' started.
@@ -2204,9 +2204,9 @@ Test Case '-[SufraTests.PaymentErrorTextTests testAnUnknownFailureDoesNotInventA
 Test Case '-[SufraTests.PaymentErrorTextTests testAnUnknownFailureDoesNotInventACause]' passed (0.000 seconds).
 Test Case '-[SufraTests.PaymentErrorTextTests testTheKnownRefusalsKeepTheirWording]' started.
 Test Case '-[SufraTests.PaymentErrorTextTests testTheKnownRefusalsKeepTheirWording]' passed (0.000 seconds).
-Test Suite 'PaymentErrorTextTests' passed at 2026-12-20 01:47:13.581.
+Test Suite 'PaymentErrorTextTests' passed at 2026-12-20 02:52:48.872.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'PaymentsEngineTests' started at 2026-12-20 01:47:13.581.
+Test Suite 'PaymentsEngineTests' started at 2026-12-20 02:52:48.872.
 Test Case '-[SufraTests.PaymentsEngineTests testADecidedRequestCannotBeDecidedTwice]' started.
 Test Case '-[SufraTests.PaymentsEngineTests testADecidedRequestCannotBeDecidedTwice]' passed (0.000 seconds).
 Test Case '-[SufraTests.PaymentsEngineTests testADecisionIsRefusedForTheWrongRequestPersonOrAmount]' started.
@@ -2235,20 +2235,20 @@ Test Case '-[SufraTests.PaymentsEngineTests testTheStatusLabelsAreTheWebApps]' s
 Test Case '-[SufraTests.PaymentsEngineTests testTheStatusLabelsAreTheWebApps]' passed (0.000 seconds).
 Test Case '-[SufraTests.PaymentsEngineTests testWrittenRequestIDsAreReadFromTheDocument]' started.
 Test Case '-[SufraTests.PaymentsEngineTests testWrittenRequestIDsAreReadFromTheDocument]' passed (0.000 seconds).
-Test Suite 'PaymentsEngineTests' passed at 2026-12-20 01:47:13.584.
-	 Executed 14 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
-Test Suite 'PeopleEngineTests' started at 2026-12-20 01:47:13.584.
+Test Suite 'PaymentsEngineTests' passed at 2026-12-20 02:52:48.875.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'PeopleEngineTests' started at 2026-12-20 02:52:48.875.
 Test Case '-[SufraTests.PeopleEngineTests testANonOfficerKeepsHisOwnRow]' started.
 Test Case '-[SufraTests.PeopleEngineTests testANonOfficerKeepsHisOwnRow]' passed (0.000 seconds).
 Test Case '-[SufraTests.PeopleEngineTests testEachManCarriesHisOwnCustody]' started.
 Test Case '-[SufraTests.PeopleEngineTests testEachManCarriesHisOwnCustody]' passed (0.000 seconds).
 Test Case '-[SufraTests.PeopleEngineTests testTwoOfficersWithTheSameNameAreTwoRows]' started.
 Test Case '-[SufraTests.PeopleEngineTests testTwoOfficersWithTheSameNameAreTwoRows]' passed (0.000 seconds).
-Test Suite 'PeopleEngineTests' passed at 2026-12-20 01:47:13.585.
+Test Suite 'PeopleEngineTests' passed at 2026-12-20 02:52:48.876.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'PurchasesEngineTests' started at 2026-12-20 01:47:13.585.
+Test Suite 'PurchasesEngineTests' started at 2026-12-20 02:52:48.876.
 Test Case '-[SufraTests.PurchasesEngineTests testDeleteRefusalTellsEatenFromPaid]' started.
-Test Case '-[SufraTests.PurchasesEngineTests testDeleteRefusalTellsEatenFromPaid]' passed (0.000 seconds).
+Test Case '-[SufraTests.PurchasesEngineTests testDeleteRefusalTellsEatenFromPaid]' passed (0.001 seconds).
 Test Case '-[SufraTests.PurchasesEngineTests testPriceHistory]' started.
 Test Case '-[SufraTests.PurchasesEngineTests testPriceHistory]' passed (0.000 seconds).
 Test Case '-[SufraTests.PurchasesEngineTests testPurchasesGroupedByDayNewestFirst]' started.
@@ -2261,9 +2261,9 @@ Test Case '-[SufraTests.PurchasesEngineTests testWhatLeavesTheDrawer]' started.
 Test Case '-[SufraTests.PurchasesEngineTests testWhatLeavesTheDrawer]' passed (0.000 seconds).
 Test Case '-[SufraTests.PurchasesEngineTests testWrittenRowReadsBack]' started.
 Test Case '-[SufraTests.PurchasesEngineTests testWrittenRowReadsBack]' passed (0.000 seconds).
-Test Suite 'PurchasesEngineTests' passed at 2026-12-20 01:47:13.587.
+Test Suite 'PurchasesEngineTests' passed at 2026-12-20 02:52:48.878.
 	 Executed 7 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'ReaderTests' started at 2026-12-20 01:47:13.587.
+Test Suite 'ReaderTests' started at 2026-12-20 02:52:48.878.
 Test Case '-[SufraTests.ReaderTests testAHandoverReadsBackWithItsDifference]' started.
 Test Case '-[SufraTests.ReaderTests testAHandoverReadsBackWithItsDifference]' passed (0.000 seconds).
 Test Case '-[SufraTests.ReaderTests testAShortageIsNotCountedTwice]' started.
@@ -2278,18 +2278,18 @@ Test Case '-[SufraTests.ReaderTests testReadsASentenceTheWayItIsWritten]' starte
 Test Case '-[SufraTests.ReaderTests testReadsASentenceTheWayItIsWritten]' passed (0.000 seconds).
 Test Case '-[SufraTests.ReaderTests testReadsDigitsToo]' started.
 Test Case '-[SufraTests.ReaderTests testReadsDigitsToo]' passed (0.000 seconds).
-Test Suite 'ReaderTests' passed at 2026-12-20 01:47:13.588.
-	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'ReceiptLimitTests' started at 2026-12-20 01:47:13.588.
+Test Suite 'ReaderTests' passed at 2026-12-20 02:52:48.879.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'ReceiptLimitTests' started at 2026-12-20 02:52:48.879.
 Test Case '-[SufraTests.ReceiptLimitTests testPickingThreeAtOnceIsRefusedWithTheNumberOfWhatFits]' started.
 Test Case '-[SufraTests.ReceiptLimitTests testPickingThreeAtOnceIsRefusedWithTheNumberOfWhatFits]' passed (0.000 seconds).
 Test Case '-[SufraTests.ReceiptLimitTests testTheCompressionTargetIsSmallerAndHasAReadableFloor]' started.
 Test Case '-[SufraTests.ReceiptLimitTests testTheCompressionTargetIsSmallerAndHasAReadableFloor]' passed (0.000 seconds).
 Test Case '-[SufraTests.ReceiptLimitTests testTwoPhotosAreTheMostAPurchaseKeeps]' started.
 Test Case '-[SufraTests.ReceiptLimitTests testTwoPhotosAreTheMostAPurchaseKeeps]' passed (0.000 seconds).
-Test Suite 'ReceiptLimitTests' passed at 2026-12-20 01:47:13.589.
-	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'ReceiptStorageTests' started at 2026-12-20 01:47:13.589.
+Test Suite 'ReceiptLimitTests' passed at 2026-12-20 02:52:48.879.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'ReceiptStorageTests' started at 2026-12-20 02:52:48.879.
 Test Case '-[SufraTests.ReceiptStorageTests testCapacityGuard]' started.
 Test Case '-[SufraTests.ReceiptStorageTests testCapacityGuard]' passed (0.000 seconds).
 Test Case '-[SufraTests.ReceiptStorageTests testClockSkewKeepsThePhoto]' started.
@@ -2299,21 +2299,21 @@ Test Case '-[SufraTests.ReceiptStorageTests testExpiryIsThirtyDays]' passed (0.0
 Test Case '-[SufraTests.ReceiptStorageTests testNoServerTimeMeansNoDeletion]' started.
 Test Case '-[SufraTests.ReceiptStorageTests testNoServerTimeMeansNoDeletion]' passed (0.000 seconds).
 Test Case '-[SufraTests.ReceiptStorageTests testNothingIsDeletedInsideTheWindow]' started.
-Test Case '-[SufraTests.ReceiptStorageTests testNothingIsDeletedInsideTheWindow]' passed (0.000 seconds).
+Test Case '-[SufraTests.ReceiptStorageTests testNothingIsDeletedInsideTheWindow]' passed (0.001 seconds).
 Test Case '-[SufraTests.ReceiptStorageTests testOneFolderPerBattalion]' started.
 Test Case '-[SufraTests.ReceiptStorageTests testOneFolderPerBattalion]' passed (0.000 seconds).
 Test Case '-[SufraTests.ReceiptStorageTests testServerDateHeaderParsing]' started.
 Test Case '-[SufraTests.ReceiptStorageTests testServerDateHeaderParsing]' passed (0.000 seconds).
 Test Case '-[SufraTests.ReceiptStorageTests testWarnOnlyInTheLastDay]' started.
-Test Case '-[SufraTests.ReceiptStorageTests testWarnOnlyInTheLastDay]' passed (0.000 seconds).
-Test Suite 'ReceiptStorageTests' passed at 2026-12-20 01:47:13.592.
+Test Case '-[SufraTests.ReceiptStorageTests testWarnOnlyInTheLastDay]' passed (0.001 seconds).
+Test Suite 'ReceiptStorageTests' passed at 2026-12-20 02:52:48.882.
 	 Executed 8 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
-Test Suite 'RecoveryClosedTests' started at 2026-12-20 01:47:13.592.
+Test Suite 'RecoveryClosedTests' started at 2026-12-20 02:52:48.882.
 Test Case '-[SufraTests.RecoveryClosedTests testTheServerCodeIsTranslated]' started.
 Test Case '-[SufraTests.RecoveryClosedTests testTheServerCodeIsTranslated]' passed (0.000 seconds).
-Test Suite 'RecoveryClosedTests' passed at 2026-12-20 01:47:13.592.
+Test Suite 'RecoveryClosedTests' passed at 2026-12-20 02:52:48.883.
 	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'RecoveryCodeTests' started at 2026-12-20 01:47:13.592.
+Test Suite 'RecoveryCodeTests' started at 2026-12-20 02:52:48.883.
 Test Case '-[SufraTests.RecoveryCodeTests testEveryServerRefusalHasItsOwnSentence]' started.
 Test Case '-[SufraTests.RecoveryCodeTests testEveryServerRefusalHasItsOwnSentence]' passed (0.000 seconds).
 Test Case '-[SufraTests.RecoveryCodeTests testTheCodeIsReadWhateverItLooksLike]' started.
@@ -2322,9 +2322,9 @@ Test Case '-[SufraTests.RecoveryCodeTests testTheFormIsCheckedBeforeTheServerIsT
 Test Case '-[SufraTests.RecoveryCodeTests testTheFormIsCheckedBeforeTheServerIsTouched]' passed (0.000 seconds).
 Test Case '-[SufraTests.RecoveryCodeTests testTheManagerSideRefusals]' started.
 Test Case '-[SufraTests.RecoveryCodeTests testTheManagerSideRefusals]' passed (0.000 seconds).
-Test Suite 'RecoveryCodeTests' passed at 2026-12-20 01:47:13.593.
+Test Suite 'RecoveryCodeTests' passed at 2026-12-20 02:52:48.883.
 	 Executed 4 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
-Test Suite 'RecoveryLockTests' started at 2026-12-20 01:47:13.593.
+Test Suite 'RecoveryLockTests' started at 2026-12-20 02:52:48.883.
 Test Case '-[SufraTests.RecoveryLockTests testFiveWrongAnswersLockAndTheCountSurvivesReopening]' started.
 Test Case '-[SufraTests.RecoveryLockTests testFiveWrongAnswersLockAndTheCountSurvivesReopening]' passed (0.004 seconds).
 Test Case '-[SufraTests.RecoveryLockTests testOnlyAWrongAnswerCounts]' started.
@@ -2333,9 +2333,9 @@ Test Case '-[SufraTests.RecoveryLockTests testOpeningTheScreenAgainDoesNotForget
 Test Case '-[SufraTests.RecoveryLockTests testOpeningTheScreenAgainDoesNotForgetTwoWrongAnswers]' passed (0.000 seconds).
 Test Case '-[SufraTests.RecoveryLockTests testTheLockIsClearedOnceItsWindowHasPassed]' started.
 Test Case '-[SufraTests.RecoveryLockTests testTheLockIsClearedOnceItsWindowHasPassed]' passed (0.001 seconds).
-Test Suite 'RecoveryLockTests' passed at 2026-12-20 01:47:13.599.
-	 Executed 4 tests, with 0 failures (0 unexpected) in 0.006 (0.006) seconds
-Test Suite 'RemindersTests' started at 2026-12-20 01:47:13.599.
+Test Suite 'RecoveryLockTests' passed at 2026-12-20 02:52:48.889.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
+Test Suite 'RemindersTests' started at 2026-12-20 02:52:48.889.
 Test Case '-[SufraTests.RemindersTests testAFreeReminderNeedsText]' started.
 Test Case '-[SufraTests.RemindersTests testAFreeReminderNeedsText]' passed (0.000 seconds).
 Test Case '-[SufraTests.RemindersTests testAnUnknownKindStillLoads]' started.
@@ -2368,16 +2368,16 @@ Test Case '-[SufraTests.RemindersTests testTheStockReviewRepeatsOnTheWeekdayHePi
 Test Case '-[SufraTests.RemindersTests testTheStockReviewRepeatsOnTheWeekdayHePicked]' passed (0.000 seconds).
 Test Case '-[SufraTests.RemindersTests testTheSummaryReadsInArabic]' started.
 Test Case '-[SufraTests.RemindersTests testTheSummaryReadsInArabic]' passed (0.000 seconds).
-Test Suite 'RemindersTests' passed at 2026-12-20 01:47:13.602.
-	 Executed 16 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
-Test Suite 'RestoreSettleTests' started at 2026-12-20 01:47:13.602.
+Test Suite 'RemindersTests' passed at 2026-12-20 02:52:48.891.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'RestoreSettleTests' started at 2026-12-20 02:52:48.891.
 Test Case '-[SufraTests.RestoreSettleTests testRestoreTakesThePayoutFromThisPeriodsFeeNotAClosedMonthsRow]' started.
 Test Case '-[SufraTests.RestoreSettleTests testRestoreTakesThePayoutFromThisPeriodsFeeNotAClosedMonthsRow]' passed (0.001 seconds).
 Test Case '-[SufraTests.RestoreSettleTests testRestoreTurnsWhatHeTookAboveHisFeeIntoADebtOnHim]' started.
 Test Case '-[SufraTests.RestoreSettleTests testRestoreTurnsWhatHeTookAboveHisFeeIntoADebtOnHim]' passed (0.001 seconds).
-Test Suite 'RestoreSettleTests' passed at 2026-12-20 01:47:13.604.
+Test Suite 'RestoreSettleTests' passed at 2026-12-20 02:52:48.893.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'RootGateTests' started at 2026-12-20 01:47:13.604.
+Test Suite 'RootGateTests' started at 2026-12-20 02:52:48.893.
 Test Case '-[SufraTests.RootGateTests testADischargedManagerNeverReachesTheManagerScreens]' started.
 Test Case '-[SufraTests.RootGateTests testADischargedManagerNeverReachesTheManagerScreens]' passed (0.000 seconds).
 Test Case '-[SufraTests.RootGateTests testAFailedMembersRequestOpensNothing]' started.
@@ -2404,9 +2404,9 @@ Test Case '-[SufraTests.RootGateTests testTheManagerRolesAreOwnerAndDeputyOnly]'
 Test Case '-[SufraTests.RootGateTests testTheManagerRolesAreOwnerAndDeputyOnly]' passed (0.000 seconds).
 Test Case '-[SufraTests.RootGateTests testTheServerSayingNoBattalionIsTheJoinScreen]' started.
 Test Case '-[SufraTests.RootGateTests testTheServerSayingNoBattalionIsTheJoinScreen]' passed (0.000 seconds).
-Test Suite 'RootGateTests' passed at 2026-12-20 01:47:13.605.
+Test Suite 'RootGateTests' passed at 2026-12-20 02:52:48.895.
 	 Executed 13 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'RosterEngineTests' started at 2026-12-20 01:47:13.605.
+Test Suite 'RosterEngineTests' started at 2026-12-20 02:52:48.895.
 Test Case '-[SufraTests.RosterEngineTests testAColumnPastedOutOfASheetSplitsOnTheTab]' started.
 Test Case '-[SufraTests.RosterEngineTests testAColumnPastedOutOfASheetSplitsOnTheTab]' passed (0.000 seconds).
 Test Case '-[SufraTests.RosterEngineTests testAFullFeeWithNothingEatenIsOwedBack]' started.
@@ -2418,7 +2418,7 @@ Test Case '-[SufraTests.RosterEngineTests testAnEmptyBoxAddsNobody]' passed (0.0
 Test Case '-[SufraTests.RosterEngineTests testBulkTextTurnsIntoOfficers]' started.
 Test Case '-[SufraTests.RosterEngineTests testBulkTextTurnsIntoOfficers]' passed (0.000 seconds).
 Test Case '-[SufraTests.RosterEngineTests testEatingWithoutPayingIsMarked]' started.
-Test Case '-[SufraTests.RosterEngineTests testEatingWithoutPayingIsMarked]' passed (0.001 seconds).
+Test Case '-[SufraTests.RosterEngineTests testEatingWithoutPayingIsMarked]' passed (0.000 seconds).
 Test Case '-[SufraTests.RosterEngineTests testLeaveCoversItsOwnDaysOnly]' started.
 Test Case '-[SufraTests.RosterEngineTests testLeaveCoversItsOwnDaysOnly]' passed (0.000 seconds).
 Test Case '-[SufraTests.RosterEngineTests testOwedIsTheBalanceMinusTheFeeHePaid]' started.
@@ -2433,9 +2433,9 @@ Test Case '-[SufraTests.RosterEngineTests testTheAsciiCommaStillWorksAndASpacedN
 Test Case '-[SufraTests.RosterEngineTests testTheAsciiCommaStillWorksAndASpacedNumberIsCleaned]' passed (0.000 seconds).
 Test Case '-[SufraTests.RosterEngineTests testUnderHalfAPoundIsSettled]' started.
 Test Case '-[SufraTests.RosterEngineTests testUnderHalfAPoundIsSettled]' passed (0.000 seconds).
-Test Suite 'RosterEngineTests' passed at 2026-12-20 01:47:13.609.
-	 Executed 13 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
-Test Suite 'SchemaStampTests' started at 2026-12-20 01:47:13.609.
+Test Suite 'RosterEngineTests' passed at 2026-12-20 02:52:48.898.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
+Test Suite 'SchemaStampTests' started at 2026-12-20 02:52:48.898.
 Test Case '-[SufraTests.SchemaStampTests testADocumentFromANewerBuildIsRefused]' started.
 Test Case '-[SufraTests.SchemaStampTests testADocumentFromANewerBuildIsRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.SchemaStampTests testADocumentWrittenBeforeTheNumberReadsAsZero]' started.
@@ -2443,16 +2443,16 @@ Test Case '-[SufraTests.SchemaStampTests testADocumentWrittenBeforeTheNumberRead
 Test Case '-[SufraTests.SchemaStampTests testANumberWrittenAsTextIsStillTheNumber]' started.
 Test Case '-[SufraTests.SchemaStampTests testANumberWrittenAsTextIsStillTheNumber]' passed (0.000 seconds).
 Test Case '-[SufraTests.SchemaStampTests testASchemaNumberWrittenAsTextIsReadByTheOneReader]' started.
-Test Case '-[SufraTests.SchemaStampTests testASchemaNumberWrittenAsTextIsReadByTheOneReader]' passed (0.001 seconds).
+Test Case '-[SufraTests.SchemaStampTests testASchemaNumberWrittenAsTextIsReadByTheOneReader]' passed (0.000 seconds).
 Test Case '-[SufraTests.SchemaStampTests testAWriteStampsTheNumber]' started.
 Test Case '-[SufraTests.SchemaStampTests testAWriteStampsTheNumber]' passed (0.000 seconds).
 Test Case '-[SufraTests.SchemaStampTests testStampingNeverLowersANumber]' started.
 Test Case '-[SufraTests.SchemaStampTests testStampingNeverLowersANumber]' passed (0.000 seconds).
 Test Case '-[SufraTests.SchemaStampTests testTheStampSurvivesTheReader]' started.
-Test Case '-[SufraTests.SchemaStampTests testTheStampSurvivesTheReader]' passed (0.001 seconds).
-Test Suite 'SchemaStampTests' passed at 2026-12-20 01:47:13.612.
-	 Executed 7 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
-Test Suite 'SessionEndsTests' started at 2026-12-20 01:47:13.612.
+Test Case '-[SufraTests.SchemaStampTests testTheStampSurvivesTheReader]' passed (0.000 seconds).
+Test Suite 'SchemaStampTests' passed at 2026-12-20 02:52:48.899.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'SessionEndsTests' started at 2026-12-20 02:52:48.899.
 Test Case '-[SufraTests.SessionEndsTests testADeadRefreshEndsTheSession]' started.
 Test Case '-[SufraTests.SessionEndsTests testADeadRefreshEndsTheSession]' passed (0.000 seconds).
 Test Case '-[SufraTests.SessionEndsTests testASignInIsNeverASessionEnding]' started.
@@ -2463,20 +2463,20 @@ Test Case '-[SufraTests.SessionEndsTests testTheAnswersThatSayNothingAboutTheSes
 Test Case '-[SufraTests.SessionEndsTests testTheAnswersThatSayNothingAboutTheSessionEndNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.SessionEndsTests testTheOtherAuthAttemptsAreNotSessionEndingsEither]' started.
 Test Case '-[SufraTests.SessionEndsTests testTheOtherAuthAttemptsAreNotSessionEndingsEither]' passed (0.000 seconds).
-Test Suite 'SessionEndsTests' passed at 2026-12-20 01:47:13.614.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'SessionTests' started at 2026-12-20 01:47:13.614.
+Test Suite 'SessionEndsTests' passed at 2026-12-20 02:52:48.900.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'SessionTests' started at 2026-12-20 02:52:48.900.
 Test Case '-[SufraTests.SessionTests testASessionIsRefreshedBeforeItExpires]' started.
 Test Case '-[SufraTests.SessionTests testASessionIsRefreshedBeforeItExpires]' passed (0.000 seconds).
 Test Case '-[SufraTests.SessionTests testASessionSurvivesTheTripThroughTheKeychain]' started.
-Test Case '-[SufraTests.SessionTests testASessionSurvivesTheTripThroughTheKeychain]' passed (0.001 seconds).
-Test Suite 'SessionTests' passed at 2026-12-20 01:47:13.615.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'SessionVerdictTests' started at 2026-12-20 01:47:13.615.
+Test Case '-[SufraTests.SessionTests testASessionSurvivesTheTripThroughTheKeychain]' passed (0.000 seconds).
+Test Suite 'SessionTests' passed at 2026-12-20 02:52:48.900.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'SessionVerdictTests' started at 2026-12-20 02:52:48.900.
 Test Case '-[SufraTests.SessionVerdictTests testA401IsADeadSession]' started.
-Test Case '-[SufraTests.SessionVerdictTests testA401IsADeadSession]' passed (0.001 seconds).
+Test Case '-[SufraTests.SessionVerdictTests testA401IsADeadSession]' passed (0.000 seconds).
 Test Case '-[SufraTests.SessionVerdictTests testADeletedAccountIsADeadSessionEvenThoughItAnswers403]' started.
-Test Case '-[SufraTests.SessionVerdictTests testADeletedAccountIsADeadSessionEvenThoughItAnswers403]' passed (0.001 seconds).
+Test Case '-[SufraTests.SessionVerdictTests testADeletedAccountIsADeadSessionEvenThoughItAnswers403]' passed (0.000 seconds).
 Test Case '-[SufraTests.SessionVerdictTests testADroppedConnectionSaysNothingAboutTheSession]' started.
 Test Case '-[SufraTests.SessionVerdictTests testADroppedConnectionSaysNothingAboutTheSession]' passed (0.000 seconds).
 Test Case '-[SufraTests.SessionVerdictTests testARefusedRowIsNotADeadSession]' started.
@@ -2485,35 +2485,35 @@ Test Case '-[SufraTests.SessionVerdictTests testAServerFailureSaysNothingAboutTh
 Test Case '-[SufraTests.SessionVerdictTests testAServerFailureSaysNothingAboutTheSession]' passed (0.000 seconds).
 Test Case '-[SufraTests.SessionVerdictTests testAWrongAppKeyIsNotADeadSession]' started.
 Test Case '-[SufraTests.SessionVerdictTests testAWrongAppKeyIsNotADeadSession]' passed (0.000 seconds).
-Test Suite 'SessionVerdictTests' passed at 2026-12-20 01:47:13.618.
-	 Executed 6 tests, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
-Test Suite 'SettleClosedTests' started at 2026-12-20 01:47:13.618.
+Test Suite 'SessionVerdictTests' passed at 2026-12-20 02:52:48.901.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'SettleClosedTests' started at 2026-12-20 02:52:48.901.
 Test Case '-[SufraTests.SettleClosedTests testAnUnpaidSettlePaysNothingBack]' started.
-Test Case '-[SufraTests.SettleClosedTests testAnUnpaidSettlePaysNothingBack]' passed (0.001 seconds).
+Test Case '-[SufraTests.SettleClosedTests testAnUnpaidSettlePaysNothingBack]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleClosedTests testAPaidSettleCarriesTheLiveFigureThenStaysFrozen]' started.
 Test Case '-[SufraTests.SettleClosedTests testAPaidSettleCarriesTheLiveFigureThenStaysFrozen]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleClosedTests testAPaidSettleNamesWhatItPaidBackOnHisStatement]' started.
-Test Case '-[SufraTests.SettleClosedTests testAPaidSettleNamesWhatItPaidBackOnHisStatement]' passed (0.001 seconds).
+Test Case '-[SufraTests.SettleClosedTests testAPaidSettleNamesWhatItPaidBackOnHisStatement]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleClosedTests testASettledManTakesNoNewFoodOrPayment]' started.
 Test Case '-[SufraTests.SettleClosedTests testASettledManTakesNoNewFoodOrPayment]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleClosedTests testTheStatementAddsUpForASettledMan]' started.
 Test Case '-[SufraTests.SettleClosedTests testTheStatementAddsUpForASettledMan]' passed (0.000 seconds).
-Test Suite 'SettleClosedTests' passed at 2026-12-20 01:47:13.622.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
-Test Suite 'SettleLineReceiverTests' started at 2026-12-20 01:47:13.622.
+Test Suite 'SettleClosedTests' passed at 2026-12-20 02:52:48.903.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'SettleLineReceiverTests' started at 2026-12-20 02:52:48.903.
 Test Case '-[SufraTests.SettleLineReceiverTests testASettleLineCannotBeDeletedButAnOrdinarySpendCan]' started.
 Test Case '-[SufraTests.SettleLineReceiverTests testASettleLineCannotBeDeletedButAnOrdinarySpendCan]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleLineReceiverTests testTheLedgerSaysWhoReceivedTheMoney]' started.
 Test Case '-[SufraTests.SettleLineReceiverTests testTheLedgerSaysWhoReceivedTheMoney]' passed (0.000 seconds).
-Test Suite 'SettleLineReceiverTests' passed at 2026-12-20 01:47:13.623.
+Test Suite 'SettleLineReceiverTests' passed at 2026-12-20 02:52:48.904.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'SettleRecordTests' started at 2026-12-20 01:47:13.623.
+Test Suite 'SettleRecordTests' started at 2026-12-20 02:52:48.904.
 Test Case '-[SufraTests.SettleRecordTests testACleanDocumentStillRecords]' started.
 Test Case '-[SufraTests.SettleRecordTests testACleanDocumentStillRecords]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleRecordTests testAListWithAnEntryNobodyCanReadStopsTheSettleWrite]' started.
-Test Case '-[SufraTests.SettleRecordTests testAListWithAnEntryNobodyCanReadStopsTheSettleWrite]' passed (0.002 seconds).
+Test Case '-[SufraTests.SettleRecordTests testAListWithAnEntryNobodyCanReadStopsTheSettleWrite]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleRecordTests testAManWithMoneyStandingCannotBeDeletedWithoutAPaidSettle]' started.
-Test Case '-[SufraTests.SettleRecordTests testAManWithMoneyStandingCannotBeDeletedWithoutAPaidSettle]' passed (0.004 seconds).
+Test Case '-[SufraTests.SettleRecordTests testAManWithMoneyStandingCannotBeDeletedWithoutAPaidSettle]' passed (0.002 seconds).
 Test Case '-[SufraTests.SettleRecordTests testAMissingDepositIsNotAPayment]' started.
 Test Case '-[SufraTests.SettleRecordTests testAMissingDepositIsNotAPayment]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleRecordTests testAnIncomingSettleRecordsThenPaysTheSameFigure]' started.
@@ -2521,15 +2521,15 @@ Test Case '-[SufraTests.SettleRecordTests testAnIncomingSettleRecordsThenPaysThe
 Test Case '-[SufraTests.SettleRecordTests testAnsweringThatTheMoneyMovedWritesItOnce]' started.
 Test Case '-[SufraTests.SettleRecordTests testAnsweringThatTheMoneyMovedWritesItOnce]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleRecordTests testAPaidSettleTakesHimOffTheRoll]' started.
-Test Case '-[SufraTests.SettleRecordTests testAPaidSettleTakesHimOffTheRoll]' passed (0.002 seconds).
+Test Case '-[SufraTests.SettleRecordTests testAPaidSettleTakesHimOffTheRoll]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleRecordTests testBothPoolsSplitOverTheSameMen]' started.
-Test Case '-[SufraTests.SettleRecordTests testBothPoolsSplitOverTheSameMen]' passed (0.001 seconds).
+Test Case '-[SufraTests.SettleRecordTests testBothPoolsSplitOverTheSameMen]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleRecordTests testHeCannotLeaveWithAnUnpaidSettle]' started.
-Test Case '-[SufraTests.SettleRecordTests testHeCannotLeaveWithAnUnpaidSettle]' passed (0.003 seconds).
+Test Case '-[SufraTests.SettleRecordTests testHeCannotLeaveWithAnUnpaidSettle]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleRecordTests testPayingASettleDoesNotOpenAGapOnTheCard]' started.
-Test Case '-[SufraTests.SettleRecordTests testPayingASettleDoesNotOpenAGapOnTheCard]' passed (0.005 seconds).
+Test Case '-[SufraTests.SettleRecordTests testPayingASettleDoesNotOpenAGapOnTheCard]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleRecordTests testRecordingASettleMovesNoMoney]' started.
-Test Case '-[SufraTests.SettleRecordTests testRecordingASettleMovesNoMoney]' passed (0.002 seconds).
+Test Case '-[SufraTests.SettleRecordTests testRecordingASettleMovesNoMoney]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleRecordTests testRecordingTwiceKeepsOneOpenSettle]' started.
 Test Case '-[SufraTests.SettleRecordTests testRecordingTwiceKeepsOneOpenSettle]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleRecordTests testRestoringHimKeepsTheMoneyHePaid]' started.
@@ -2541,12 +2541,12 @@ Test Case '-[SufraTests.SettleRecordTests testTheCloseClearsTheSettlesFromTheNew
 Test Case '-[SufraTests.SettleRecordTests testTheCloseRefusesAnUnpaidSettle]' started.
 Test Case '-[SufraTests.SettleRecordTests testTheCloseRefusesAnUnpaidSettle]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleRecordTests testTheDrawerAndTheLedgerAgreeAfterASettleAndAClose]' started.
-Test Case '-[SufraTests.SettleRecordTests testTheDrawerAndTheLedgerAgreeAfterASettleAndAClose]' passed (0.002 seconds).
+Test Case '-[SufraTests.SettleRecordTests testTheDrawerAndTheLedgerAgreeAfterASettleAndAClose]' passed (0.003 seconds).
 Test Case '-[SufraTests.SettleRecordTests testTheMovementIsUniquePerSettleIDEvenIfTheFlagIsReset]' started.
 Test Case '-[SufraTests.SettleRecordTests testTheMovementIsUniquePerSettleIDEvenIfTheFlagIsReset]' passed (0.001 seconds).
-Test Suite 'SettleRecordTests' passed at 2026-12-20 01:47:13.652.
-	 Executed 18 tests, with 0 failures (0 unexpected) in 0.028 (0.029) seconds
-Test Suite 'SettleTests' started at 2026-12-20 01:47:13.652.
+Test Suite 'SettleRecordTests' passed at 2026-12-20 02:52:48.923.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.018 (0.019) seconds
+Test Suite 'SettleTests' started at 2026-12-20 02:52:48.923.
 Test Case '-[SufraTests.SettleTests testAFullMonthSettlesOnFourHundredBack]' started.
 Test Case '-[SufraTests.SettleTests testAFullMonthSettlesOnFourHundredBack]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleTests testAPaymentKeepsItsNameAfterTheOfficerIsGone]' started.
@@ -2556,7 +2556,7 @@ Test Case '-[SufraTests.SettleTests testAPaymentWithNoNameOnItFallsBackToAnEmpty
 Test Case '-[SufraTests.SettleTests testSettlingInMovesTheDrawerUpByTheNet]' started.
 Test Case '-[SufraTests.SettleTests testSettlingInMovesTheDrawerUpByTheNet]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleTests testSettlingOutMovesTheDrawerDownByTheNet]' started.
-Test Case '-[SufraTests.SettleTests testSettlingOutMovesTheDrawerDownByTheNet]' passed (0.000 seconds).
+Test Case '-[SufraTests.SettleTests testSettlingOutMovesTheDrawerDownByTheNet]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleTests testSettlingOutRaisesNoOverpaymentFinding]' started.
 Test Case '-[SufraTests.SettleTests testSettlingOutRaisesNoOverpaymentFinding]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleTests testSeventeenDaysOfThirtyOneSettlesOnTheSameFourHundredBack]' started.
@@ -2564,33 +2564,33 @@ Test Case '-[SufraTests.SettleTests testSeventeenDaysOfThirtyOneSettlesOnTheSame
 Test Case '-[SufraTests.SettleTests testTheDaysComeFromThePeriodStart]' started.
 Test Case '-[SufraTests.SettleTests testTheDaysComeFromThePeriodStart]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleTests testTheNetIsTheBalanceMinusTheFeeHePaid]' started.
-Test Case '-[SufraTests.SettleTests testTheNetIsTheBalanceMinusTheFeeHePaid]' passed (0.000 seconds).
+Test Case '-[SufraTests.SettleTests testTheNetIsTheBalanceMinusTheFeeHePaid]' passed (0.001 seconds).
 Test Case '-[SufraTests.SettleTests testThePaymentRowCarriesTheSheetsNumber]' started.
 Test Case '-[SufraTests.SettleTests testThePaymentRowCarriesTheSheetsNumber]' passed (0.000 seconds).
 Test Case '-[SufraTests.SettleTests testTheProratedFeeCoversTheDaysServed]' started.
 Test Case '-[SufraTests.SettleTests testTheProratedFeeCoversTheDaysServed]' passed (0.000 seconds).
-Test Suite 'SettleTests' passed at 2026-12-20 01:47:13.656.
-	 Executed 11 tests, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
-Test Suite 'SeverityTests' started at 2026-12-20 01:47:13.656.
+Test Suite 'SettleTests' passed at 2026-12-20 02:52:48.928.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'SeverityTests' started at 2026-12-20 02:52:48.928.
 Test Case '-[SufraTests.SeverityTests testAnEmptyOrUnknownValueFallsBackToANote]' started.
 Test Case '-[SufraTests.SeverityTests testAnEmptyOrUnknownValueFallsBackToANote]' passed (0.000 seconds).
 Test Case '-[SufraTests.SeverityTests testANoteStaysANote]' started.
 Test Case '-[SufraTests.SeverityTests testANoteStaysANote]' passed (0.000 seconds).
 Test Case '-[SufraTests.SeverityTests testTheArabicWordForAnErrorReadsAsAnError]' started.
 Test Case '-[SufraTests.SeverityTests testTheArabicWordForAnErrorReadsAsAnError]' passed (0.000 seconds).
-Test Suite 'SeverityTests' passed at 2026-12-20 01:47:13.656.
+Test Suite 'SeverityTests' passed at 2026-12-20 02:52:48.928.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'SignInRulesTests' started at 2026-12-20 01:47:13.656.
+Test Suite 'SignInRulesTests' started at 2026-12-20 02:52:48.928.
 Test Case '-[SufraTests.SignInRulesTests testTheResetButtonIsClosedWhileTheEmailFieldIsEmpty]' started.
 Test Case '-[SufraTests.SignInRulesTests testTheResetButtonIsClosedWhileTheEmailFieldIsEmpty]' passed (0.000 seconds).
-Test Suite 'SignInRulesTests' passed at 2026-12-20 01:47:13.656.
+Test Suite 'SignInRulesTests' passed at 2026-12-20 02:52:48.928.
 	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'SignUpIntentTests' started at 2026-12-20 01:47:13.656.
+Test Suite 'SignUpIntentTests' started at 2026-12-20 02:52:48.928.
 Test Case '-[SufraTests.SignUpIntentTests testAPendingSignUpSurvivesTheAppBeingClosed]' started.
-Test Case '-[SufraTests.SignUpIntentTests testAPendingSignUpSurvivesTheAppBeingClosed]' passed (0.005 seconds).
-Test Suite 'SignUpIntentTests' passed at 2026-12-20 01:47:13.661.
-	 Executed 1 test, with 0 failures (0 unexpected) in 0.005 (0.005) seconds
-Test Suite 'SpendDatesTests' started at 2026-12-20 01:47:13.661.
+Test Case '-[SufraTests.SignUpIntentTests testAPendingSignUpSurvivesTheAppBeingClosed]' passed (0.004 seconds).
+Test Suite 'SignUpIntentTests' passed at 2026-12-20 02:52:48.932.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.004 (0.004) seconds
+Test Suite 'SpendDatesTests' started at 2026-12-20 02:52:48.932.
 Test Case '-[SufraTests.SpendDatesTests testADayBeforeTheMonthStartedIsRefused]' started.
 Test Case '-[SufraTests.SpendDatesTests testADayBeforeTheMonthStartedIsRefused]' passed (0.000 seconds).
 Test Case '-[SufraTests.SpendDatesTests testADayInsideTheMonthPasses]' started.
@@ -2601,9 +2601,9 @@ Test Case '-[SufraTests.SpendDatesTests testARowWithNoPeriodIsNotCalledClosed]' 
 Test Case '-[SufraTests.SpendDatesTests testARowWithNoPeriodIsNotCalledClosed]' passed (0.000 seconds).
 Test Case '-[SufraTests.SpendDatesTests testNoPeriodStartMeansNoJudgement]' started.
 Test Case '-[SufraTests.SpendDatesTests testNoPeriodStartMeansNoJudgement]' passed (0.000 seconds).
-Test Suite 'SpendDatesTests' passed at 2026-12-20 01:47:13.662.
+Test Suite 'SpendDatesTests' passed at 2026-12-20 02:52:48.933.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'SpendDeleteTests' started at 2026-12-20 01:47:13.662.
+Test Suite 'SpendDeleteTests' started at 2026-12-20 02:52:48.933.
 Test Case '-[SufraTests.SpendDeleteTests testAClosedPeriodLineCannotBeDeletedHere]' started.
 Test Case '-[SufraTests.SpendDeleteTests testAClosedPeriodLineCannotBeDeletedHere]' passed (0.000 seconds).
 Test Case '-[SufraTests.SpendDeleteTests testAListWithAnEntryNobodyCanReadIsNotWrittenOver]' started.
@@ -2620,9 +2620,9 @@ Test Case '-[SufraTests.SpendDeleteTests testOnlyTheNamedLineIsTakenOut]' starte
 Test Case '-[SufraTests.SpendDeleteTests testOnlyTheNamedLineIsTakenOut]' passed (0.000 seconds).
 Test Case '-[SufraTests.SpendDeleteTests testTheLineIsKeptInTheBin]' started.
 Test Case '-[SufraTests.SpendDeleteTests testTheLineIsKeptInTheBin]' passed (0.000 seconds).
-Test Suite 'SpendDeleteTests' passed at 2026-12-20 01:47:13.663.
+Test Suite 'SpendDeleteTests' passed at 2026-12-20 02:52:48.934.
 	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'StatementsEngineTests' started at 2026-12-20 01:47:13.663.
+Test Suite 'StatementsEngineTests' started at 2026-12-20 02:52:48.934.
 Test Case '-[SufraTests.StatementsEngineTests testADocumentWithoutMarksReadsEmpty]' started.
 Test Case '-[SufraTests.StatementsEngineTests testADocumentWithoutMarksReadsEmpty]' passed (0.000 seconds).
 Test Case '-[SufraTests.StatementsEngineTests testAMarkGoesStaleWhenTheFiguresChange]' started.
@@ -2639,9 +2639,9 @@ Test Case '-[SufraTests.StatementsEngineTests testTheStampIsADateAndTime]' start
 Test Case '-[SufraTests.StatementsEngineTests testTheStampIsADateAndTime]' passed (0.000 seconds).
 Test Case '-[SufraTests.StatementsEngineTests testTwoOfficersWithTheSameNameGetTwoFiles]' started.
 Test Case '-[SufraTests.StatementsEngineTests testTwoOfficersWithTheSameNameGetTwoFiles]' passed (0.000 seconds).
-Test Suite 'StatementsEngineTests' passed at 2026-12-20 01:47:13.665.
-	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
-Test Suite 'StockEngineTests' started at 2026-12-20 01:47:13.665.
+Test Suite 'StatementsEngineTests' passed at 2026-12-20 02:52:48.936.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'StockEngineTests' started at 2026-12-20 02:52:48.936.
 Test Case '-[SufraTests.StockEngineTests testAUsedUpItemIsNotNegativeAndAnOverdrawnOneIs]' started.
 Test Case '-[SufraTests.StockEngineTests testAUsedUpItemIsNotNegativeAndAnOverdrawnOneIs]' passed (0.000 seconds).
 Test Case '-[SufraTests.StockEngineTests testIngredientMarkedAsIssuedIsNotCountedTwice]' started.
@@ -2652,16 +2652,16 @@ Test Case '-[SufraTests.StockEngineTests testOnlyAQuantityBelowZeroIsNegative]' 
 Test Case '-[SufraTests.StockEngineTests testOnlyAQuantityBelowZeroIsNegative]' passed (0.000 seconds).
 Test Case '-[SufraTests.StockEngineTests testStockNumbers]' started.
 Test Case '-[SufraTests.StockEngineTests testStockNumbers]' passed (0.000 seconds).
-Test Suite 'StockEngineTests' passed at 2026-12-20 01:47:13.666.
+Test Suite 'StockEngineTests' passed at 2026-12-20 02:52:48.938.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'StockPiecesTests' started at 2026-12-20 01:47:13.666.
+Test Suite 'StockPiecesTests' started at 2026-12-20 02:52:48.938.
 Test Case '-[SufraTests.StockPiecesTests testKnownPiecesIsTheNumber]' started.
 Test Case '-[SufraTests.StockPiecesTests testKnownPiecesIsTheNumber]' passed (0.000 seconds).
 Test Case '-[SufraTests.StockPiecesTests testMissingPiecesIsSaidNotHidden]' started.
 Test Case '-[SufraTests.StockPiecesTests testMissingPiecesIsSaidNotHidden]' passed (0.000 seconds).
-Test Suite 'StockPiecesTests' passed at 2026-12-20 01:47:13.666.
+Test Suite 'StockPiecesTests' passed at 2026-12-20 02:52:48.938.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'StocktakeWasteTests' started at 2026-12-20 01:47:13.667.
+Test Suite 'StocktakeWasteTests' started at 2026-12-20 02:52:48.938.
 Test Case '-[SufraTests.StocktakeWasteTests testACountThatMatchesTheBookWritesNothing]' started.
 Test Case '-[SufraTests.StocktakeWasteTests testACountThatMatchesTheBookWritesNothing]' passed (0.000 seconds).
 Test Case '-[SufraTests.StocktakeWasteTests testAShortageIsOneWasteRowAtWhatItWasBoughtFor]' started.
@@ -2680,23 +2680,23 @@ Test Case '-[SufraTests.StocktakeWasteTests testTheStoreLandsOnTheCountedFigure]
 Test Case '-[SufraTests.StocktakeWasteTests testTheStoreLandsOnTheCountedFigure]' passed (0.000 seconds).
 Test Case '-[SufraTests.StocktakeWasteTests testTheStoreStillCountsOnItsOwnKeyWithMoney]' started.
 Test Case '-[SufraTests.StocktakeWasteTests testTheStoreStillCountsOnItsOwnKeyWithMoney]' passed (0.000 seconds).
-Test Suite 'StocktakeWasteTests' passed at 2026-12-20 01:47:13.668.
+Test Suite 'StocktakeWasteTests' passed at 2026-12-20 02:52:48.939.
 	 Executed 9 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'SuggestRulesTests' started at 2026-12-20 01:47:13.668.
+Test Suite 'SuggestRulesTests' started at 2026-12-20 02:52:48.939.
 Test Case '-[SufraTests.SuggestRulesTests testTheBoxesAreReadByTheOneReader]' started.
 Test Case '-[SufraTests.SuggestRulesTests testTheBoxesAreReadByTheOneReader]' passed (0.000 seconds).
 Test Case '-[SufraTests.SuggestRulesTests testTheDaysStopAtAMonthAndNeverAtZero]' started.
 Test Case '-[SufraTests.SuggestRulesTests testTheDaysStopAtAMonthAndNeverAtZero]' passed (0.000 seconds).
-Test Suite 'SuggestRulesTests' passed at 2026-12-20 01:47:13.668.
+Test Suite 'SuggestRulesTests' passed at 2026-12-20 02:52:48.940.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'SupplierDebtDateTests' started at 2026-12-20 01:47:13.668.
+Test Suite 'SupplierDebtDateTests' started at 2026-12-20 02:52:48.940.
 Test Case '-[SufraTests.SupplierDebtDateTests testAnOldRowWithoutADateStaysEmpty]' started.
 Test Case '-[SufraTests.SupplierDebtDateTests testAnOldRowWithoutADateStaysEmpty]' passed (0.000 seconds).
 Test Case '-[SufraTests.SupplierDebtDateTests testTheDebtRowCarriesItsDate]' started.
 Test Case '-[SufraTests.SupplierDebtDateTests testTheDebtRowCarriesItsDate]' passed (0.000 seconds).
-Test Suite 'SupplierDebtDateTests' passed at 2026-12-20 01:47:13.669.
+Test Suite 'SupplierDebtDateTests' passed at 2026-12-20 02:52:48.940.
 	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'SupplierLifecycleTests' started at 2026-12-20 01:47:13.669.
+Test Suite 'SupplierLifecycleTests' started at 2026-12-20 02:52:48.940.
 Test Case '-[SufraTests.SupplierLifecycleTests testArchivingHidesHimFromThePickerAndKeepsHisMoneyAndHisHistory]' started.
 Test Case '-[SufraTests.SupplierLifecycleTests testArchivingHidesHimFromThePickerAndKeepsHisMoneyAndHisHistory]' passed (0.000 seconds).
 Test Case '-[SufraTests.SupplierLifecycleTests testASupplierWithMovementsIsNotDeletedAndIsPointedAtTheArchive]' started.
@@ -2713,22 +2713,22 @@ Test Case '-[SufraTests.SupplierLifecycleTests testRenamingRewritesEveryRowAndTh
 Test Case '-[SufraTests.SupplierLifecycleTests testRenamingRewritesEveryRowAndTheDebtIsTheSame]' passed (0.000 seconds).
 Test Case '-[SufraTests.SupplierLifecycleTests testUnarchivingBringsHimBack]' started.
 Test Case '-[SufraTests.SupplierLifecycleTests testUnarchivingBringsHimBack]' passed (0.000 seconds).
-Test Suite 'SupplierLifecycleTests' passed at 2026-12-20 01:47:13.671.
+Test Suite 'SupplierLifecycleTests' passed at 2026-12-20 02:52:48.942.
 	 Executed 8 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'SupplierTotalTests' started at 2026-12-20 01:47:13.671.
+Test Suite 'SupplierTotalTests' started at 2026-12-20 02:52:48.942.
 Test Case '-[SufraTests.SupplierTotalTests testAnOpeningDebtIsTheSheetsNumber]' started.
 Test Case '-[SufraTests.SupplierTotalTests testAnOpeningDebtIsTheSheetsNumber]' passed (0.000 seconds).
 Test Case '-[SufraTests.SupplierTotalTests testEverySupplierOnTheDemoSheetMatchesHisRow]' started.
-Test Case '-[SufraTests.SupplierTotalTests testEverySupplierOnTheDemoSheetMatchesHisRow]' passed (0.000 seconds).
+Test Case '-[SufraTests.SupplierTotalTests testEverySupplierOnTheDemoSheetMatchesHisRow]' passed (0.001 seconds).
 Test Case '-[SufraTests.SupplierTotalTests testOverpaidSupplierReadsAsCredit]' started.
 Test Case '-[SufraTests.SupplierTotalTests testOverpaidSupplierReadsAsCredit]' passed (0.000 seconds).
 Test Case '-[SufraTests.SupplierTotalTests testSettledSupplierReadsZero]' started.
 Test Case '-[SufraTests.SupplierTotalTests testSettledSupplierReadsZero]' passed (0.000 seconds).
 Test Case '-[SufraTests.SupplierTotalTests testTheClosingCardsSupplierDebtIsTheSumOfTheSameRows]' started.
 Test Case '-[SufraTests.SupplierTotalTests testTheClosingCardsSupplierDebtIsTheSumOfTheSameRows]' passed (0.001 seconds).
-Test Suite 'SupplierTotalTests' passed at 2026-12-20 01:47:13.673.
+Test Suite 'SupplierTotalTests' passed at 2026-12-20 02:52:48.945.
 	 Executed 5 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
-Test Suite 'TemplateEngineTests' started at 2026-12-20 01:47:13.673.
+Test Suite 'TemplateEngineTests' started at 2026-12-20 02:52:48.945.
 Test Case '-[SufraTests.TemplateEngineTests testDifferentNamesBothStay]' started.
 Test Case '-[SufraTests.TemplateEngineTests testDifferentNamesBothStay]' passed (0.000 seconds).
 Test Case '-[SufraTests.TemplateEngineTests testFieldsMapBackToTheForm]' started.
@@ -2745,25 +2745,25 @@ Test Case '-[SufraTests.TemplateEngineTests testRowsWithoutANameAreSkipped]' sta
 Test Case '-[SufraTests.TemplateEngineTests testRowsWithoutANameAreSkipped]' passed (0.000 seconds).
 Test Case '-[SufraTests.TemplateEngineTests testSameNameReplacesTheSavedDish]' started.
 Test Case '-[SufraTests.TemplateEngineTests testSameNameReplacesTheSavedDish]' passed (0.000 seconds).
-Test Suite 'TemplateEngineTests' passed at 2026-12-20 01:47:13.674.
-	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'TourTests' started at 2026-12-20 01:47:13.674.
+Test Suite 'TemplateEngineTests' passed at 2026-12-20 02:52:48.946.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'TourTests' started at 2026-12-20 02:52:48.946.
 Test Case '-[SufraTests.TourTests testTheHeadingAndAStaleIndex]' started.
 Test Case '-[SufraTests.TourTests testTheHeadingAndAStaleIndex]' passed (0.000 seconds).
 Test Case '-[SufraTests.TourTests testTheTourIsFiveStepsInOrder]' started.
 Test Case '-[SufraTests.TourTests testTheTourIsFiveStepsInOrder]' passed (0.000 seconds).
 Test Case '-[SufraTests.TourTests testTheTourIsOfferedOnce]' started.
-Test Case '-[SufraTests.TourTests testTheTourIsOfferedOnce]' passed (0.003 seconds).
-Test Suite 'TourTests' passed at 2026-12-20 01:47:13.677.
+Test Case '-[SufraTests.TourTests testTheTourIsOfferedOnce]' passed (0.002 seconds).
+Test Suite 'TourTests' passed at 2026-12-20 02:52:48.949.
 	 Executed 3 tests, with 0 failures (0 unexpected) in 0.003 (0.003) seconds
-Test Suite 'UnitsListTests' started at 2026-12-20 01:47:13.677.
+Test Suite 'UnitsListTests' started at 2026-12-20 02:52:48.949.
 Test Case '-[SufraTests.UnitsListTests testTheOneListHoldsTheNineUnits]' started.
 Test Case '-[SufraTests.UnitsListTests testTheOneListHoldsTheNineUnits]' passed (0.000 seconds).
 Test Case '-[SufraTests.UnitsListTests testTheParserReadsItsUnitsFromTheSameList]' started.
 Test Case '-[SufraTests.UnitsListTests testTheParserReadsItsUnitsFromTheSameList]' passed (0.000 seconds).
-Test Suite 'UnitsListTests' passed at 2026-12-20 01:47:13.678.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
-Test Suite 'WriteGateTests' started at 2026-12-20 01:47:13.678.
+Test Suite 'UnitsListTests' passed at 2026-12-20 02:52:48.950.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'WriteGateTests' started at 2026-12-20 02:52:48.950.
 Test Case '-[SufraTests.WriteGateTests testAccountLevelCallsPass]' started.
 Test Case '-[SufraTests.WriteGateTests testAccountLevelCallsPass]' passed (0.000 seconds).
 Test Case '-[SufraTests.WriteGateTests testBattalionWritesAreRefused]' started.
@@ -2778,12 +2778,12 @@ Test Case '-[SufraTests.WriteGateTests testTheAuthPathsAlwaysPass]' started.
 Test Case '-[SufraTests.WriteGateTests testTheAuthPathsAlwaysPass]' passed (0.000 seconds).
 Test Case '-[SufraTests.WriteGateTests testTheExportCallsAreReadsNotWrites]' started.
 Test Case '-[SufraTests.WriteGateTests testTheExportCallsAreReadsNotWrites]' passed (0.000 seconds).
-Test Suite 'WriteGateTests' passed at 2026-12-20 01:47:13.679.
+Test Suite 'WriteGateTests' passed at 2026-12-20 02:52:48.951.
 	 Executed 7 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
-Test Suite 'SufraGatePackageTests.xctest' passed at 2026-12-20 01:47:13.679.
-	 Executed 950 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.373 (0.409) seconds
-Test Suite 'All tests' passed at 2026-12-20 01:47:13.679.
-	 Executed 950 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.373 (0.410) seconds
+Test Suite 'SufraGatePackageTests.xctest' passed at 2026-12-20 02:52:48.951.
+	 Executed 950 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.301 (0.331) seconds
+Test Suite 'All tests' passed at 2026-12-20 02:52:48.951.
+	 Executed 950 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.301 (0.331) seconds
 DEMO-BOOKS cash=7114.0 stock=3768.0 gas=240.0 equity=11022.0 deposits=100.0
 ◇ Test run started.
 ↳ Testing Library Version: 124.4
