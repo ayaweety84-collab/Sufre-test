@@ -25,6 +25,18 @@ extension View {
     /// يطلّعه بره الشريط. contentMargins بيحجز نفس المسافة من غير ما يحط أي فيو في الشريط،
     /// فالمحتوى اللي واقف هناك بيتداس عادي، وآخر السكرول لسه بيطلع فوق الشريط.
     func tabBarClearance() -> some View {
-        contentMargins(.bottom, Layout.tabBarClearance, for: .scrollContent)
+        // contentMargins بيحجز المسافة من غير فيو في الشريط، وهو iOS 17+ والتطبيق بينشر على
+        // 16: على 17+ الشريط بيتداس عادي، وعلى 16 الـinset القديم بيقعد زي ما هو لحد ما
+        // حد النشر يترفع.
+        if #available(iOS 17.0, *) {
+            contentMargins(.bottom, Layout.tabBarClearance, for: .scrollContent)
+        } else {
+            safeAreaInset(edge: .bottom, spacing: 0) {
+                Color.clear
+                    .frame(height: Layout.tabBarClearance)
+                    .allowsHitTesting(false)
+                    .accessibilityHidden(true)
+            }
+        }
     }
 }
