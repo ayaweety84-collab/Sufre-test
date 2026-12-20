@@ -18,12 +18,13 @@ enum Layout {
 extension View {
     /// بيضمن إن آخر حاجة في السكرول تقدر تطلع فوق الشريط العايم. مش بيمنع إن المحتوى يعدي
     /// ورا الشريط وهو بيتسحب: الشريط الزجاجي العايم بيوري اللي وراه، وده سلوك النظام مش الخط.
+    ///
+    /// كان safeAreaInset بـ Color.clear، وقياس بند ٢٦٢ أثبت إن حاوية الـinset نفسها بتبلع
+    /// اللمس في شريطها كله (على آيفون ١٦: من ٦٦٨ لـ٨١٨) رغم allowsHitTesting(false) على
+    /// المحتوى: تايل «تقفيل اليوم» عند ٧٠٧–٧٤٩ ما بيفتحش بدوسة واحدة، وبيفتح بعد سكرول
+    /// يطلّعه بره الشريط. contentMargins بيحجز نفس المسافة من غير ما يحط أي فيو في الشريط،
+    /// فالمحتوى اللي واقف هناك بيتداس عادي، وآخر السكرول لسه بيطلع فوق الشريط.
     func tabBarClearance() -> some View {
-        safeAreaInset(edge: .bottom, spacing: 0) {
-            Color.clear
-                .frame(height: Layout.tabBarClearance)
-                .allowsHitTesting(false)
-                .accessibilityHidden(true)
-        }
+        contentMargins(.bottom, Layout.tabBarClearance, for: .scrollContent)
     }
 }
