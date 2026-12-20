@@ -11,8 +11,8 @@
         "platform" : "iOS Simulator"
       },
       "expectedFailures" : 0,
-      "failedTests" : 2,
-      "passedTests" : 42,
+      "failedTests" : 0,
+      "passedTests" : 44,
       "skippedTests" : 3,
       "testPlanConfiguration" : {
         "configurationId" : "1",
@@ -22,39 +22,24 @@
   ],
   "environmentDescription" : "Sufra · Built with macOS 15.8.3",
   "expectedFailures" : 0,
-  "failedTests" : 2,
-  "finishTime" : 1797742551.741,
-  "passedTests" : 42,
-  "result" : "Failed",
+  "failedTests" : 0,
+  "finishTime" : 1797744181.034,
+  "passedTests" : 44,
+  "result" : "Passed",
   "skippedTests" : 3,
-  "startTime" : 1797741109.325,
+  "startTime" : 1797742773.966,
   "statistics" : [
 
   ],
   "testFailures" : [
-    {
-      "failureText" : "failed - the rejection question never appeared",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 40,
-      "testIdentifierString" : "P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/P6TapsUITests/test261RejectingARequestTakesItOutOfTheWaitingList",
-      "testName" : "test261RejectingARequestTakesItOutOfTheWaitingList()"
-    },
-    {
-      "failureText" : "XCTAssertTrue failed - شاشة الضابط مش ظاهرة بعد التسليم",
-      "targetName" : "SufraUITests",
-      "testIdentifier" : 11,
-      "testIdentifierString" : "HandoverUITests/testTheOwnerWhoHandsOverLandsOnTheOfficersScreens()",
-      "testIdentifierURL" : "test://com.apple.xcode/Sufra/SufraUITests/HandoverUITests/testTheOwnerWhoHandsOverLandsOnTheOfficersScreens",
-      "testName" : "testTheOwnerWhoHandsOverLandsOnTheOfficersScreens()"
-    }
+
   ],
   "title" : "Test - Sufra",
   "topInsights" : [
     {
       "category" : "Longest Test Runs",
-      "impact" : "24% of duration",
-      "text" : "1 longest test run with outlier durations exceeding 165.20s (three standard deviations)"
+      "impact" : "27% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 182.18s (three standard deviations)"
     }
   ],
   "totalTestCount" : 47
