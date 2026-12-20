@@ -56,6 +56,7 @@ struct OfficerView: View {
                     } label: {
                         Text("خروج").font(.system(size: 13)).foregroundColor(Theme.red)
                     }
+                    .accessibilityIdentifier("officer.signout")
                 }
             }
         }
